@@ -96,9 +96,9 @@ var NAVTREEINDEX =
 "classsimstr_1_1str__mutable.html#a3bfceeaa8961165845fa25fc652e31b0",
 "classsimstr_1_1str__src__algs.html#ae37c68155961c5c7b1609aa1b873b8d3",
 "namespacesimstr_1_1str.html#aec832284fadbd9ccf1df7d31dc1342b2",
-"structsimstr_1_1simple__str.html#ab38e5cc7893a20e69cdf03d88232b49c",
-"structsimstr_1_1simple__str__nt.html#ab3f6c202d1c1723297d46a45d82c5808",
-"structsimstr_1_1str__src.html#acef14081d16a68eb11984d3200d31a42",
+"structsimstr_1_1simple__str.html#ab3e04a9dd8bc4fff05486ab99617d52d",
+"structsimstr_1_1simple__str__nt.html#ab4c3531ce29d4b40a306c458279c7a63",
+"structsimstr_1_1str__src.html#ad0237815846fd91e84551ae53e9b9c48",
 "structsimstr_1_1str__src__nt.html#ae7fbce005bcb1b36d52c9f48d944a596"
 ];
 

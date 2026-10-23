@@ -40,7 +40,7 @@ var structsimstr_1_1simple__str__nt =
     [ "find_or_all", "structsimstr_1_1simple__str__nt.html#a762c55d09b34ba2b7b5f9f10783da662", null ],
     [ "find_or_all", "structsimstr_1_1simple__str__nt.html#ac029fd5412ed114bfefbdddba2c50167", null ],
     [ "find_or_throw", "structsimstr_1_1simple__str__nt.html#af102fc124ef5b7c403b90872ae19929d", null ],
-    [ "for_all_finded", "structsimstr_1_1simple__str__nt.html#a8185ccf8fc2297b628cce3c83b6a0b4c", null ],
+    [ "for_all_founded", "structsimstr_1_1simple__str__nt.html#ade882a1b490ee8f837adce8462871970", null ],
     [ "from_to", "structsimstr_1_1simple__str__nt.html#a5659e7fb47dfb6bd6736a1b454ffde92", null ],
     [ "is_ascii", "structsimstr_1_1simple__str__nt.html#aaeefcf45750a8260d5a57b3056a1521f", null ],
     [ "is_empty", "structsimstr_1_1simple__str__nt.html#ab4c3531ce29d4b40a306c458279c7a63", null ],

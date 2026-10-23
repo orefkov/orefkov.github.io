@@ -50,7 +50,7 @@ var classsimstr_1_1sstring =
     [ "find_or_all", "classsimstr_1_1sstring.html#a762c55d09b34ba2b7b5f9f10783da662", null ],
     [ "find_or_all", "classsimstr_1_1sstring.html#ac029fd5412ed114bfefbdddba2c50167", null ],
     [ "find_or_throw", "classsimstr_1_1sstring.html#af102fc124ef5b7c403b90872ae19929d", null ],
-    [ "for_all_finded", "classsimstr_1_1sstring.html#a8185ccf8fc2297b628cce3c83b6a0b4c", null ],
+    [ "for_all_founded", "classsimstr_1_1sstring.html#ade882a1b490ee8f837adce8462871970", null ],
     [ "from_to", "classsimstr_1_1sstring.html#a5659e7fb47dfb6bd6736a1b454ffde92", null ],
     [ "init_from_str_other", "classsimstr_1_1sstring.html#a4116dbd55a53014cef88f4f571cb0c64", null ],
     [ "init_replaced", "classsimstr_1_1sstring.html#a1090a808b0e761a7ecff753d80faebba", null ],

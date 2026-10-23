@@ -19,7 +19,7 @@ var searchData=
   ['find_5flast_5for_5fall_16',['find_last_or_all',['../classsimstr_1_1str__src__algs.html#a6a5bdd0e7ab4f7e64e1e776f4dabe11c',1,'simstr::str_src_algs']]],
   ['find_5for_5fall_17',['find_or_all',['../classsimstr_1_1str__src__algs.html#ac029fd5412ed114bfefbdddba2c50167',1,'simstr::str_src_algs::find_or_all(str_piece pattern, size_t offset=0) const noexcept'],['../classsimstr_1_1str__src__algs.html#a762c55d09b34ba2b7b5f9f10783da662',1,'simstr::str_src_algs::find_or_all(K s, size_t offset=0) const noexcept']]],
   ['find_5for_5fthrow_18',['find_or_throw',['../classsimstr_1_1str__src__algs.html#af102fc124ef5b7c403b90872ae19929d',1,'simstr::str_src_algs']]],
-  ['for_5fall_5ffinded_19',['for_all_finded',['../classsimstr_1_1str__src__algs.html#a8185ccf8fc2297b628cce3c83b6a0b4c',1,'simstr::str_src_algs']]],
+  ['for_5fall_5ffounded_19',['for_all_founded',['../classsimstr_1_1str__src__algs.html#ade882a1b490ee8f837adce8462871970',1,'simstr::str_src_algs']]],
   ['format_20',['format',['../classsimstr_1_1str__mutable.html#a3bfceeaa8961165845fa25fc652e31b0',1,'simstr::str_mutable::format()'],['../classsimstr_1_1sstring.html#a577bf1ac46d957ea3a438f358c46b971',1,'simstr::sstring::format()']]],
   ['format_5ffrom_21',['format_from',['../classsimstr_1_1str__mutable.html#ae8ca9bf60dd607b6b8721ec84abba5d5',1,'simstr::str_mutable']]],
   ['from_5fto_22',['from_to',['../classsimstr_1_1str__src__algs.html#a5659e7fb47dfb6bd6736a1b454ffde92',1,'simstr::str_src_algs']]]

@@ -208,8 +208,6 @@ var NAVTREEINDEX6 =
 "structsimstr_1_1simple__str.html#a775a7c8e218ab3223f0248f225076b7c":[5,0,0,27,33],
 "structsimstr_1_1simple__str.html#a796a8cc46cebc9d711da90d00d04aedf":[3,0,0,28,85],
 "structsimstr_1_1simple__str.html#a796a8cc46cebc9d711da90d00d04aedf":[5,0,0,27,85],
-"structsimstr_1_1simple__str.html#a8185ccf8fc2297b628cce3c83b6a0b4c":[3,0,0,28,40],
-"structsimstr_1_1simple__str.html#a8185ccf8fc2297b628cce3c83b6a0b4c":[5,0,0,27,40],
 "structsimstr_1_1simple__str.html#a840a664022f4601c1d2a3f6120819ecd":[3,0,0,28,30],
 "structsimstr_1_1simple__str.html#a840a664022f4601c1d2a3f6120819ecd":[5,0,0,27,30],
 "structsimstr_1_1simple__str.html#a856a280cf097a7619ec05203811f2928":[3,0,0,28,109],
@@ -249,5 +247,7 @@ var NAVTREEINDEX6 =
 "structsimstr_1_1simple__str.html#aadf998cb7041ac3fcd4b31496a1d7832":[3,0,0,28,2],
 "structsimstr_1_1simple__str.html#aadf998cb7041ac3fcd4b31496a1d7832":[5,0,0,27,2],
 "structsimstr_1_1simple__str.html#aaeefcf45750a8260d5a57b3056a1521f":[3,0,0,28,42],
-"structsimstr_1_1simple__str.html#aaeefcf45750a8260d5a57b3056a1521f":[5,0,0,27,42]
+"structsimstr_1_1simple__str.html#aaeefcf45750a8260d5a57b3056a1521f":[5,0,0,27,42],
+"structsimstr_1_1simple__str.html#ab38e5cc7893a20e69cdf03d88232b49c":[3,0,0,28,20],
+"structsimstr_1_1simple__str.html#ab38e5cc7893a20e69cdf03d88232b49c":[5,0,0,27,20]
 };

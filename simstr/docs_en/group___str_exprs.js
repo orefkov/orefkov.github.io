@@ -65,7 +65,7 @@ var group___str_exprs =
     [ "simstr::operator+", "group___str_exprs.html#ga07c35bc9eecc1509118d73ef5e27d303", null ],
     [ "std::operator+", "group___str_exprs.html#ga22ea6d3c42a2de8611842e367c1bc327", null ],
     [ "simstr::eea", "group___str_exprs.html#gab19693e574a384f42220cf115ec86c75", null ],
-    [ "simstr::eeb", "group___str_exprs.html#gac54de64d6d9cf03f0186e944c924350f", null ],
+    [ "simstr::eeb", "group___str_exprs.html#ga4c3f0c2c7465a313b1e2a64bd453c582", null ],
     [ "simstr::eeu", "group___str_exprs.html#gab96ac61f552b627d623bf4958337242a", null ],
     [ "simstr::eeuu", "group___str_exprs.html#ga470627498bd16d6b5337607650d1c699", null ],
     [ "simstr::eew", "group___str_exprs.html#ga2ebc01b80560370b2f318d897bb6000a", null ]

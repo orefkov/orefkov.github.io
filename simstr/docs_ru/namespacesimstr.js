@@ -152,7 +152,7 @@ var namespacesimstr =
     [ "operator<<", "namespacesimstr.html#a90aeed74b1eb9b24bd41903ca7a5238d", null ],
     [ "operator<<", "namespacesimstr.html#a6cc7e400f9544bc71a6b79c3da039e77", null ],
     [ "eea", "group___str_exprs.html#gab19693e574a384f42220cf115ec86c75", null ],
-    [ "eeb", "group___str_exprs.html#gac54de64d6d9cf03f0186e944c924350f", null ],
+    [ "eeb", "group___str_exprs.html#ga4c3f0c2c7465a313b1e2a64bd453c582", null ],
     [ "eeu", "group___str_exprs.html#gab96ac61f552b627d623bf4958337242a", null ],
     [ "eeuu", "group___str_exprs.html#ga470627498bd16d6b5337607650d1c699", null ],
     [ "eew", "group___str_exprs.html#ga2ebc01b80560370b2f318d897bb6000a", null ]

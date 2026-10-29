@@ -90,16 +90,16 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"classsimstr_1_1lstring.html#a73428dd849aa12f674ece721e067ccb9",
-"classsimstr_1_1sstring.html#a3b9b0cb780c465cb9b6bd925d712ff07",
-"classsimstr_1_1str__algs.html#a0e5e10ff025504ee5d60e8c77f439003",
-"classsimstr_1_1str__mutable.html#a3bfceeaa8961165845fa25fc652e31b0",
-"classsimstr_1_1str__src__algs.html#ae37c68155961c5c7b1609aa1b873b8d3",
-"namespacesimstr_1_1str.html#aec832284fadbd9ccf1df7d31dc1342b2",
-"structsimstr_1_1simple__str.html#ab3e04a9dd8bc4fff05486ab99617d52d",
-"structsimstr_1_1simple__str__nt.html#ab4c3531ce29d4b40a306c458279c7a63",
-"structsimstr_1_1str__src.html#ad0237815846fd91e84551ae53e9b9c48",
-"structsimstr_1_1str__src__nt.html#ae7fbce005bcb1b36d52c9f48d944a596"
+"classsimstr_1_1lstring.html#a740d3b2e75a7ad8c08a8363cbfa9b4df",
+"classsimstr_1_1sstring.html#a352a1e2de2de7c2d75a82075f9c9db3d",
+"classsimstr_1_1str__algs.html#a04f84dcbffe55415e07ee3c091a6f485",
+"classsimstr_1_1str__mutable.html#a32cb440524f81da0e00cfa303cb4fab6",
+"classsimstr_1_1str__src__algs.html#adccc495139538d51d833f2679009c956",
+"namespacesimstr.html#af026265fd1304bd0ade145cb21bd6eb6",
+"structsimstr_1_1simple__str.html#aad5ad9c702f21003a272469cb1edcbf3",
+"structsimstr_1_1simple__str__nt.html#aad5ad9c702f21003a272469cb1edcbf3",
+"structsimstr_1_1str__src.html#ac02e5bc849e5ce4ddb2f4c65edf3877d",
+"structsimstr_1_1str__src__nt.html#adb6c67ae1f3d844e4bc5fd365eb0b3e7"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

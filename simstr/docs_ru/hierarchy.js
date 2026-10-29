@@ -60,7 +60,7 @@ var hierarchy =
       [ "simstr::expr_replaced_e< K, E >", "structsimstr_1_1expr__replaced__e.html", null ]
     ] ],
     [ "simstr::expr_to_std_string< expr_replaces< K, N, L > >", "structsimstr_1_1expr__to__std__string.html", null ],
-    [ "simstr::expr_to_std_string< expr_spaces< K, N > >", "structsimstr_1_1expr__to__std__string.html", [
+    [ "simstr::expr_to_std_string< expr_spaces< K, N, ' ' > >", "structsimstr_1_1expr__to__std__string.html", [
       [ "simstr::expr_spaces< K, N, S >", "structsimstr_1_1expr__spaces.html", null ]
     ] ],
     [ "simstr::expr_to_std_string< expr_utf< From, To > >", "structsimstr_1_1expr__to__std__string.html", [

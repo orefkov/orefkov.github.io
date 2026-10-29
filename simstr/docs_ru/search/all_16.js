@@ -97,6 +97,6 @@ var searchData=
   ['substr_94',['substr',['../classsimstr_1_1str__src__algs.html#a512eaf3c2c8736f3021a5bbe60823866',1,'simstr::str_src_algs']]],
   ['substring_95',['substring',['../classsimstr_1_1str__src__algs.html#a44603768b77fff1a38d4c37ed0f72501',1,'simstr::str_src_algs']]],
   ['success_96',['Success',['../namespacesimstr.html#a1b4b1f04b733739606d97f79caa02dd9a505a83f220c02df2f85c3810cd9ceb38',1,'simstr']]],
-  ['suffix_97',['suffix',['../classsimstr_1_1str__src__algs.html#a66df97b9ad812c72e56f8b930000cf8e',1,'simstr::str_src_algs']]],
+  ['suffix_97',['suffix',['../classsimstr_1_1str__src__algs.html#aae7fc26a525b82e84ab60a2a796efd58',1,'simstr::str_src_algs']]],
   ['symbols_98',['symbols',['../structsimstr_1_1simple__str.html#a611ab22c81c515ed231fc767ecb0df0a',1,'simstr::simple_str::symbols()'],['../classsimstr_1_1lstring.html#acc14bfdba77dd4027af118f6f52a5a93',1,'simstr::lstring::symbols()'],['../classsimstr_1_1sstring.html#a3f608228b4db83ce396f48ec5373b36f',1,'simstr::sstring::symbols()'],['../structsimstr_1_1str__src.html#adb6c67ae1f3d844e4bc5fd365eb0b3e7',1,'simstr::str_src::symbols()']]]
 ];

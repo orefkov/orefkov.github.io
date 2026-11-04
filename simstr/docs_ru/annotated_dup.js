@@ -39,7 +39,8 @@ var annotated_dup =
       [ "str_src_nt", "structsimstr_1_1str__src__nt.html", "structsimstr_1_1str__src__nt" ],
       [ "str_storable", "classsimstr_1_1str__storable.html", "classsimstr_1_1str__storable" ],
       [ "strexprjoin", "structsimstr_1_1strexprjoin.html", null ],
-      [ "strexprjoin_c", "structsimstr_1_1strexprjoin__c.html", null ]
+      [ "strexprjoin_c", "structsimstr_1_1strexprjoin__c.html", null ],
+      [ "to_utf", "structsimstr_1_1to__utf.html", null ]
     ] ],
     [ "std", "namespacestd.html", [
       [ "formatter< simstr::lstring< char8_t, N, S, A >, char >", "structstd_1_1formatter_3_01simstr_1_1lstring_3_01char8__t_00_01_n_00_01_s_00_01_a_01_4_00_01char_01_4.html", null ],

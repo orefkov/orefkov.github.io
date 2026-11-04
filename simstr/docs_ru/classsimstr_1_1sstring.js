@@ -17,6 +17,7 @@ var classsimstr_1_1sstring =
     [ "as_number", "classsimstr_1_1sstring.html#af860598fca0df848662d7d8578a8f6da", null ],
     [ "as_number", "classsimstr_1_1sstring.html#ac17421202713ebd4d62ddf175023f535", null ],
     [ "at", "classsimstr_1_1sstring.html#ad2c053de38bf2a0eab39cf1de5b0a21a", null ],
+    [ "before_and_after", "classsimstr_1_1sstring.html#ad14757c2c353c28d173f820a9171191d", null ],
     [ "compare", "classsimstr_1_1sstring.html#a108d9cd0dc24f5d395e838a3ef20d846", null ],
     [ "compare_ia", "classsimstr_1_1sstring.html#a0e5e10ff025504ee5d60e8c77f439003", null ],
     [ "compare_iu", "classsimstr_1_1sstring.html#a400250ea87cc59daa152dc9ddb57491f", null ],

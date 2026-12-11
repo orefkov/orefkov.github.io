@@ -93,13 +93,13 @@ var NAVTREEINDEX =
 "classsimstr_1_1lstring.html#a740d3b2e75a7ad8c08a8363cbfa9b4df",
 "classsimstr_1_1sstring.html#a352a1e2de2de7c2d75a82075f9c9db3d",
 "classsimstr_1_1str__algs.html#a04f84dcbffe55415e07ee3c091a6f485",
-"classsimstr_1_1str__mutable.html#a32cb440524f81da0e00cfa303cb4fab6",
-"classsimstr_1_1str__src__algs.html#adccc495139538d51d833f2679009c956",
-"namespacesimstr.html#af026265fd1304bd0ade145cb21bd6eb6",
-"structsimstr_1_1simple__str.html#aad5ad9c702f21003a272469cb1edcbf3",
-"structsimstr_1_1simple__str__nt.html#aad5ad9c702f21003a272469cb1edcbf3",
-"structsimstr_1_1str__src.html#ac02e5bc849e5ce4ddb2f4c65edf3877d",
-"structsimstr_1_1str__src__nt.html#adb6c67ae1f3d844e4bc5fd365eb0b3e7"
+"classsimstr_1_1str__mutable.html#a3240c4342cc4fa0de4126d1446501647",
+"classsimstr_1_1str__src__algs.html#ad63f315c4a97ee6ad1e2b045b9f5f9e0",
+"namespacesimstr.html#ae3c157cbd5d5a19c0014f9ebf2f4454c",
+"structsimstr_1_1simple__str.html#aab67ba06c8637f93984e45cf349c3eb8",
+"structsimstr_1_1simple__str__nt.html#aab075ec80bbd4ec7891787d40244738e",
+"structsimstr_1_1str__src.html#aba1e40f82af4d790c464be5338396d63",
+"structsimstr_1_1str__src__nt.html#ad14757c2c353c28d173f820a9171191d"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

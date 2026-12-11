@@ -4,7 +4,9 @@ var hierarchy =
     [ "simstr::convert_to_strexpr< K, expr_hex_src< Val, All, Ucase, Ox > >", "structsimstr_1_1convert__to__strexpr_3_01_k_00_01expr__hex__src_3_01_val_00_01_all_00_01_ucase_00_01_ox_01_4_01_4.html", null ],
     [ "simstr::convert_to_strexpr< K, T >", "structsimstr_1_1convert__to__strexpr_3_01_k_00_01_t_01_4.html", null ],
     [ "simstr::expr_stdstr< K, T >", "structsimstr_1_1expr__stdstr.html", null ],
-    [ "simstr::expr_to_std_string< Impl >", "structsimstr_1_1expr__to__std__string.html", null ],
+    [ "simstr::expr_to_std_string< Impl >", "structsimstr_1_1expr__to__std__string.html", [
+      [ "simstr::expr_utf< From, K >", "structsimstr_1_1expr__utf.html", null ]
+    ] ],
     [ "simstr::expr_to_std_string< chunked_string_builder< K > >", "structsimstr_1_1expr__to__std__string.html", [
       [ "simstr::chunked_string_builder< K >", "classsimstr_1_1chunked__string__builder.html", null ]
     ] ],
@@ -239,5 +241,6 @@ var hierarchy =
     [ "simstr::str_storable< K, my_type, no_alloc >", "classsimstr_1_1str__storable.html", null ],
     [ "simstr::str_storable< K, sstring< K, allocator_string >, allocator_string >", "classsimstr_1_1str__storable.html", [
       [ "simstr::sstring< K, Allocator >", "classsimstr_1_1sstring.html", null ]
-    ] ]
+    ] ],
+    [ "simstr::to_utf< From >", "structsimstr_1_1to__utf.html", null ]
 ];

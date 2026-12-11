@@ -3,6 +3,7 @@ var classsimstr_1_1str__src__algs =
     [ "as_int", "classsimstr_1_1str__src__algs.html#a4213df62c3208dd26ae540122dcfa45d", null ],
     [ "as_number", "classsimstr_1_1str__src__algs.html#afb99439171e49da0afd461b50ca25317", null ],
     [ "at", "classsimstr_1_1str__src__algs.html#ad2c053de38bf2a0eab39cf1de5b0a21a", null ],
+    [ "before_and_after", "classsimstr_1_1str__src__algs.html#ad14757c2c353c28d173f820a9171191d", null ],
     [ "compare", "classsimstr_1_1str__src__algs.html#a108d9cd0dc24f5d395e838a3ef20d846", null ],
     [ "compare_ia", "classsimstr_1_1str__src__algs.html#a0e5e10ff025504ee5d60e8c77f439003", null ],
     [ "contains", "classsimstr_1_1str__src__algs.html#ac4d712294186e2e181910677ba9c3ca7", null ],

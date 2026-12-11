@@ -86,7 +86,6 @@ var classsimstr_1_1lstring =
     [ "lowered", "classsimstr_1_1lstring.html#a8d51ac2887746e40214eeee7d52460f4", null ],
     [ "lowered_only_ascii", "classsimstr_1_1lstring.html#ad2f36df5ff2422e43919e74d965f24a4", null ],
     [ "mid", "classsimstr_1_1lstring.html#a507a43e6ebcc51e6409874712abbbd63", null ],
-    [ "operator const K *", "classsimstr_1_1lstring.html#af93a700258bc7492e53ceb2acf414315", null ],
     [ "operator K*", "classsimstr_1_1lstring.html#a32cb440524f81da0e00cfa303cb4fab6", null ],
     [ "operator s_str_nt", "classsimstr_1_1lstring.html#abcae77eab91707d4b3fa578dde83d34a", null ],
     [ "operator std::basic_string< D, Traits, Allocator >", "classsimstr_1_1lstring.html#a9959513e8a072c51620248c4a29f4196", null ],

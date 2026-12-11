@@ -32,7 +32,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">simstr<span id="projectnumber">&#160;2.1.3</span>
+   <div id="projectname">simstr<span id="projectnumber">&#160;2.2.0</span>
    </div>
    <div id="projectbrief">Yet another strings library</div>
   </td>
@@ -312,6 +312,9 @@ constexpr <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a>&#1
 constexpr <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a>&#160;</td><td class="memItemRight" valign="bottom"><b>suffix</b> (E count) const noexcept</td></tr>
 <tr class="memdesc:aae7fc26a525b82e84ab60a2a796efd58"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wraps <code>slice(from_end(count), to_end)</code>. It also allows you to set the boundary using a search method. <br /></td></tr>
 <tr class="separator:aae7fc26a525b82e84ab60a2a796efd58"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad14757c2c353c28d173f820a9171191d" id="r_ad14757c2c353c28d173f820a9171191d"><td class="memItemLeft" align="right" valign="top">constexpr std::tuple&lt; R, R, size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ad14757c2c353c28d173f820a9171191d">before_and_after</a> (E delimeter) const noexcept</td></tr>
+<tr class="memdesc:ad14757c2c353c28d173f820a9171191d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Splits a string into two parts by the given delimiter.  <br /></td></tr>
+<tr class="separator:ad14757c2c353c28d173f820a9171191d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a507a43e6ebcc51e6409874712abbbd63" id="r_a507a43e6ebcc51e6409874712abbbd63"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a507a43e6ebcc51e6409874712abbbd63">mid</a> (size_t from, size_t len=-1) const noexcept</td></tr>
 <tr class="memdesc:a507a43e6ebcc51e6409874712abbbd63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get part of a string as "string chunk".  <br /></td></tr>
 <tr class="separator:a507a43e6ebcc51e6409874712abbbd63"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -567,9 +570,6 @@ constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>is_ascii</b
 <tr class="memitem:ab3f6c202d1c1723297d46a45d82c5808" id="r_ab3f6c202d1c1723297d46a45d82c5808"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="classsimstr_1_1_splitter_base.html">SplitterBase</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ab3f6c202d1c1723297d46a45d82c5808">splitter</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> delimiter) const</td></tr>
 <tr class="memdesc:ab3f6c202d1c1723297d46a45d82c5808"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve a <code>Splitter</code> object by the given splitter, which allows sequential get substrings using the <code>next()</code> method while <code>is_done()</code> is false.  <br /></td></tr>
 <tr class="separator:ab3f6c202d1c1723297d46a45d82c5808"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af93a700258bc7492e53ceb2acf414315" id="r_af93a700258bc7492e53ceb2acf414315"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__storable.html#af93a700258bc7492e53ceb2acf414315">operator const K *</a> () const noexcept</td></tr>
-<tr class="memdesc:af93a700258bc7492e53ceb2acf414315"><td class="mdescLeft">&#160;</td><td class="mdescRight">Conversion operator to a null-terminated C string.  <br /></td></tr>
-<tr class="separator:af93a700258bc7492e53ceb2acf414315"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aed242dbe057042c9f72f9514aaf861ee" id="r_aed242dbe057042c9f72f9514aaf861ee"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1simple__str__nt.html">s_str_nt</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__storable.html#aed242dbe057042c9f72f9514aaf861ee">to_nts</a> (size_t from=0) const</td></tr>
 <tr class="memdesc:aed242dbe057042c9f72f9514aaf861ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get <a class="el" href="structsimstr_1_1simple__str__nt.html" title="A class that claims to refer to a null-terminated string.">simple_str_nt</a> starting at the given character.  <br /></td></tr>
 <tr class="separator:aed242dbe057042c9f72f9514aaf861ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1287,6 +1287,48 @@ requires (!std::is_same_v&lt;O, K&gt;)</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>K - character.</dd></dl>
 <p>Does not check for string boundaries. </p>
+
+</div>
+</div>
+<a id="ad14757c2c353c28d173f820a9171191d" name="ad14757c2c353c28d173f820a9171191d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad14757c2c353c28d173f820a9171191d">&#9670;&#160;</a></span>before_and_after()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::tuple&lt; R, R, size_t &gt; <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::before_and_after </td>
+          <td>(</td>
+          <td class="paramtype">E</td>          <td class="paramname"><span class="paramname"><em>delimeter</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Splits a string into two parts by the given delimiter. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- the type of the returned strings, defaults to str_piece. </td></tr>
+    <tr><td class="paramname">E</td><td>- the delimiter type, deduced from the parameter. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">delimeter</td><td>- the delimiter, a search bound, as in the slice method. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>a tuple where the first element is the part of the original text obtained as prefix(delimeter), the second element is the part of the string remaining after the delimiter, and the third element is the found starting position of the delimiter.</dd></dl>
+<p>If the delimiter is not found, the result depends on the search-bound type: if it is "or empty", the first element will be empty and the second will be the whole string; if it is "or all", the first element will be the whole string and the second will be empty. This can be distinguished from the situation where the delimiter lies exactly on a boundary, making one of the strings empty, by the third returned element: it is str::npos when the delimiter is not found, and not str::npos when the delimiter is found. </p>
 
 </div>
 </div>
@@ -2925,7 +2967,7 @@ template&lt;typename... T&gt; </div>
 <p>The function is used to merge a container of strings into one delimited string. </p><div class="fragment"><div class="line">std::vector&lt;ssa&gt; strings = get_strings();</div>
 <div class="line">ssa delim = get_current_delimiter();</div>
 <div class="line"><span class="keyword">auto</span> line = <a class="code hl_function" href="classsimstr_1_1str__storable.html#a9b002a3618bbfcebc945cef197a397a1">lstringa&lt;200&gt;::join</a>(strings, delimiter);</div>
-<div class="ttc" id="aclasssimstr_1_1str__storable_html_a9b002a3618bbfcebc945cef197a397a1"><div class="ttname"><a href="classsimstr_1_1str__storable.html#a9b002a3618bbfcebc945cef197a397a1">simstr::lstring&lt; u8s, N &gt;::join</a></div><div class="ttdeci">static my_type join(const T &amp;strings, s_str delimiter, bool tail=false, bool skip_empty=false, Args &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> sstring.h:1228</div></div>
+<div class="ttc" id="aclasssimstr_1_1str__storable_html_a9b002a3618bbfcebc945cef197a397a1"><div class="ttname"><a href="classsimstr_1_1str__storable.html#a9b002a3618bbfcebc945cef197a397a1">simstr::lstring&lt; u8s, N &gt;::join</a></div><div class="ttdeci">static my_type join(const T &amp;strings, s_str delimiter, bool tail=false, bool skip_empty=false, Args &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> sstring.h:1257</div></div>
 </div><!-- fragment --><p> It is worth noting that if the separator is known in advance, it is better to use the string expression <code>e_join</code>. </p><div class="fragment"><div class="line">std::vector&lt;ssa&gt; strings = get_strings();</div>
 <div class="line">lstringa&lt;200&gt; line{<a class="code hl_function" href="group___str_exprs.html#gafd2e6b8a52bfe20c0b86d25f9f78cb52">e_join</a>(strings, <span class="stringliteral">&quot;/&quot;</span>)};</div>
 <div class="ttc" id="agroup___str_exprs_html_gafd2e6b8a52bfe20c0b86d25f9f78cb52"><div class="ttname"><a href="group___str_exprs.html#gafd2e6b8a52bfe20c0b86d25f9f78cb52">simstr::e_join</a></div><div class="ttdeci">constexpr auto e_join(const T &amp;s, L &amp;&amp;d)</div><div class="ttdoc">Get a string expression concatenating the strings in the container into a single string with the give...</div><div class="ttdef"><b>Definition</b> strexpr.h:2799</div></div>
@@ -3212,34 +3254,6 @@ template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Substring, <a class="el" href="structsimstr_1_1str__src.html" title="The simplest class of an immutable non-owning string.">str_src</a>. </dd></dl>
-
-</div>
-</div>
-<a id="af93a700258bc7492e53ceb2acf414315" name="af93a700258bc7492e53ceb2acf414315"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af93a700258bc7492e53ceb2acf414315">&#9670;&#160;</a></span>operator const K *()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classsimstr_1_1str__storable.html">simstr::str_storable</a>&lt; K, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, allocator_string &gt;::operator const K * </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Conversion operator to a null-terminated C string. </p>
-<dl class="section return"><dt>Returns</dt><dd>const K* - pointer to the beginning of the string. </dd></dl>
 
 </div>
 </div>

@@ -7,6 +7,7 @@ var structsimstr_1_1str__src =
     [ "as_int", "structsimstr_1_1str__src.html#a4213df62c3208dd26ae540122dcfa45d", null ],
     [ "as_number", "structsimstr_1_1str__src.html#afb99439171e49da0afd461b50ca25317", null ],
     [ "at", "structsimstr_1_1str__src.html#ad2c053de38bf2a0eab39cf1de5b0a21a", null ],
+    [ "before_and_after", "structsimstr_1_1str__src.html#ad14757c2c353c28d173f820a9171191d", null ],
     [ "compare", "structsimstr_1_1str__src.html#a108d9cd0dc24f5d395e838a3ef20d846", null ],
     [ "compare_ia", "structsimstr_1_1str__src.html#a0e5e10ff025504ee5d60e8c77f439003", null ],
     [ "contains", "structsimstr_1_1str__src.html#ac4d712294186e2e181910677ba9c3ca7", null ],

@@ -95,6 +95,7 @@ var searchData=
   ['expr_5fto_5fstd_5fstring_3c_20strexprjoin_3c_20a_2c_20b_20_3e_20_3e_92',['expr_to_std_string&lt; strexprjoin&lt; A, B &gt; &gt;',['../structsimstr_1_1expr__to__std__string.html',1,'simstr']]],
   ['expr_5fto_5fstd_5fstring_3c_20strexprjoin_5fc_3c_20a_2c_20b_2c_20true_20_3e_20_3e_93',['expr_to_std_string&lt; strexprjoin_c&lt; A, B, true &gt; &gt;',['../structsimstr_1_1expr__to__std__string.html',1,'simstr']]],
   ['expr_5futf_94',['expr_utf',['../structsimstr_1_1expr__utf.html',1,'simstr']]],
-  ['expressions_95',['Expressions',['../group___str_exprs.html',1,'String Expressions'],['../index.html#autotoc_md49',1,'String Expressions'],['../overview.html#autotoc_md74',1,'String Expressions']]],
-  ['expressions_96',['expressions',['../group___convert_to_str_expr.html',1,'Converting types to string expressions'],['../overview.html#autotoc_md86',1,'Your own string expressions']]]
+  ['expr_5futf_3c_20from_2c_20k_20_3e_95',['expr_utf&lt; From, K &gt;',['../structsimstr_1_1expr__utf.html',1,'simstr']]],
+  ['expressions_96',['Expressions',['../group___str_exprs.html',1,'String Expressions'],['../index.html#autotoc_md49',1,'String Expressions'],['../overview.html#autotoc_md74',1,'String Expressions']]],
+  ['expressions_97',['expressions',['../group___convert_to_str_expr.html',1,'Converting types to string expressions'],['../overview.html#autotoc_md86',1,'Your own string expressions']]]
 ];

@@ -50,6 +50,7 @@ var namespacesimstr =
     [ "str_storable", "classsimstr_1_1str__storable.html", "classsimstr_1_1str__storable" ],
     [ "strexprjoin", "structsimstr_1_1strexprjoin.html", null ],
     [ "strexprjoin_c", "structsimstr_1_1strexprjoin__c.html", null ],
+    [ "to_utf", "structsimstr_1_1to__utf.html", null ],
     [ "storable_str", "conceptsimstr_1_1storable__str.html", null ],
     [ "mutable_str", "conceptsimstr_1_1mutable__str.html", null ],
     [ "immutable_str", "conceptsimstr_1_1immutable__str.html", null ],

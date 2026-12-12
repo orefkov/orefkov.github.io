@@ -4,7 +4,7 @@ var searchData=
   ['less_5fia_1',['less_ia',['../classsimstr_1_1str__src__algs.html#a44ede528e694988f26555e91cf9a1ca2',1,'simstr::str_src_algs']]],
   ['less_5fiu_2',['less_iu',['../classsimstr_1_1str__algs.html#a4e79e99462478b57d62873f7942ff2b6',1,'simstr::str_algs']]],
   ['local_20string_3',['Класс lstring&lt;K, N, forShared&gt; (local string)',['../overview.html#autotoc_md29',1,'']]],
-  ['localcapacity_4',['LocalCapacity',['../classsimstr_1_1lstring.html#a67179d07cf629efc4c02502369985ba6ae0156729d0c9b54b6917deaf5b6c30c0',1,'simstr::lstring']]],
+  ['localcapacity_4',['LocalCapacity',['../classsimstr_1_1lstring.html#a2be8d42ca8175c4b1a92e27b980909a0ae0156729d0c9b54b6917deaf5b6c30c0',1,'simstr::lstring']]],
   ['lookup_5',['lookup',['../classsimstr_1_1hash_str_map.html#ae5c5ac53a1e131d8e57155a7c8b60878',1,'simstr::hashStrMap::lookup(simple_str&lt; K &gt; key, Dst &amp;val) const'],['../classsimstr_1_1hash_str_map.html#a5ccf84520908a2a092acddd818691d1a',1,'simstr::hashStrMap::lookup(const InStore &amp;key, Dst &amp;val) const']]],
   ['lower_6',['lower',['../classsimstr_1_1str__mutable.html#ac0c4239efb3b35bfcb99b61feff08156',1,'simstr::str_mutable']]],
   ['lower_5fonly_5fascii_7',['lower_only_ascii',['../classsimstr_1_1str__mutable.html#a21f5a8e01bd18d94b873390bdd5eee8d',1,'simstr::str_mutable']]],

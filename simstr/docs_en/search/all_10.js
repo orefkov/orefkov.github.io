@@ -8,7 +8,7 @@ var searchData=
   ['library_5',['Simstr library',['../overview.html#autotoc_md68',1,'']]],
   ['literals_20and_20searching_20in_20tt_20std_3a_3astring_5fview_20tt_6',['Adding multiple literals and searching in &lt;tt&gt;std::string_view&lt;/tt&gt;',['../index.html#autotoc_md53',1,'']]],
   ['local_20string_7',['Class lstring&lt;K, N, forShared&gt; (local string)',['../overview.html#autotoc_md73',1,'']]],
-  ['localcapacity_8',['LocalCapacity',['../classsimstr_1_1lstring.html#a67179d07cf629efc4c02502369985ba6ae0156729d0c9b54b6917deaf5b6c30c0',1,'simstr::lstring']]],
+  ['localcapacity_8',['LocalCapacity',['../classsimstr_1_1lstring.html#a2be8d42ca8175c4b1a92e27b980909a0ae0156729d0c9b54b6917deaf5b6c30c0',1,'simstr::lstring']]],
   ['lookup_9',['lookup',['../classsimstr_1_1hash_str_map.html#ae5c5ac53a1e131d8e57155a7c8b60878',1,'simstr::hashStrMap::lookup(simple_str&lt; K &gt; key, Dst &amp;val) const'],['../classsimstr_1_1hash_str_map.html#a5ccf84520908a2a092acddd818691d1a',1,'simstr::hashStrMap::lookup(const InStore &amp;key, Dst &amp;val) const']]],
   ['lower_10',['lower',['../classsimstr_1_1str__mutable.html#ac0c4239efb3b35bfcb99b61feff08156',1,'simstr::str_mutable']]],
   ['lower_5fonly_5fascii_11',['lower_only_ascii',['../classsimstr_1_1str__mutable.html#a21f5a8e01bd18d94b873390bdd5eee8d',1,'simstr::str_mutable']]],

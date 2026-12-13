@@ -32,7 +32,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">simstr<span id="projectnumber">&#160;2.2.1</span>
+   <div id="projectname">simstr<span id="projectnumber">&#160;2.2.2</span>
    </div>
    <div id="projectbrief">Yet another strings library</div>
   </td>
@@ -107,7 +107,7 @@ $(function(){initNavTree('sstring_8h_source.html',''); initResizable(true); });
 </div><!--header-->
 <div class="contents">
 <div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/*</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment">* ver. 2.2.1</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment">* ver. 2.2.2</span></div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> * (c) Проект &quot;SimStr&quot;, Александр Орефков orefkov@gmail.com</span></div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> * Классы для работы со строками</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment">* (c) Project &quot;SimStr&quot;, Aleksandr Orefkov orefkov@gmail.com</span></div>
@@ -2920,7 +2920,7 @@ $(function(){initNavTree('sstring_8h_source.html',''); initResizable(true); });
 <div class="line"><a id="l04040" name="l04040"></a><span class="lineno"> 4040</span>};</div>
 <div class="line"><a id="l04041" name="l04041"></a><span class="lineno"> 4041</span> </div>
 <div class="line"><a id="l04042" name="l04042"></a><span class="lineno"> 4042</span><span class="keyword">template</span>&lt;<span class="keyword">typename</span> K&gt;</div>
-<div class="line"><a id="l04043" name="l04043"></a><span class="lineno"> 4043</span><span class="keyword">consteval</span> simple_str_nt&lt;K&gt; select_str(simple_str_nt&lt;u8s&gt; s8, simple_str_nt&lt;ubs&gt; sb, simple_str_nt&lt;uws&gt; sw, simple_str_nt&lt;u16s&gt; s16, simple_str_nt&lt;u32s&gt; s32) {</div>
+<div class="line"><a id="l04043" name="l04043"></a><span class="lineno"> 4043</span><span class="keyword">constexpr</span> simple_str_nt&lt;K&gt; select_str(simple_str_nt&lt;u8s&gt; s8, simple_str_nt&lt;ubs&gt; sb, simple_str_nt&lt;uws&gt; sw, simple_str_nt&lt;u16s&gt; s16, simple_str_nt&lt;u32s&gt; s32) {</div>
 <div class="line"><a id="l04044" name="l04044"></a><span class="lineno"> 4044</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (std::is_same_v&lt;K, u8s&gt;)</div>
 <div class="line"><a id="l04045" name="l04045"></a><span class="lineno"> 4045</span>        <span class="keywordflow">return</span> s8;</div>
 <div class="line"><a id="l04046" name="l04046"></a><span class="lineno"> 4046</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (std::is_same_v&lt;K, ubs&gt;)</div>

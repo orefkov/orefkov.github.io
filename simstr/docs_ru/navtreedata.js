@@ -26,38 +26,7 @@ var NAVTREE =
 [
   [ "simstr", "index.html", [
     [ "Библиотека simstr.", "index.html", "index" ],
-    [ "Обзор", "overview.html", [
-      [ "Строки в С++", "overview.html#autotoc_md19", [
-        [ "Что было и есть", "overview.html#autotoc_md20", [
-          [ "Ресурсы", "overview.html#autotoc_md21", null ],
-          [ "Мутабельность / иммутабельность", "overview.html#autotoc_md22", null ],
-          [ "Конкатенация строк", "overview.html#autotoc_md23", null ]
-        ] ],
-        [ "Библиотека simstr", "overview.html#autotoc_md24", [
-          [ "Классы строк.", "overview.html#autotoc_md25", [
-            [ "Первый самый простой класс строки называется, естественно, simple_str :)", "overview.html#autotoc_md26", null ],
-            [ "Второй класс — simple_str_nt", "overview.html#autotoc_md27", null ],
-            [ "Класс sstring (shared string).", "overview.html#autotoc_md28", null ],
-            [ "Класс lstring<K, N, forShared> (local string)", "overview.html#autotoc_md29", null ]
-          ] ],
-          [ "Строковые выражения", "overview.html#autotoc_md30", [
-            [ "expr_spaces<ТипСимвола, КоличествоСимволов, Символ = ' '>{}", "overview.html#autotoc_md31", null ],
-            [ "expr_pad<ТипСимвола>{КоличествоСимволов, Символ = ' '}", "overview.html#autotoc_md32", null ],
-            [ "e_repeat{Str, count}", "overview.html#autotoc_md33", null ],
-            [ "e_choice(bool Condition, StrExpr1, StrExpr2)", "overview.html#autotoc_md34", null ],
-            [ "e_if(bool Condition, StrExpr1)", "overview.html#autotoc_md35", null ],
-            [ "expr_num<ТипСимвола>(ЦелоеЧисло)", "overview.html#autotoc_md36", null ],
-            [ "expr_real<ТипСимвола>(ВещественноеЧисло)", "overview.html#autotoc_md37", null ],
-            [ "e_join<bool ПослеПоследнего = false, bool ТолькоНеПустые = false>>(контейнер, \"Разделитель\")", "overview.html#autotoc_md38", null ],
-            [ "e_repl(ИсходнаяСтрока, \"Искать\", \"Заменять\")", "overview.html#autotoc_md39", null ],
-            [ "expr_replaced<ТипСимвола>{ИсходнаяСтрока, Искать, Заменять}", "overview.html#autotoc_md40", null ],
-            [ "empty_expr<ТипСимвола>", "overview.html#autotoc_md41", null ],
-            [ "Свои строковые выражения", "overview.html#autotoc_md42", null ]
-          ] ],
-          [ "Класс chunked_string_builder", "overview.html#autotoc_md43", null ]
-        ] ]
-      ] ]
-    ] ],
+    [ "Обзор", "overview.html", null ],
     [ "Разделы", "topics.html", "topics" ],
     [ "Пространства имен", "namespaces.html", [
       [ "Пространства имен", "namespaces.html", "namespaces_dup" ],
@@ -95,11 +64,11 @@ var NAVTREEINDEX =
 "classsimstr_1_1str__algs.html#a04f84dcbffe55415e07ee3c091a6f485",
 "classsimstr_1_1str__mutable.html#a3240c4342cc4fa0de4126d1446501647",
 "classsimstr_1_1str__src__algs.html#ad63f315c4a97ee6ad1e2b045b9f5f9e0",
-"namespacesimstr.html#aec4049f7a35e108ee30fe55700958e1c",
-"structsimstr_1_1simple__str.html#aab67ba06c8637f93984e45cf349c3eb8",
-"structsimstr_1_1simple__str__nt.html#aab075ec80bbd4ec7891787d40244738e",
-"structsimstr_1_1str__src.html#aba1e40f82af4d790c464be5338396d63",
-"structsimstr_1_1str__src__nt.html#ad14757c2c353c28d173f820a9171191d"
+"namespacesimstr.html#ae3c157cbd5d5a19c0014f9ebf2f4454c",
+"structsimstr_1_1simple__str.html#ab6a66a7877b07e9f95d91c71077fdf48",
+"structsimstr_1_1simple__str__nt.html#ab6a66a7877b07e9f95d91c71077fdf48",
+"structsimstr_1_1str__src.html#ad14757c2c353c28d173f820a9171191d",
+"structsimstr_1_1str__src__nt.html#ae37c68155961c5c7b1609aa1b873b8d3"
 ];
 
 var SYNCONMSG = 'нажмите на выключить для синхронизации панелей';

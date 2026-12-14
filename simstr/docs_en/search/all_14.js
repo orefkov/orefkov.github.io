@@ -1,12 +1,14 @@
 var searchData=
 [
-  ['parsing_20numbers_0',['Splitting strings into parts, parsing numbers',['../index.html#autotoc_md56',1,'']]],
-  ['parts_20parsing_20numbers_1',['Splitting strings into parts, parsing numbers',['../index.html#autotoc_md56',1,'']]],
-  ['place_2',['place',['../classsimstr_1_1str__src__algs.html#af893677739e0d24418f6acc0a29090cc',1,'simstr::str_src_algs']]],
-  ['portion_5fstore_3',['portion_store',['../structsimstr_1_1chunked__string__builder_1_1portion__store.html',1,'simstr::chunked_string_builder']]],
-  ['prefix_4',['prefix',['../classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22',1,'simstr::str_src_algs']]],
-  ['prefix_5fin_5',['prefix_in',['../classsimstr_1_1str__src__algs.html#ae37c68155961c5c7b1609aa1b873b8d3',1,'simstr::str_src_algs']]],
-  ['prepend_6',['prepend',['../classsimstr_1_1str__mutable.html#a37c3fa40f6a3f82eb83e0b7c61f1a0fd',1,'simstr::str_mutable::prepend(str_piece other)'],['../classsimstr_1_1str__mutable.html#aab2f039d8eb7f384b96ceb0d7f55cf7c',1,'simstr::str_mutable::prepend(const A &amp;expr)'],['../namespacesimstr_1_1str.html#a5fb93ccbf4f2bc1ca6db244ef11c3047',1,'simstr::str::prepend()']]],
-  ['printf_7',['printf',['../classsimstr_1_1str__mutable.html#a3f4c37cfab5e6a48dd47c8e7754e6530',1,'simstr::str_mutable::printf()'],['../classsimstr_1_1sstring.html#a7addc04fbbc6bca788260b7b8ae9de36',1,'simstr::sstring::printf()']]],
-  ['printf_5ffrom_8',['printf_from',['../classsimstr_1_1str__mutable.html#a875205d5df5bc2d8b825ba8edd79b22a',1,'simstr::str_mutable']]]
+  ['remove_0',['remove',['../classsimstr_1_1str__mutable.html#a5eb2a4a250dc0fe4c7c71ecd51745259',1,'simstr::str_mutable']]],
+  ['remove_5fprefix_1',['remove_prefix',['../structsimstr_1_1simple__str.html#a71ad322b41b70f1d49e735e2e5456c16',1,'simstr::simple_str::remove_prefix()'],['../structsimstr_1_1str__src.html#ab4ff0d4c1878dbb3e3238887eaf3ecae',1,'simstr::str_src::remove_prefix()']]],
+  ['remove_5fsuffix_2',['remove_suffix',['../structsimstr_1_1simple__str.html#a442986ca3c3ff2e67b53240cca4d2cd6',1,'simstr::simple_str::remove_suffix()'],['../structsimstr_1_1str__src.html#ae4ac00f370e1b9fe2f283d9a97dd8fb2',1,'simstr::str_src::remove_suffix()']]],
+  ['replace_3',['replace',['../classsimstr_1_1str__mutable.html#ac0ee55594becb6b2c2b98df722cc7a33',1,'simstr::str_mutable::replace()'],['../namespacesimstr_1_1str.html#ad6f51f3eac15eafa21d00aa3b10c81f7',1,'simstr::str::replace(std::basic_string&lt; K, std::char_traits&lt; K &gt;, A &gt; &amp;str, T &amp;&amp;pattern, const E &amp;repl, size_t offset=0, size_t max_count=-1)'],['../namespacesimstr_1_1str.html#a0be21b9e8525cd67515fb5a2dc78c6ba',1,'simstr::str::replace(std::basic_string&lt; K, std::char_traits&lt; K &gt;, A &gt; &amp;str, str_src&lt; K &gt; pattern, str_src&lt; K &gt; repl, size_t offset=0, size_t max_count=-1)']]],
+  ['replace_5ffrom_4',['replace_from',['../classsimstr_1_1str__mutable.html#ad86b3a4c468f51e3ab3f7ba9e8786f9f',1,'simstr::str_mutable']]],
+  ['replaced_5',['replaced',['../classsimstr_1_1str__src__algs.html#a606b0373189a0fb89bce3801e972e46a',1,'simstr::str_src_algs']]],
+  ['replaced_5ffrom_6',['replaced_from',['../classsimstr_1_1str__storable.html#aafdcc9ae62c73be2c37e4a40c3366ded',1,'simstr::str_storable']]],
+  ['replacements_7',['Addition with replacements',['../index.html#autotoc_md30',1,'']]],
+  ['reserve_8',['reserve',['../classsimstr_1_1lstring.html#ae9b8b36c694de6015158b41d597e7551',1,'simstr::lstring']]],
+  ['reserve_5fno_5fpreserve_9',['reserve_no_preserve',['../classsimstr_1_1lstring.html#aa0c80a142e77e0927ab5a17a17ff5ef7',1,'simstr::lstring']]],
+  ['reset_10',['reset',['../classsimstr_1_1lstring.html#a2bcefdd6cce80dcd8983731dafd881b4',1,'simstr::lstring::reset()'],['../classsimstr_1_1chunked__string__builder.html#a867a801a119be85afd237ac67dabea28',1,'simstr::chunked_string_builder::reset()']]]
 ];

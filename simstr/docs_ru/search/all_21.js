@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['заменять_0',['Заменять',['../overview.html#autotoc_md39',1,'e_repl(ИсходнаяСтрока, &quot;Искать&quot;, &quot;Заменять&quot;)'],['../overview.html#autotoc_md40',1,'expr_replaced&lt;ТипСимвола&gt;{ИсходнаяСтрока, Искать, Заменять}']]],
-  ['заменами_1',['Сложение с заменами',['../index.html#autotoc_md11',1,'']]]
+  ['литералов_20и_20поиск_20в_20tt_20std_3a_3astring_5fview_20tt_0',['Сложение нескольких литералов и поиск в &lt;tt&gt;std::string_view&lt;/tt&gt;',['../index.html#autotoc_md9',1,'']]]
 ];

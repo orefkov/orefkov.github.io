@@ -32,7 +32,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">simstr<span id="projectnumber">&#160;2.2.3</span>
+   <div id="projectname">simstr<span id="projectnumber">&#160;2.2.4</span>
    </div>
    <div id="projectbrief">Yet another strings library</div>
   </td>
@@ -132,6 +132,11 @@ template&lt;typename T, size_t N = const_lit_for&lt;K, T&gt;::Count&gt; </td></t
 <tr class="memitem:aff5ce7e6dccd651ec25b1e7870fbd9c1"><td class="memTemplItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memTemplItemRight" valign="bottom"><b>str_src</b> (T &amp;&amp;v) noexcept</td></tr>
 <tr class="memdesc:aff5ce7e6dccd651ec25b1e7870fbd9c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор из строкового литерала. <br /></td></tr>
 <tr class="separator:aff5ce7e6dccd651ec25b1e7870fbd9c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aefd2d4697ed2b02e2f3e23b243d31238" id="r_aefd2d4697ed2b02e2f3e23b243d31238"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; <br />
+requires is_one_of_type&lt;std::remove_cvref_t&lt;T&gt;, const K*, K*&gt;::value</td></tr>
+<tr class="memitem:aefd2d4697ed2b02e2f3e23b243d31238"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#aefd2d4697ed2b02e2f3e23b243d31238">str_src</a> (T &amp;&amp;p)=delete</td></tr>
+<tr class="memdesc:aefd2d4697ed2b02e2f3e23b243d31238"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запрет конструирования из C-строки.  <br /></td></tr>
+<tr class="separator:aefd2d4697ed2b02e2f3e23b243d31238"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abbb8b3a48bec23dd544f3b3a1a7f8a19" id="r_abbb8b3a48bec23dd544f3b3a1a7f8a19"><td class="memItemLeft" align="right" valign="top"><a id="abbb8b3a48bec23dd544f3b3a1a7f8a19" name="abbb8b3a48bec23dd544f3b3a1a7f8a19"></a>
 constexpr&#160;</td><td class="memItemRight" valign="bottom"><b>str_src</b> (const K *p, size_t l) noexcept</td></tr>
 <tr class="memdesc:abbb8b3a48bec23dd544f3b3a1a7f8a19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор из указателя и длины. <br /></td></tr>
@@ -491,7 +496,47 @@ struct simstr::str_src&lt; K &gt;</div><p>Простейший класс имм
   </table>
   </dd>
 </dl>
-</div><h2 class="groupheader">Методы</h2>
+</div><h2 class="groupheader">Конструктор(ы)</h2>
+<a id="aefd2d4697ed2b02e2f3e23b243d31238" name="aefd2d4697ed2b02e2f3e23b243d31238"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefd2d4697ed2b02e2f3e23b243d31238">&#9670;&#160;</a></span>str_src()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<div class="memtemplate">
+template&lt;typename T&gt; <br />
+requires is_one_of_type&lt;std::remove_cvref_t&lt;T&gt;, const K*, K*&gt;::value</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1str__src.html">simstr::str_src</a>&lt; K &gt;::str_src </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Запрет конструирования из C-строки. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p</td><td>- указатель на C-строку.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Без этого запрета C-строка попадает в конструктор от std::basic_string_view (у string_view конструктор от указателя неявный), и <code><a class="el" href="structsimstr_1_1str__src.html" title="Простейший класс иммутабельной не владеющей строки.">str_src</a> t{cstr};</code> компилируется, неявно вызывая strlen в обход замысла, что C-строки принимает только *_nt-класс. Удалённый конструктор с точным соответствием типа перекрывает этот путь. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
 <a id="a4213df62c3208dd26ae540122dcfa45d" name="a4213df62c3208dd26ae540122dcfa45d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4213df62c3208dd26ae540122dcfa45d">&#9670;&#160;</a></span>as_int()</h2>
 

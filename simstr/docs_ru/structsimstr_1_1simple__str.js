@@ -1,6 +1,7 @@
 var structsimstr_1_1simple__str =
 [
     [ "simple_str", "structsimstr_1_1simple__str.html#a18e2078848ba4717b310a53aabf0f8c3", null ],
+    [ "simple_str", "structsimstr_1_1simple__str.html#aed5b8e1b82fb17e9fc5856d5493d299e", null ],
     [ "simple_str", "structsimstr_1_1simple__str.html#aa32e0b92f11278541d23c664a2a38752", null ],
     [ "simple_str", "structsimstr_1_1simple__str.html#aadf998cb7041ac3fcd4b31496a1d7832", null ],
     [ "simple_str", "structsimstr_1_1simple__str.html#a93ae416459c71d77b44ec1522e46ed61", null ],

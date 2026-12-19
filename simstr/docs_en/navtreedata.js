@@ -26,7 +26,38 @@ var NAVTREE =
 [
   [ "simstr", "index.html", [
     [ "Simstr lib.", "index.html", "index" ],
-    [ "Overview", "overview.html", null ],
+    [ "Overview", "overview.html", [
+      [ "Strings in C++", "overview.html#autotoc_md63", [
+        [ "What was and is", "overview.html#autotoc_md64", [
+          [ "Resources", "overview.html#autotoc_md65", null ],
+          [ "Mutability / immutability", "overview.html#autotoc_md66", null ],
+          [ "String concatenation", "overview.html#autotoc_md67", null ]
+        ] ],
+        [ "Simstr library", "overview.html#autotoc_md68", [
+          [ "String classes.", "overview.html#autotoc_md69", [
+            [ "The first simplest string class is called, of course, simple_str :)", "overview.html#autotoc_md70", null ],
+            [ "The second class is simple_str_nt", "overview.html#autotoc_md71", null ],
+            [ "Sstring class (shared string).", "overview.html#autotoc_md72", null ],
+            [ "Class lstring<K, N, forShared> (local string)", "overview.html#autotoc_md73", null ]
+          ] ],
+          [ "String Expressions", "overview.html#autotoc_md74", [
+            [ "expr_spaces<CharacterType, NumberOfCharacters, Symbol = ' '>{}", "overview.html#autotoc_md75", null ],
+            [ "expr_pad<CharacterType>{NumberOfCharacters, Symbol = ' '}", "overview.html#autotoc_md76", null ],
+            [ "e_repeat{Str, count}", "overview.html#autotoc_md77", null ],
+            [ "e_choice(bool Condition, StrExpr1, StrExpr2)", "overview.html#autotoc_md78", null ],
+            [ "e_if(bool Condition, StrExpr1)", "overview.html#autotoc_md79", null ],
+            [ "expr_num<CharacterType>(Integer)", "overview.html#autotoc_md80", null ],
+            [ "expr_real<CharacterType>(RealNumber)", "overview.html#autotoc_md81", null ],
+            [ "e_join<bool AfterLast = false, bool OnlyNotEmpty = false>>(container, \"Separator\")", "overview.html#autotoc_md82", null ],
+            [ "e_repl(OriginalString, \"Search\", \"Replace\")", "overview.html#autotoc_md83", null ],
+            [ "expr_replaced<CharacterType>{OriginalString, Search, Replace}", "overview.html#autotoc_md84", null ],
+            [ "empty_expr<CharacterType>", "overview.html#autotoc_md85", null ],
+            [ "Your own string expressions", "overview.html#autotoc_md86", null ]
+          ] ],
+          [ "Class chunked_string_builder", "overview.html#autotoc_md87", null ]
+        ] ]
+      ] ]
+    ] ],
     [ "Topics", "topics.html", "topics" ],
     [ "Namespaces", "namespaces.html", [
       [ "Namespace List", "namespaces.html", "namespaces_dup" ],
@@ -64,11 +95,11 @@ var NAVTREEINDEX =
 "classsimstr_1_1str__algs.html#a04f84dcbffe55415e07ee3c091a6f485",
 "classsimstr_1_1str__mutable.html#a3240c4342cc4fa0de4126d1446501647",
 "classsimstr_1_1str__src__algs.html#ad63f315c4a97ee6ad1e2b045b9f5f9e0",
-"namespacesimstr.html#ae3c157cbd5d5a19c0014f9ebf2f4454c",
-"structsimstr_1_1simple__str.html#ab6a66a7877b07e9f95d91c71077fdf48",
-"structsimstr_1_1simple__str__nt.html#ab6a66a7877b07e9f95d91c71077fdf48",
-"structsimstr_1_1str__src.html#ad14757c2c353c28d173f820a9171191d",
-"structsimstr_1_1str__src__nt.html#ae37c68155961c5c7b1609aa1b873b8d3"
+"namespacesimstr.html#aec4049f7a35e108ee30fe55700958e1c",
+"structsimstr_1_1simple__str.html#aab67ba06c8637f93984e45cf349c3eb8",
+"structsimstr_1_1simple__str__nt.html#aaa61ff70e56e36e6721dadac9bfd3f52",
+"structsimstr_1_1str__src.html#ab630d62252bf1210f573a8c7222942c8",
+"structsimstr_1_1str__src__nt.html#ace8f275b33545d2491850f49ba3b7876"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

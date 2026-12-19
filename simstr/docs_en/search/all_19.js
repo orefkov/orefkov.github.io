@@ -1,9 +1,7 @@
 var searchData=
 [
-  ['where_20it_20is_20already_20used_0',['Where it is already used',['../index.html#autotoc_md37',1,'']]],
-  ['with_1',['with',['../classsimstr_1_1str__mutable.html#a43a9104a71b1593fea01f6eff162fec4',1,'simstr::str_mutable']]],
-  ['with_20conditions_2',['Addition with conditions',['../index.html#autotoc_md29',1,'']]],
-  ['with_20numbers_3',['Adding strings with numbers',['../index.html#autotoc_md26',1,'']]],
-  ['with_20numbers_20in_20hex_20format_4',['Adding strings with numbers in hex format',['../index.html#autotoc_md27',1,'']]],
-  ['with_20replacements_5',['Addition with replacements',['../index.html#autotoc_md30',1,'']]]
+  ['vformat_0',['vformat',['../classsimstr_1_1str__mutable.html#a4c0ab4a1d48cbf3b7c3474a4bf28569c',1,'simstr::str_mutable::vformat()'],['../classsimstr_1_1sstring.html#abebd675d7e83e75c271113dd48115980',1,'simstr::sstring::vformat()']]],
+  ['vformat_5ffrom_1',['vformat_from',['../classsimstr_1_1str__mutable.html#a7cf2545d9002b51989700a64d7aaff0e',1,'simstr::str_mutable']]],
+  ['vformat_5fn_2',['vformat_n',['../classsimstr_1_1str__mutable.html#a85893478637a79c79321e5c15cab9763',1,'simstr::str_mutable']]],
+  ['via_20fetchcontent_3',['Connection via FetchContent',['../index.html#autotoc_md60',1,'']]]
 ];

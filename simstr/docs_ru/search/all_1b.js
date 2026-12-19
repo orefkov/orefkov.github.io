@@ -1,9 +1,4 @@
 var searchData=
 [
-  ['возможности_20библиотеки_0',['Основные возможности библиотеки',['../index.html#autotoc_md3',1,'']]],
-  ['выражения_1',['выражения',['../group___convert_to_str_expr.html',1,'Конвертация типов в в строковые выражения'],['../group___str_exprs.html',1,'Строковые выражения'],['../index.html#autotoc_md5',1,'Строковые выражения']]],
-  ['в_20в_20строковые_20выражения_2',['Конвертация типов в в строковые выражения',['../group___convert_to_str_expr.html',1,'']]],
-  ['в_20строковые_20выражения_3',['Конвертация типов в в строковые выражения',['../group___convert_to_str_expr.html',1,'']]],
-  ['в_20hex_20формате_4',['Сложение строк с числами в hex-формате',['../index.html#autotoc_md8',1,'']]],
-  ['в_20tt_20std_3a_3astring_5fview_20tt_5',['Сложение нескольких литералов и поиск в &lt;tt&gt;std::string_view&lt;/tt&gt;',['../index.html#autotoc_md9',1,'']]]
+  ['_7esstring_0',['~sstring',['../classsimstr_1_1sstring.html#af3e986175aeb545eabcc5fbcfc11f72f',1,'simstr::sstring']]]
 ];

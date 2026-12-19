@@ -32,7 +32,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">simstr<span id="projectnumber">&#160;2.2.3</span>
+   <div id="projectname">simstr<span id="projectnumber">&#160;2.2.4</span>
    </div>
    <div id="projectbrief">Yet another strings library</div>
   </td>
@@ -133,6 +133,11 @@ template&lt;typename T, size_t N = const_lit_for&lt;K, T&gt;::Count&gt; </td></t
 <tr class="memitem:a18e2078848ba4717b310a53aabf0f8c3"><td class="memTemplItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memTemplItemRight" valign="bottom"><b>simple_str</b> (T &amp;&amp;v) noexcept</td></tr>
 <tr class="memdesc:a18e2078848ba4717b310a53aabf0f8c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor from a string literal. <br /></td></tr>
 <tr class="separator:a18e2078848ba4717b310a53aabf0f8c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aed5b8e1b82fb17e9fc5856d5493d299e" id="r_aed5b8e1b82fb17e9fc5856d5493d299e"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; <br />
+requires is_one_of_type&lt;std::remove_cvref_t&lt;T&gt;, const K*, K*&gt;::value</td></tr>
+<tr class="memitem:aed5b8e1b82fb17e9fc5856d5493d299e"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#aed5b8e1b82fb17e9fc5856d5493d299e">simple_str</a> (T &amp;&amp;p)=delete</td></tr>
+<tr class="memdesc:aed5b8e1b82fb17e9fc5856d5493d299e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prohibit construction from a C-string.  <br /></td></tr>
+<tr class="separator:aed5b8e1b82fb17e9fc5856d5493d299e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa32e0b92f11278541d23c664a2a38752" id="r_aa32e0b92f11278541d23c664a2a38752"><td class="memItemLeft" align="right" valign="top"><a id="aa32e0b92f11278541d23c664a2a38752" name="aa32e0b92f11278541d23c664a2a38752"></a>
 constexpr&#160;</td><td class="memItemRight" valign="bottom"><b>simple_str</b> (const K *p, size_t l) noexcept</td></tr>
 <tr class="memdesc:aa32e0b92f11278541d23c664a2a38752"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor from pointer and length. <br /></td></tr>
@@ -528,7 +533,47 @@ struct simstr::simple_str&lt; K &gt;</div><p>The simplest immutable non-owning s
   </table>
   </dd>
 </dl>
-</div><h2 class="groupheader">Member Function Documentation</h2>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="aed5b8e1b82fb17e9fc5856d5493d299e" name="aed5b8e1b82fb17e9fc5856d5493d299e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed5b8e1b82fb17e9fc5856d5493d299e">&#9670;&#160;</a></span>simple_str()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<div class="memtemplate">
+template&lt;typename T&gt; <br />
+requires is_one_of_type&lt;std::remove_cvref_t&lt;T&gt;, const K*, K*&gt;::value</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1simple__str.html">simstr::simple_str</a>&lt; K &gt;::simple_str </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Prohibit construction from a C-string. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p</td><td>- pointer to a C-string.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Without this prohibition a C-string gets into the std::basic_string_view constructor (string_view has an implicit pointer constructor), so <code><a class="el" href="structsimstr_1_1simple__str.html" title="The simplest immutable non-owning string class.">simple_str</a> t{cstr};</code> compiles, implicitly calling strlen against the design that only *_nt classes accept C-strings. The deleted exactly-matching pointer constructor blocks this path (for a template, unlike a non-template overload, literals stay). </p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Function Documentation</h2>
 <a id="a4213df62c3208dd26ae540122dcfa45d" name="a4213df62c3208dd26ae540122dcfa45d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4213df62c3208dd26ae540122dcfa45d">&#9670;&#160;</a></span>as_int()</h2>
 

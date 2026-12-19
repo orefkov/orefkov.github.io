@@ -32,7 +32,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">simstr<span id="projectnumber">&#160;2.2.3</span>
+   <div id="projectname">simstr<span id="projectnumber">&#160;2.2.4</span>
    </div>
    <div id="projectbrief">Yet another strings library</div>
   </td>
@@ -106,17 +106,17 @@ $(function(){initNavTree('index.html',''); initResizable(true); });
   <div class="headertitle"><div class="title">Simstr lib. </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><h1><a class="anchor" id="autotoc_md19"></a>
+<div class="textblock"><h1><a class="anchor" id="autotoc_md44"></a>
 simstr - String Object and Function Library</h1>
 <p><span class="obfuscator"><a href="readme_ru.md">Russian | По-русски</a></span></p>
 <p><a href="https://github.com/orefkov/simstr/actions/workflows/cmake-multi-platform.yml"><img src="https://github.com/orefkov/simstr/actions/workflows/cmake-multi-platform.yml/badge.svg" alt="CMake on multiple platforms" style="pointer-events: none;" class="inline"/></a></p>
-<p>Version 2.2.3</p>
+<p>Version 2.2.4</p>
 <h2>Speed up your work with strings by 2-10 times!</h2>
 <p>This library contains a modern implementation of several types of string objects and various algorithms for working with strings. </p>
-<h2><a class="anchor" id="autotoc_md20"></a>
+<h2><a class="anchor" id="autotoc_md45"></a>
 Generated Documentation</h2>
 <p><a href="https://orefkov.github.io/simstr/docs_en/">Located here</a></p>
-<h2><a class="anchor" id="autotoc_md21"></a>
+<h2><a class="anchor" id="autotoc_md46"></a>
 Brief Description</h2>
 <p>The goal of the library is to make working with strings in C++ as simple and easy as in many other languages, especially scripting languages, while maintaining optimality and performance at the level of C and C++, and even improving them.</p>
 <p>It's no secret that working with strings in C++ often causes pain. The <code>std::string</code> class is often inconvenient or inefficient. Many functions that are usually necessary when working with strings are simply not there, and everyone has to write them themselves. Even concatenating <code>std::string</code> and <code>std::string_view</code> became possible only with C++26. That's why I started creating this library for myself around 2012, and now I'm ready to share it with all C++ developers.</p>
@@ -128,7 +128,7 @@ Brief Description</h2>
 </ul>
 <p>The library does not pretend to be a "changed header and everything worked better" - it gets along well with standard strings and does not change the behavior of existing code working with them. I tried to make many methods in it compatible with <code>std::string</code> and <code>std::string_view</code>, but I didn't bother with this much. Rewriting your code to work with <code>simstr</code> will require some effort, but I assure you that it will pay off. And thanks to compatibility with standard strings, this work can be done in stages, in small pieces. Creating new code for working with strings with its use is easy and enjoyable :)</p>
 <p>The main difference between <code>simstr</code> and <code>std::string</code> is that not a single universal class is used for working with strings, but several types of objects, each of which is good for its own purposes, and at the same time interact well with each other. If you actively used <code>std::string_view</code> and understood its advantages and disadvantages compared to <code>std::string</code>, then the <code>simstr</code> approach will also be clear to you.</p>
-<h2><a class="anchor" id="autotoc_md22"></a>
+<h2><a class="anchor" id="autotoc_md47"></a>
 Key Features of the Library</h2>
 <p>When using only <code>#include "simstr/strexpr.h"</code>:</p><ul>
 <li>Support for working with strings <code>char</code>, <code>char8_t</code>, <code>char16_t</code>, <code>char32_t</code>, <code>wchar_t</code>.</li>
@@ -163,7 +163,7 @@ Key Features of the Library</h2>
 <li>Contains minimal Unicode support when converting <code>upper</code>, <code>lower</code> and case-insensitive string comparison. Works only for characters of the first Unicode plane (up to 0xFFFF), and when changing the case, cases are not taken into account when one code point can be converted into several, that is, the case conversion of characters corresponds to <code>std::towupper</code>, <code>std::towlower</code> for the unicode locale, only faster and can work with any type of characters.</li>
 <li>Implemented <code>hash map</code> for string type keys, based on <code>std::unordered_map</code>, with the possibility of more efficient storage and comparison of keys compared to <code>std::string</code> keys. Supports the possibility of case-insensitive comparison of keys (Ascii or minimal Unicode (see previous paragraph)).</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md23"></a>
+<h2><a class="anchor" id="autotoc_md48"></a>
 Benchmarks</h2>
 <p>Benchmarks are performed using the <a href="https://github.com/google/benchmark">Google benchmark</a> framework. I tried to make measurements for the most typical operations that occur in normal work. I took measurements on my equipment, under Windows and Linux (in WSL), using MSVC, Clang, GCC compilers. Third-party results are welcome. I also took measurements in WASM, built in Emscripten. I draw attention to the fact that a 32-bit build is built under WASM in Emscripten, which means that the sizes of SSO buffers in objects are smaller.</p>
 <p>On the <a href="https://github.com/orefkov/simstr/releases">release page</a> you can download binary builds of benchmarks and run them on your equipment.</p>
@@ -172,13 +172,13 @@ Benchmarks</h2>
 <li><a href="bench/bench_str.cpp">Benchmark source code</a></li>
 <li><a href="https://orefkov.github.io/simstr/results.html">Benchmark results</a></li>
 </ul>
-<h2><a class="anchor" id="autotoc_md24"></a>
+<h2><a class="anchor" id="autotoc_md49"></a>
 String Expressions</h2>
 <p>These are special objects that efficiently implement string concatenation using <code>operator+</code>. The main principle, due to which efficient work is achieved - no matter how many operands are included in the entire expression, no temporary (intermediate) strings are created, the total length of the entire result is calculated only once, memory is allocated for the result character buffer only once, after which the characters are copied directly to the result buffer to its place. No memory reallocations, no moving characters in various intermediate buffers - everything is as efficient as possible. Thanks to the capabilities of C++ templates and operator overloading, the expression is written as close as possible to the usual syntax for adding strings. In addition, there are special overloads for adding string objects and string literals, strings and numbers, for copying with replacement, for merging containers of strings and much more. Thanks to the extensibility of this system, it is possible to create new options for building strings, and development is constantly ongoing.</p>
 <p>All string objects from <code>simstr</code> are themselves string expressions, that is, they can be used in concatenation operations string expressions directly. Standard strings (<code>std::basic_string</code>, <code>std::basic_string_view</code>) can also serve as operands in addition operations with string expressions. Or they can be easily converted into a string expression by placing them in front of them unary <code>+</code>.</p>
-<h2><a class="anchor" id="autotoc_md25"></a>
+<h2><a class="anchor" id="autotoc_md50"></a>
 Usage Examples</h2>
-<h3><a class="anchor" id="autotoc_md26"></a>
+<h3><a class="anchor" id="autotoc_md51"></a>
 Adding strings with numbers</h3>
 <div class="fragment"><div class="line">std::string s1 = <span class="stringliteral">&quot;start &quot;</span>;</div>
 <div class="line"><span class="keywordtype">int</span> i;</div>
@@ -189,7 +189,7 @@ Adding strings with numbers</h3>
 <div class="line">    std::string str = +s1 + i + <span class="stringliteral">&quot; end&quot;</span>;</div>
 </div><!-- fragment --><p> <code>+s1</code> - converts <code>std::string</code> into an object - a string expression for which there is an efficient concatenation with numbers and string literals.</p>
 <p>According to benchmarks, <a href="https://orefkov.github.io/simstr/results.html#bs70109915512075798510">acceleration 1.6 - 2 times</a>.</p>
-<h3><a class="anchor" id="autotoc_md27"></a>
+<h3><a class="anchor" id="autotoc_md52"></a>
 Adding strings with numbers in hex format</h3>
 <div class="fragment"><div class="line">....</div>
 <div class="line"><span class="comment">// Was</span></div>
@@ -197,7 +197,7 @@ Adding strings with numbers in hex format</h3>
 <div class="line"><span class="comment">// Became</span></div>
 <div class="line">    std::string str = +s1 + e_hex&lt;HexFlags::Short&gt;(i) + <span class="stringliteral">&quot; end&quot;</span>;</div>
 </div><!-- fragment --><p> Acceleration by <a href="https://orefkov.github.io/simstr/results.html#bs146911715078927772520"><b>9 - 14 times!!!</b></a></p>
-<h3><a class="anchor" id="autotoc_md28"></a>
+<h3><a class="anchor" id="autotoc_md53"></a>
 Adding multiple literals and searching in <code>std::string_view</code></h3>
 <div class="fragment"><div class="line"><span class="comment">// It was like this</span></div>
 <div class="line"><span class="keywordtype">size_t</span> find_pos(std::string_view src, std::string_view name) {</div>
@@ -218,7 +218,7 @@ Adding multiple literals and searching in <code>std::string_view</code></h3>
 <div class="line">}</div>
 </div><!-- fragment --><p> <code>ssa</code> - alias for <code>simple_str&lt;char&gt;</code> - analogue of <code>std::string_view</code>, allows you to accept as a function parameter with minimal costs any string object that does not need to be modified or passed to the C-API: <code>std::string</code>, <code>std::string_view</code>, <code>"string literal"</code>, <code>simple_str_nt</code>, <code>sstring</code>, <code>lstring</code>. Also, since it is also a "string expression", it allows you to easily build concatenations with its participation.</p>
 <p>According to measurements, <a href="https://orefkov.github.io/simstr/results.html#bs68116594352702954700">acceleration 1.5 - 9 times</a>.</p>
-<h3><a class="anchor" id="autotoc_md29"></a>
+<h3><a class="anchor" id="autotoc_md54"></a>
 Addition with conditions</h3>
 <div class="fragment"><div class="line"><span class="comment">// Was</span></div>
 <div class="line">std::string buildTypeName(std::string_view type_name, <span class="keywordtype">size_t</span> prec, <span class="keywordtype">size_t</span> scale) {</div>
@@ -257,7 +257,7 @@ Addition with conditions</h3>
 <div class="line">}</div>
 <div class="ttc" id="agroup___str_exprs_html_ga1f2bd93f7c79b2c59ddf5adb18246751"><div class="ttname"><a href="group___str_exprs.html#ga1f2bd93f7c79b2c59ddf5adb18246751">simstr::e_if</a></div><div class="ttdeci">constexpr expr_if&lt; A &gt; e_if(bool c, const A &amp;a)</div><div class="ttdoc">Creating a conditional string expression expr_if.</div><div class="ttdef"><b>Definition</b> strexpr.h:1564</div></div>
 </div><!-- fragment --><p> When <code>prec != 0</code>, <a href="https://orefkov.github.io/simstr/results.html#bs145290966789248325200">acceleration 1.5 - 2.2 times</a>.</p>
-<h3><a class="anchor" id="autotoc_md30"></a>
+<h3><a class="anchor" id="autotoc_md55"></a>
 Addition with replacements</h3>
 <div class="fragment"><div class="line"><span class="comment">// Was</span></div>
 <div class="line"><span class="comment">// There is no standard analogue of the replace function from other programming languages, let&#39;s write our own &quot;head-on&quot;.</span></div>
@@ -283,9 +283,9 @@ Addition with replacements</h3>
 <div class="line">std::string make_str_exp(std::string_view from, std::string_view pattern, std::string_view repl) {</div>
 <div class="line">    <span class="keywordflow">return</span> <span class="stringliteral">&quot;&lt;&quot;</span> + <a class="code hl_function" href="group___str_exprs.html#gafb0987b3c98cd839334c33bc1c94bead">e_repl</a>(from, pattern, repl) + <span class="stringliteral">&quot;&gt;&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup___str_exprs_html_gafb0987b3c98cd839334c33bc1c94bead"><div class="ttname"><a href="group___str_exprs.html#gafb0987b3c98cd839334c33bc1c94bead">simstr::e_repl</a></div><div class="ttdeci">constexpr auto e_repl(A &amp;&amp;w, T &amp;&amp;p, X &amp;&amp;r)</div><div class="ttdoc">Get a string expression that generates a string with all occurrences of a given substring replaced.</div><div class="ttdef"><b>Definition</b> strexpr.h:6231</div></div>
+<div class="ttc" id="agroup___str_exprs_html_gafb0987b3c98cd839334c33bc1c94bead"><div class="ttname"><a href="group___str_exprs.html#gafb0987b3c98cd839334c33bc1c94bead">simstr::e_repl</a></div><div class="ttdeci">constexpr auto e_repl(A &amp;&amp;w, T &amp;&amp;p, X &amp;&amp;r)</div><div class="ttdoc">Get a string expression that generates a string with all occurrences of a given substring replaced.</div><div class="ttdef"><b>Definition</b> strexpr.h:6251</div></div>
 </div><!-- fragment --><p> <a href="https://orefkov.github.io/simstr/results.html#bs54035654251116789780">Acceleration from 1.5 times and higher</a> - depending on the content of the strings.</p>
-<h3><a class="anchor" id="autotoc_md31"></a>
+<h3><a class="anchor" id="autotoc_md56"></a>
 Splitting strings into parts, parsing numbers</h3>
 <div class="fragment"><div class="line"><span class="comment">// Was - split the string by delimiter and calculate the sum of numbers</span></div>
 <div class="line"><span class="keywordtype">int</span> split_and_calc_total_str(std::string_view numbers, std::string_view delimiter) {</div>
@@ -317,7 +317,7 @@ Splitting strings into parts, parsing numbers</h3>
 <li><a href="https://github.com/orefkov/simstr/blob/main/bench/bench_str.cpp">benchmarks</a></li>
 <li><a href="https://github.com/orefkov/simstr/blob/main/bench/process_result.cpp">utility for preparing html</a> from benchmark results.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md32"></a>
+<h2><a class="anchor" id="autotoc_md57"></a>
 Main Objects of the Library</h2>
 <p>Available with any use:</p><ul>
 <li><code>simple_str&lt;K&gt;</code> - the simplest string (or piece of string), immutable, not owning, analogue of <code>std::string_view</code>.</li>
@@ -328,7 +328,7 @@ Main Objects of the Library</h2>
 <li><code>lstring&lt;K, N&gt;</code> - local string, mutable, owning, with a specified size of the SSO buffer.</li>
 </ul>
 <p>When connecting only <code><a class="el" href="strexpr_8h_source.html">strexpr.h</a></code> - the types <code>simple_str&lt;K&gt;</code> and <code>simple_str_nt&lt;K&gt;</code> do not contain methods for working with UTF and Unicode.</p>
-<h2><a class="anchor" id="autotoc_md33"></a>
+<h2><a class="anchor" id="autotoc_md58"></a>
 Articles</h2>
 <ul>
 <li>Overview and introduction</li>
@@ -336,12 +336,12 @@ Articles</h2>
 <li><a href="https://habr.com/ru/articles/935590">Overview article on Habr</a> (on Russian)</li>
 <li><a href="https://habr.com/ru/articles/936468/">Description of the applied technique "Expression Templates"</a>(on Russian)</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md34"></a>
+<h2><a class="anchor" id="autotoc_md59"></a>
 Usage</h2>
 <p>The library can be used partially, simply by taking the file <code>"include/simstr/strexpr.h"</code> and including it in your sources </p><div class="fragment"><div class="line"><span class="preprocessor">#include &quot;include/simstr/strexpr.h&quot;</span></div>
 </div><!-- fragment --><p> This will only connect string expressions and simplified implementations of <code>simple_str</code> and <code>simple_str_nt</code>, without UTF and Unicode functions.</p>
 <p>The full version of the <code>simstr</code> library consists of three header files and two source files. You can connect as a CMake project via <code>add_subdirectory</code> (the <code>simstr</code> library), you can simply include the files in your project. Building also requires <a href="https://github.com/simdutf/simdutf">simdutf</a> (when using CMake it is downloaded automatically).</p>
-<h3><a class="anchor" id="autotoc_md35"></a>
+<h3><a class="anchor" id="autotoc_md60"></a>
 Connection via FetchContent</h3>
 <div class="fragment"><div class="line">function(add_simstr)</div>
 <div class="line">    set(SIMSTR_BUILD_TESTS OFF)</div>
@@ -350,8 +350,8 @@ Connection via FetchContent</h3>
 <div class="line">        <a class="code hl_namespace" href="namespacesimstr.html">simstr</a></div>
 <div class="line">        GIT_REPOSITORY https:<span class="comment">//github.com/orefkov/simstr.git</span></div>
 <div class="line">        GIT_SHALLOW TRUE</div>
-<div class="line">        GIT_TAG tags/rel2.2.3# Specify the desired release</div>
-<div class="line">        FIND_PACKAGE_ARGS NAMES <a class="code hl_namespace" href="namespacesimstr.html">simstr</a> 2.2.3</div>
+<div class="line">        GIT_TAG tags/rel2.2.4# Specify the desired release</div>
+<div class="line">        FIND_PACKAGE_ARGS NAMES <a class="code hl_namespace" href="namespacesimstr.html">simstr</a> 2.2.4</div>
 <div class="line">    )</div>
 <div class="line">    FetchContent_MakeAvailable(<a class="code hl_namespace" href="namespacesimstr.html">simstr</a>)</div>
 <div class="line">endfunction()</div>
@@ -362,10 +362,10 @@ Connection via FetchContent</h3>
 <div class="ttc" id="anamespacesimstr_html"><div class="ttname"><a href="namespacesimstr.html">simstr</a></div><div class="ttdoc">Library namespace.</div><div class="ttdef"><b>Definition</b> sstring.cpp:12</div></div>
 </div><!-- fragment --><p>The library is also included in <a href="https://vcpkg.io">vcpkg</a>, connected as <code>orefkov-simstr</code>.</p>
 <p>For <code>simstr</code> to work, a compiler of the standard no lower than C++20 is required - concepts and std::format are used. The work was checked under Windows on MSVC-19 and Clang-19, under Linux - on GCC-13 and Clang-21. The work in WASM was also checked, built in Emscripten 4.0.6, Clang-21.</p>
-<h2><a class="anchor" id="autotoc_md36"></a>
+<h2><a class="anchor" id="autotoc_md61"></a>
 Convenient Debugging</h2>
 <p>Along with the library, two files are supplied that make viewing simstr string objects in debuggers more convenient.\ More details are described here.</p>
-<h2><a class="anchor" id="autotoc_md37"></a>
+<h2><a class="anchor" id="autotoc_md62"></a>
 Where it is already used</h2>
 <p>Simstr is also used in my projects:</p><ul>
 <li><a href="https://github.com/orefkov/simjson">simjson</a> - a library for simple work with JSON using simstr strings.</li>

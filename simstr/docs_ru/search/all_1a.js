@@ -1,7 +1,4 @@
 var searchData=
 [
-  ['бенчмарки_0',['Бенчмарки',['../index.html#autotoc_md4',1,'']]],
-  ['библиотека_20simstr_1',['Библиотека simstr.',['../index.html',1,'']]],
-  ['библиотека_20строковых_20объектов_20и_20функций_2',['simstr - библиотека строковых объектов и функций',['../index.html#autotoc_md0',1,'']]],
-  ['библиотеки_3',['библиотеки',['../index.html#autotoc_md3',1,'Основные возможности библиотеки'],['../index.html#autotoc_md13',1,'Основные объекты библиотеки']]]
+  ['with_0',['with',['../classsimstr_1_1str__mutable.html#a43a9104a71b1593fea01f6eff162fec4',1,'simstr::str_mutable']]]
 ];

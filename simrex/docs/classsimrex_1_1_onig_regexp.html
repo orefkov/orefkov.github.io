@@ -1,0 +1,947 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.13.2"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>simrex: Шаблон класса simrex::OnigRegexp&lt; K &gt;</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">simrex<span id="projectnumber">&#160;1.1.3</span>
+   </div>
+   <div id="projectbrief">Simstr wrapper for Oniguruma regexp</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.13.2 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){initNavTree('classsimrex_1_1_onig_regexp.html',''); initResizable(true); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="classsimrex_1_1_onig_regexp-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Шаблон класса simrex::OnigRegexp&lt; K &gt;</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс для работы с oniguruma регэкспами  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="onig_8h_source.html">onig.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:af27126f59dc42976ea7a413a27f5a199" id="r_af27126f59dc42976ea7a413a27f5a199"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af27126f59dc42976ea7a413a27f5a199">OnigRegexp</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_type</a> pattern)</td></tr>
+<tr class="memdesc:af27126f59dc42976ea7a413a27f5a199"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создает объект Onig Regexp.  <br /></td></tr>
+<tr class="separator:af27126f59dc42976ea7a413a27f5a199"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a554ca2c8095b439dc507e754e6524b" id="r_a9a554ca2c8095b439dc507e754e6524b"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9a554ca2c8095b439dc507e754e6524b">search</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_type</a> text, size_t offset=0)</td></tr>
+<tr class="memdesc:a9a554ca2c8095b439dc507e754e6524b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Поиск положения первого вхождения.  <br /></td></tr>
+<tr class="separator:a9a554ca2c8095b439dc507e754e6524b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab0150caa95cf110030eafe05f5a13a25" id="r_ab0150caa95cf110030eafe05f5a13a25"><td class="memItemLeft" align="right" valign="top">SIMREX_API size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab0150caa95cf110030eafe05f5a13a25">count_of</a> (const <a class="el" href="structsimstr_1_1simple__str.html">str_type</a> &amp;text, size_t maxCount=-1, size_t offset=0)</td></tr>
+<tr class="memdesc:ab0150caa95cf110030eafe05f5a13a25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Посчитать количество вхождений.  <br /></td></tr>
+<tr class="separator:ab0150caa95cf110030eafe05f5a13a25"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4247e47983f3f1415f49cdcb97cfa16a" id="r_a4247e47983f3f1415f49cdcb97cfa16a"><td class="memTemplParams" colspan="2">template&lt;StrType&lt; K &gt; T = str_type&gt; </td></tr>
+<tr class="memitem:a4247e47983f3f1415f49cdcb97cfa16a"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a4247e47983f3f1415f49cdcb97cfa16a">first_founded</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_type</a> text, size_t offset=0) const</td></tr>
+<tr class="memdesc:a4247e47983f3f1415f49cdcb97cfa16a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Текст первого найденного вхождения.  <br /></td></tr>
+<tr class="separator:a4247e47983f3f1415f49cdcb97cfa16a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75f0e494c44cbe18f84ba5fb7686e621" id="r_a75f0e494c44cbe18f84ba5fb7686e621"><td class="memItemLeft" align="right" valign="top">SIMREX_API std::vector&lt; <a class="el" href="structsimstr_1_1simple__str.html">str_type</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75f0e494c44cbe18f84ba5fb7686e621">all_founded</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_type</a> text, size_t offset=0, size_t maxCount=-1) const</td></tr>
+<tr class="memdesc:a75f0e494c44cbe18f84ba5fb7686e621"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить тексты всех найденных вхождений, без разделения на подгруппы.  <br /></td></tr>
+<tr class="separator:a75f0e494c44cbe18f84ba5fb7686e621"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac84d7ff24f736f2b0497aeab1a75dc0b" id="r_ac84d7ff24f736f2b0497aeab1a75dc0b"><td class="memTemplParams" colspan="2">template&lt;StrType&lt; K &gt; T&gt; </td></tr>
+<tr class="memitem:ac84d7ff24f736f2b0497aeab1a75dc0b"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ac84d7ff24f736f2b0497aeab1a75dc0b">all_founded</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_type</a> text, size_t offset=0, size_t maxCount=-1) const</td></tr>
+<tr class="memdesc:ac84d7ff24f736f2b0497aeab1a75dc0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить тексты всех найденных вхождений, без разделения на подгруппы, в заданном типе.  <br /></td></tr>
+<tr class="separator:ac84d7ff24f736f2b0497aeab1a75dc0b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a754c6d32cae581af1de48dc45e8a38a4" id="r_a754c6d32cae581af1de48dc45e8a38a4"><td class="memItemLeft" align="right" valign="top">SIMREX_API std::vector&lt; <a class="el" href="structsimstr_1_1simple__str.html">str_type</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a754c6d32cae581af1de48dc45e8a38a4">texts_in_first_match</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_type</a> text, size_t offset=0) const</td></tr>
+<tr class="memdesc:a754c6d32cae581af1de48dc45e8a38a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить текст первого найденного вхождения вместе с текстами подгрупп.  <br /></td></tr>
+<tr class="separator:a754c6d32cae581af1de48dc45e8a38a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a887187bf3ceae52aba2d855d78d0f4" id="r_a9a887187bf3ceae52aba2d855d78d0f4"><td class="memTemplParams" colspan="2">template&lt;StrType&lt; K &gt; T&gt; </td></tr>
+<tr class="memitem:a9a887187bf3ceae52aba2d855d78d0f4"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a9a887187bf3ceae52aba2d855d78d0f4">texts_in_first_match</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_type</a> text, size_t offset=0) const</td></tr>
+<tr class="memdesc:a9a887187bf3ceae52aba2d855d78d0f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить текст первого найденного вхождения вместе с текстами подгрупп.  <br /></td></tr>
+<tr class="separator:a9a887187bf3ceae52aba2d855d78d0f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a72ab2f92425fabf23280ebd8aa3b9b" id="r_a1a72ab2f92425fabf23280ebd8aa3b9b"><td class="memItemLeft" align="right" valign="top">SIMREX_API std::vector&lt; std::vector&lt; <a class="el" href="structsimstr_1_1simple__str.html">str_type</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a72ab2f92425fabf23280ebd8aa3b9b">texts_in_all_matches</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_type</a> text, size_t offset=0, size_t maxCount=-1) const</td></tr>
+<tr class="memdesc:a1a72ab2f92425fabf23280ebd8aa3b9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить тексты всех найденных вхождений вместе с подгруппами.  <br /></td></tr>
+<tr class="separator:a1a72ab2f92425fabf23280ebd8aa3b9b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afe4f1786a60eeded850b6e7a1a33dde2" id="r_afe4f1786a60eeded850b6e7a1a33dde2"><td class="memTemplParams" colspan="2">template&lt;StrType&lt; K &gt; T&gt; </td></tr>
+<tr class="memitem:afe4f1786a60eeded850b6e7a1a33dde2"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; T &gt; &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#afe4f1786a60eeded850b6e7a1a33dde2">texts_in_all_matches</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_type</a> text, size_t offset=0, size_t maxCount=-1) const</td></tr>
+<tr class="memdesc:afe4f1786a60eeded850b6e7a1a33dde2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить тексты всех найденных вхождений вместе с подгруппами.  <br /></td></tr>
+<tr class="separator:afe4f1786a60eeded850b6e7a1a33dde2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e337480325d7e16a73ed5cd7da10276" id="r_a1e337480325d7e16a73ed5cd7da10276"><td class="memItemLeft" align="right" valign="top">SIMREX_API std::vector&lt; std::pair&lt; size_t, <a class="el" href="structsimstr_1_1simple__str.html">str_type</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e337480325d7e16a73ed5cd7da10276">first_match</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_type</a> text, size_t offset=0) const</td></tr>
+<tr class="memdesc:a1e337480325d7e16a73ed5cd7da10276"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить всю информацию о первом найденном вхождении.  <br /></td></tr>
+<tr class="separator:a1e337480325d7e16a73ed5cd7da10276"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3725335c746de504a6e5b9eb7ab0b388" id="r_a3725335c746de504a6e5b9eb7ab0b388"><td class="memTemplParams" colspan="2">template&lt;StrType&lt; K &gt; T&gt; </td></tr>
+<tr class="memitem:a3725335c746de504a6e5b9eb7ab0b388"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; std::pair&lt; size_t, T &gt; &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a3725335c746de504a6e5b9eb7ab0b388">first_match</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_type</a> text, size_t offset=0) const</td></tr>
+<tr class="memdesc:a3725335c746de504a6e5b9eb7ab0b388"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить всю информацию о первом найденном вхождении.  <br /></td></tr>
+<tr class="separator:a3725335c746de504a6e5b9eb7ab0b388"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac041d9eea349b51e0bada17a6dd49ab0" id="r_ac041d9eea349b51e0bada17a6dd49ab0"><td class="memItemLeft" align="right" valign="top">SIMREX_API std::vector&lt; std::vector&lt; std::pair&lt; size_t, <a class="el" href="structsimstr_1_1simple__str.html">str_type</a> &gt; &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac041d9eea349b51e0bada17a6dd49ab0">all_matches</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_type</a> text, size_t offset=0, size_t maxCount=-1) const</td></tr>
+<tr class="memdesc:ac041d9eea349b51e0bada17a6dd49ab0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить всю информацию о всех найденных вхождениях.  <br /></td></tr>
+<tr class="separator:ac041d9eea349b51e0bada17a6dd49ab0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75081b8358132ea0c19beff75b1e4bc2" id="r_a75081b8358132ea0c19beff75b1e4bc2"><td class="memTemplParams" colspan="2">template&lt;StrType&lt; K &gt; T&gt; </td></tr>
+<tr class="memitem:a75081b8358132ea0c19beff75b1e4bc2"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; std::pair&lt; size_t, T &gt; &gt; &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a75081b8358132ea0c19beff75b1e4bc2">all_matches</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_type</a> text, size_t offset=0, size_t maxCount=-1) const</td></tr>
+<tr class="memdesc:a75081b8358132ea0c19beff75b1e4bc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить всю информацию о всех найденных вхождениях.  <br /></td></tr>
+<tr class="separator:a75081b8358132ea0c19beff75b1e4bc2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3921b79ff327e611c6a3428820728aed" id="r_a3921b79ff327e611c6a3428820728aed"><td class="memTemplParams" colspan="2">template&lt;StrType&lt; K &gt; U, typename T = std::remove_cvref_t&lt;U&gt;&gt; <br />
+requires storable_str&lt;T, K&gt;</td></tr>
+<tr class="memitem:a3921b79ff327e611c6a3428820728aed"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a3921b79ff327e611c6a3428820728aed">replace</a> (U &amp;&amp;text, <a class="el" href="structsimstr_1_1simple__str.html">str_type</a> replText, size_t offset=0, size_t maxCount=-1, bool substGroups=true) const</td></tr>
+<tr class="memdesc:a3921b79ff327e611c6a3428820728aed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Заменить вхождения на заданный текст.  <br /></td></tr>
+<tr class="separator:a3921b79ff327e611c6a3428820728aed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0dee124c53fd134da3661cf7b69bf411" id="r_a0dee124c53fd134da3661cf7b69bf411"><td class="memTemplParams" colspan="2">template&lt;StrType&lt; K &gt; U, typename T = std::remove_cvref_t&lt;U&gt;&gt; <br />
+requires storable_str&lt;T, K&gt;</td></tr>
+<tr class="memitem:a0dee124c53fd134da3661cf7b69bf411"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a0dee124c53fd134da3661cf7b69bf411">replace_cb</a> (U &amp;&amp;text, auto replacer, size_t offset=0, size_t maxCount=-1) const</td></tr>
+<tr class="memdesc:a0dee124c53fd134da3661cf7b69bf411"><td class="mdescLeft">&#160;</td><td class="mdescRight">Заменить вхождения на текст, возвращаемый из функции обработчика.  <br /></td></tr>
+<tr class="separator:a0dee124c53fd134da3661cf7b69bf411"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename K&gt;<br />
+class simrex::OnigRegexp&lt; K &gt;</div><p>Класс для работы с oniguruma регэкспами </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- тип символов </td></tr>
+  </table>
+  </dd>
+</dl>
+</div><h2 class="groupheader">Конструктор(ы)</h2>
+<a id="af27126f59dc42976ea7a413a27f5a199" name="af27126f59dc42976ea7a413a27f5a199"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af27126f59dc42976ea7a413a27f5a199">&#9670;&#160;</a></span>OnigRegexp()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::OnigRegexp </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>pattern</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Создает объект Onig Regexp. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pattern</td><td>- регулярное выражение. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
+<a id="a75f0e494c44cbe18f84ba5fb7686e621" name="a75f0e494c44cbe18f84ba5fb7686e621"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75f0e494c44cbe18f84ba5fb7686e621">&#9670;&#160;</a></span>all_founded() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; typename <a class="el" href="classsimrex_1_1_onig_regexp.html">OnigRegexp</a>&lt; K &gt;::str_type &gt; <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::all_founded </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получить тексты всех найденных вхождений, без разделения на подгруппы. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+    <tr><td class="paramname">maxCount</td><td>- максимальное количество для ограничения поиска. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>std::vector&lt;simple_str&lt;K&gt;&gt; - вектор с текстами всех найденных вхождений. </dd></dl>
+
+</div>
+</div>
+<a id="ac84d7ff24f736f2b0497aeab1a75dc0b" name="ac84d7ff24f736f2b0497aeab1a75dc0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac84d7ff24f736f2b0497aeab1a75dc0b">&#9670;&#160;</a></span>all_founded() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<div class="memtemplate">
+template&lt;StrType&lt; K &gt; T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; T &gt; <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::all_founded </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить тексты всех найденных вхождений, без разделения на подгруппы, в заданном типе. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>- тип текста в возвращаемом результате. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+    <tr><td class="paramname">maxCount</td><td>- максимальное количество для ограничения поиска. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>std::vector&lt;T&gt; - вектор с текстами всех найденных вхождений. </dd></dl>
+
+</div>
+</div>
+<a id="ac041d9eea349b51e0bada17a6dd49ab0" name="ac041d9eea349b51e0bada17a6dd49ab0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac041d9eea349b51e0bada17a6dd49ab0">&#9670;&#160;</a></span>all_matches() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; std::vector&lt; std::pair&lt; size_t, typename <a class="el" href="classsimrex_1_1_onig_regexp.html">OnigRegexp</a>&lt; K &gt;::str_type &gt; &gt; &gt; <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::all_matches </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получить всю информацию о всех найденных вхождениях. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+    <tr><td class="paramname">maxCount</td><td>- максимальное количество для ограничения поиска. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>std::vector&lt;std::vector&lt;std::pair&lt;size_t, simple_str&lt;K&gt;&gt;&gt;&gt; - массив со всеми вхождениями, в котором каждый элемент - массив, описывающий вхождение, в котором первый элемент описывает всё вхождение, а следующие - подгруппы вхождения. Описание представляет собой пару, первый элемент которой - позиция начала вхождения, второй - текст вхождения. </dd></dl>
+
+</div>
+</div>
+<a id="a75081b8358132ea0c19beff75b1e4bc2" name="a75081b8358132ea0c19beff75b1e4bc2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75081b8358132ea0c19beff75b1e4bc2">&#9670;&#160;</a></span>all_matches() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<div class="memtemplate">
+template&lt;StrType&lt; K &gt; T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; std::vector&lt; std::pair&lt; size_t, T &gt; &gt; &gt; <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::all_matches </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить всю информацию о всех найденных вхождениях. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>- тип текста в возвращаемом результате, по умолчанию <a class="el" href="structsimstr_1_1simple__str.html" title="Простейший класс иммутабельной не владеющей строки.">simple_str&lt;K&gt;</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+    <tr><td class="paramname">maxCount</td><td>- максимальное количество для ограничения поиска. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>std::vector&lt;std::vector&lt;std::pair&lt;size_t, T&gt;&gt;&gt; - массив со всеми вхождениями, в котором каждый элемент - массив, описывающий вхождение, в котором первый элемент описывает всё вхождение, а следующие - подгруппы вхождения. Описание представляет собой пару, первый элемент которой - позиция начала вхождения, второй - текст вхождения. </dd></dl>
+
+</div>
+</div>
+<a id="ab0150caa95cf110030eafe05f5a13a25" name="ab0150caa95cf110030eafe05f5a13a25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab0150caa95cf110030eafe05f5a13a25">&#9670;&#160;</a></span>count_of()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::count_of </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structsimstr_1_1simple__str.html">str_type</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Посчитать количество вхождений. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">maxCount</td><td>- максимальное количество для ограничения поиска. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>количество найденных вхождений. </dd></dl>
+
+</div>
+</div>
+<a id="a4247e47983f3f1415f49cdcb97cfa16a" name="a4247e47983f3f1415f49cdcb97cfa16a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4247e47983f3f1415f49cdcb97cfa16a">&#9670;&#160;</a></span>first_founded()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<div class="memtemplate">
+template&lt;StrType&lt; K &gt; T = str_type&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::first_founded </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Текст первого найденного вхождения. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>- тип текста в возвращаемом результате, по умолчанию <a class="el" href="structsimstr_1_1simple__str.html" title="Простейший класс иммутабельной не владеющей строки.">simple_str&lt;K&gt;</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>T - текст найденного вхождения, или пустую строку, если не найдено. </dd></dl>
+
+</div>
+</div>
+<a id="a1e337480325d7e16a73ed5cd7da10276" name="a1e337480325d7e16a73ed5cd7da10276"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e337480325d7e16a73ed5cd7da10276">&#9670;&#160;</a></span>first_match() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; std::pair&lt; size_t, typename <a class="el" href="classsimrex_1_1_onig_regexp.html">OnigRegexp</a>&lt; K &gt;::str_type &gt; &gt; <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::first_match </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получить всю информацию о первом найденном вхождении. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>std::vector&lt;std::pair&lt;size_t, simple_str&lt;K&gt;&gt;&gt; - массив, в котором первый элемент описывает всё вхождение, а следующие - подгруппы вхождения. Описание представляет собой пару, первый элемент которой - позиция начала вхождения, второй - текст вхождения. </dd></dl>
+
+</div>
+</div>
+<a id="a3725335c746de504a6e5b9eb7ab0b388" name="a3725335c746de504a6e5b9eb7ab0b388"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3725335c746de504a6e5b9eb7ab0b388">&#9670;&#160;</a></span>first_match() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<div class="memtemplate">
+template&lt;StrType&lt; K &gt; T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; std::pair&lt; size_t, T &gt; &gt; <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::first_match </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить всю информацию о первом найденном вхождении. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>- тип текста в возвращаемом результате, по умолчанию <a class="el" href="structsimstr_1_1simple__str.html" title="Простейший класс иммутабельной не владеющей строки.">simple_str&lt;K&gt;</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>std::vector&lt;std::pair&lt;size_t, T&gt;&gt; - массив, в котором первый элемент описывает всё вхождение, а следующие - подгруппы вхождения. Описание представляет собой пару, первый элемент которой - позиция начала вхождения, второй - текст вхождения. </dd></dl>
+
+</div>
+</div>
+<a id="a3921b79ff327e611c6a3428820728aed" name="a3921b79ff327e611c6a3428820728aed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3921b79ff327e611c6a3428820728aed">&#9670;&#160;</a></span>replace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<div class="memtemplate">
+template&lt;StrType&lt; K &gt; U, typename T = std::remove_cvref_t&lt;U&gt;&gt; <br />
+requires storable_str&lt;T, K&gt;</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::replace </td>
+          <td>(</td>
+          <td class="paramtype">U &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>replText</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>substGroups</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Заменить вхождения на заданный текст. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">U</td><td>- тип исходного текста, выводится из аргумента. </td></tr>
+    <tr><td class="paramname">T</td><td>- тип результата. По умолчанию имеет тип исходного текста, если исходный тип - владеющий (sstring, lstring). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- исходный текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">replText</td><td>- текст, которым заменять найденные вхождения. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+    <tr><td class="paramname">maxCount</td><td>- максимальное количество для ограничения поиска. </td></tr>
+    <tr><td class="paramname">substGroups</td><td>- обрабатывать в тексте замены шаблон вставки подгрупп. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>текст, полученный из исходного текста заменой найденных вхождений на заданный шаблон. При substGroups == true, в шаблоне помимо постоянного текста можно указывать номера подгрупп, вместо них будут вставлены найденные подгруппы: $N - подгруппы от 0 до 9 ($1, $2 и т.п.). ${NNN} - подгруппы от 0 до N (${10}, ${12} и т.п.). $$ - вставляет один $. $Любые другие варианты - вставляются как есть. </dd></dl>
+
+</div>
+</div>
+<a id="a0dee124c53fd134da3661cf7b69bf411" name="a0dee124c53fd134da3661cf7b69bf411"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0dee124c53fd134da3661cf7b69bf411">&#9670;&#160;</a></span>replace_cb()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<div class="memtemplate">
+template&lt;StrType&lt; K &gt; U, typename T = std::remove_cvref_t&lt;U&gt;&gt; <br />
+requires storable_str&lt;T, K&gt;</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::replace_cb </td>
+          <td>(</td>
+          <td class="paramtype">U &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">auto</td>          <td class="paramname"><span class="paramname"><em>replacer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Заменить вхождения на текст, возвращаемый из функции обработчика. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">U</td><td>- тип исходного текста, выводится из аргумента. </td></tr>
+    <tr><td class="paramname">T</td><td>- тип результата. По умолчанию имеет тип исходного текста, если исходный тип - владеющий (sstring, lstring). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- исходный текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">replacer</td><td>- функция, получающая информацию о вхождении и возвращающая текст, которым будет заменено вхождение. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+    <tr><td class="paramname">maxCount</td><td>- максимальное количество для ограничения поиска. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>текст, полученный из исходного текста заменой найденных вхождений на текст, возвращаемый функцией обработчиком.</dd></dl>
+<p>функция обработчик получает информацию о вхождении в виде вектора пар, первый элемент вектора - описывает всё вхождение, последующие - подгруппы вхождения. Каждая пара содержит позицию начала текста, и сам найденный текст. Вернуть же она должна текст, который будет вставлен вместо вхождения. </p>
+
+</div>
+</div>
+<a id="a9a554ca2c8095b439dc507e754e6524b" name="a9a554ca2c8095b439dc507e754e6524b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a554ca2c8095b439dc507e754e6524b">&#9670;&#160;</a></span>search()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::search </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Поиск положения первого вхождения. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>size_t - позицию найденного вхождения, -1, если не найдено. </dd></dl>
+
+</div>
+</div>
+<a id="a1a72ab2f92425fabf23280ebd8aa3b9b" name="a1a72ab2f92425fabf23280ebd8aa3b9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a72ab2f92425fabf23280ebd8aa3b9b">&#9670;&#160;</a></span>texts_in_all_matches() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; std::vector&lt; typename <a class="el" href="classsimrex_1_1_onig_regexp.html">OnigRegexp</a>&lt; K &gt;::str_type &gt; &gt; <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::texts_in_all_matches </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получить тексты всех найденных вхождений вместе с подгруппами. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+    <tr><td class="paramname">maxCount</td><td>- максимальное количество для ограничения поиска. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>std::vector&lt;std::vector&lt;simple_str&lt;K&gt;&gt;&gt; - массив с массивами, в которых в первом элементе находится текст всего найденного вхождения, а далее тексты подгрупп. </dd></dl>
+
+</div>
+</div>
+<a id="afe4f1786a60eeded850b6e7a1a33dde2" name="afe4f1786a60eeded850b6e7a1a33dde2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe4f1786a60eeded850b6e7a1a33dde2">&#9670;&#160;</a></span>texts_in_all_matches() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<div class="memtemplate">
+template&lt;StrType&lt; K &gt; T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; std::vector&lt; T &gt; &gt; <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::texts_in_all_matches </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить тексты всех найденных вхождений вместе с подгруппами. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>- тип текста в возвращаемом результате, по умолчанию <a class="el" href="structsimstr_1_1simple__str.html" title="Простейший класс иммутабельной не владеющей строки.">simple_str&lt;K&gt;</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+    <tr><td class="paramname">maxCount</td><td>- максимальное количество для ограничения поиска. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>std::vector&lt;std::vector&lt;T&gt;&gt; - массив с массивами, в которых в первом элементе находится текст всего найденного вхождения, а далее тексты подгрупп. </dd></dl>
+
+</div>
+</div>
+<a id="a754c6d32cae581af1de48dc45e8a38a4" name="a754c6d32cae581af1de48dc45e8a38a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a754c6d32cae581af1de48dc45e8a38a4">&#9670;&#160;</a></span>texts_in_first_match() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; typename <a class="el" href="classsimrex_1_1_onig_regexp.html">OnigRegexp</a>&lt; K &gt;::str_type &gt; <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::texts_in_first_match </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получить текст первого найденного вхождения вместе с текстами подгрупп. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>std::vector&lt;simple_str&lt;K&gt;&gt; - массив с текстами найденного вхождения - в первом элементе массива возвращает текст всего найденного вхождения, а далее тексты подгрупп. </dd></dl>
+
+</div>
+</div>
+<a id="a9a887187bf3ceae52aba2d855d78d0f4" name="a9a887187bf3ceae52aba2d855d78d0f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a887187bf3ceae52aba2d855d78d0f4">&#9670;&#160;</a></span>texts_in_first_match() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<div class="memtemplate">
+template&lt;StrType&lt; K &gt; T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; T &gt; <a class="el" href="classsimrex_1_1_onig_regexp.html">simrex::OnigRegexp</a>&lt; K &gt;::texts_in_first_match </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_type</a></td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить текст первого найденного вхождения вместе с текстами подгрупп. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>- тип текста в возвращаемом результате, по умолчанию <a class="el" href="structsimstr_1_1simple__str.html" title="Простейший класс иммутабельной не владеющей строки.">simple_str&lt;K&gt;</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>- текст, в котором ищем. </td></tr>
+    <tr><td class="paramname">offset</td><td>- начальная позиция поиска (по умолчанию 0). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>std::vector&lt;T&gt; - массив с текстами найденного вхождения - в первом элементе массива возвращает текст всего найденного вхождения, а далее тексты подгрупп. </dd></dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li><a class="el" href="onig_8h_source.html">onig.h</a></li>
+<li><b>onig.cpp</b></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>simrex</b></li><li class="navelem"><a class="el" href="classsimrex_1_1_onig_regexp.html">OnigRegexp</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+  </ul>
+</div>
+</body>
+</html>

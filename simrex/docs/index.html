@@ -1,0 +1,177 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.13.2"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>simrex: simrex - регулярные выражения для строк Simstr на базе Oniguruma</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">simrex<span id="projectnumber">&#160;1.1.3</span>
+   </div>
+   <div id="projectbrief">Simstr wrapper for Oniguruma regexp</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.13.2 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){initNavTree('index.html',''); initResizable(true); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">simrex - регулярные выражения для строк Simstr на базе Oniguruma </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md__c_1_2_projects_2simrex_2readme"></a></p>
+<p><a href="https://github.com/orefkov/simrex/actions/workflows/cmake-multi-platform.yml"><img src="https://github.com/orefkov/simrex/actions/workflows/cmake-multi-platform.yml/badge.svg" alt="CMake on multiple platforms" style="pointer-events: none;" class="inline"/></a></p>
+<p>Предназначена для работы с регулярными выражениями при использовании библиотеки <a href="https://github.com/orefkov/simstr">simstr</a>. В качестве движка регулярных выражений используется <a href="https://github.com/kkos/oniguruma">Oniguruma</a>.</p>
+<p>Версия 1.1.3</p>
+<p>В этой библиотеке содержится простая реализация простого объекта OnigRegexp для работы с регулярными выражениями посредством движка <code>Oniguruma</code> с использование строковых объектов библиотеки <em>simstr</em>.</p>
+<h1><a class="anchor" id="autotoc_md1"></a>
+Основные возможности библиотеки</h1>
+<ul>
+<li>Работает со всеми строками simstr.</li>
+<li>Поддерживает работу со строками <code>char</code>, <code>char16_t</code>, <code>char32_t</code>, <code>wchar_t</code>.</li>
+<li>Различные виды поиска и замены.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md2"></a>
+Основные объекты библиотеки</h1>
+<ul>
+<li>OnigRegexp&lt;K&gt; - регулярное выражение, параметр К задаёт тип используемых символов в строке. Алиасы:<ul>
+<li>OnigRex - для строк char</li>
+<li>OnigRexU - для строк char16_t</li>
+<li>OnigRexUU - для строк char32_t</li>
+<li>OnigRexW - для строк wchar_t</li>
+</ul>
+</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md3"></a>
+Использование</h1>
+<p><code>simrex</code> состоит из заголовочного файла и одного исходника. Можно подключать как CMake проект через <code>add_subdirectory</code> (библиотека <code>simrex</code>), можно просто включить файлы в свой проект. Для сборки также требуется <a href="https://github.com/orefkov/simstr">simstr</a> (при использовании CMake скачивается автоматически).</p>
+<p>Для работы <code>simrex</code> требуется компилятор с поддержкой стандарта не ниже С++20 (используются концепты).</p>
+<h1><a class="anchor" id="autotoc_md4"></a>
+Описание возможностей Oniguruma</h1>
+<p><a href="https://github.com/kkos/oniguruma/blob/master/doc/RE">Синтаксис выражений</a></p>
+<h1><a class="anchor" id="autotoc_md5"></a>
+Примеры использования</h1>
+<div class="fragment"><div class="line">OnigRex rex{<span class="stringliteral">&quot;b(a+)&quot;</span>};</div>
+<div class="line"><span class="keyword">auto</span> matches = rex.<a class="code hl_function" href="classsimrex_1_1_onig_regexp.html#ac041d9eea349b51e0bada17a6dd49ab0">all_matches</a>(<span class="stringliteral">&quot;bbbaabbbabbaaa&quot;</span>);</div>
+<div class="line"><span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; match: matches) {</div>
+<div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;Found: &quot;</span>;</div>
+<div class="line">    <span class="keywordtype">unsigned</span> group = 0;</div>
+<div class="line">    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> [pos, text]: match) {</div>
+<div class="line">        <span class="keywordflow">if</span> (group == 0) {</div>
+<div class="line">            std::cout &lt;&lt; <span class="stringliteral">&quot;at pos &quot;</span> &lt;&lt; pos &lt;&lt; <span class="stringliteral">&quot;, text: &quot;</span> &lt;&lt; text &lt;&lt; std::endl;</div>
+<div class="line">        } <span class="keywordflow">else</span> {</div>
+<div class="line">            std::cout &lt;&lt; <span class="stringliteral">&quot;  subgroup &quot;</span> &lt;&lt; group  &lt;&lt; <span class="stringliteral">&quot;, pos &quot;</span> &lt;&lt; pos</div>
+<div class="line">                &lt;&lt; <span class="stringliteral">&quot;, text: &quot;</span> &lt;&lt; text &lt;&lt; std::endl;</div>
+<div class="line">        }</div>
+<div class="line">        group++;</div>
+<div class="line">    }</div>
+<div class="line">}</div>
+<div class="ttc" id="aclasssimrex_1_1_onig_regexp_html_ac041d9eea349b51e0bada17a6dd49ab0"><div class="ttname"><a href="classsimrex_1_1_onig_regexp.html#ac041d9eea349b51e0bada17a6dd49ab0">simrex::OnigRegexp::all_matches</a></div><div class="ttdeci">SIMREX_API std::vector&lt; std::vector&lt; std::pair&lt; size_t, str_type &gt; &gt; &gt; all_matches(str_type text, size_t offset=0, size_t maxCount=-1) const</div><div class="ttdoc">Получить всю информацию о всех найденных вхождениях.</div><div class="ttdef"><b>Определения</b> onig.cpp:196</div></div>
+</div><!-- fragment --><p>Результат: </p><div class="fragment"><div class="line">Found: at pos 2, text: baa</div>
+<div class="line">  subgroup 1, pos 3, text: aa</div>
+<div class="line">Found: at pos 7, text: ba</div>
+<div class="line">  subgroup 1, pos 8, text: a</div>
+<div class="line">Found: at pos 10, text: baaa</div>
+<div class="line">  subgroup 1, pos 11, text: aaa</div>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md6"></a>
+Сгенерированная документация</h1>
+<p><a href="https://snegopat.ru/simrex/docs/">Находится здесь</a> </p>
+</div></div><!-- PageDoc -->
+<a href="doxygen_crawl.html"></a>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+  </ul>
+</div>
+</body>
+</html>

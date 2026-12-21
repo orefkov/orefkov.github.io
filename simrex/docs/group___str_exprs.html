@@ -1,0 +1,2223 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.13.2"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>simrex: Строковые выражения</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+  $(function() { init_search(); });
+/* @license-end */
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">simrex<span id="projectnumber">&#160;1.1.3</span>
+   </div>
+   <div id="projectbrief">Simstr wrapper for Oniguruma regexp</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect"                onmouseover="return searchBox.OnSearchSelectShow()"                onmouseout="return searchBox.OnSearchSelectHide()">&#160;</span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><img id="MSearchCloseImg" border="0" src="search/close.svg" alt=""/></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.13.2 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){initNavTree('group___str_exprs.html',''); initResizable(true); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#concepts">Концепты</a> &#124;
+<a href="#nested-classes">Классы</a> &#124;
+<a href="#enum-members">Перечисления</a> &#124;
+<a href="#func-members">Функции</a> &#124;
+<a href="#var-members">Переменные</a>  </div>
+  <div class="headertitle"><div class="title">Строковые выражения</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Описание строковых выражений  
+<a href="#details">Подробнее...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="concepts" name="concepts"></a>
+Концепты</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">concept &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="conceptsimstr_1_1is__equal__str__type__v.html">simstr::is_equal_str_type_v</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверка, являются ли два типа совместимыми строковыми типами. <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">concept &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="conceptsimstr_1_1_str_expr.html">simstr::StrExpr</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Концепт "Строковых выражений". <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">concept &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="conceptsimstr_1_1_str_expr_for_type.html">simstr::StrExprForType</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Концепт строкового выражения, совместимого с заданным типом символов. <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1strexprjoin.html">simstr::strexprjoin&lt; A, B &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Шаблонный класс для конкатенации двух строковых выражений в одно с помощью <code>operator +</code>  <a href="structsimstr_1_1strexprjoin.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1strexprjoin__c.html">simstr::strexprjoin_c&lt; A, B, last &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конкатенация ссылки на строковое выражение и значения строкового выражения.  <a href="structsimstr_1_1strexprjoin__c.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1empty__expr.html">simstr::empty_expr&lt; K &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">"Пустое" строковое выражение.  <a href="structsimstr_1_1empty__expr.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1expr__spaces.html">simstr::expr_spaces&lt; K, N, S &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Тип строкового выражения, возвращающего N заданных символов.  <a href="structsimstr_1_1expr__spaces.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1expr__pad.html">simstr::expr_pad&lt; K &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Тип строкового выражения, возвращающего N заданных символов.  <a href="structsimstr_1_1expr__pad.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1expr__choice.html">simstr::expr_choice&lt; A, B &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Строковое выражение условного выбора.  <a href="structsimstr_1_1expr__choice.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1expr__if.html">simstr::expr_if&lt; A &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Строковое выражение условного выбора.  <a href="structsimstr_1_1expr__if.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1expr__choice__one__lit.html">simstr::expr_choice_one_lit&lt; L, A, N, Compare &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Строковое выражение условного выбора.  <a href="structsimstr_1_1expr__choice__one__lit.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1expr__choice__two__lit.html">simstr::expr_choice_two_lit&lt; K, N, P, M &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Строковое выражение условного выбора.  <a href="structsimstr_1_1expr__choice__two__lit.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1expr__stdstr.html">simstr::expr_stdstr&lt; K, T &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Тип для использования std::basic_string и std::basic_string_view как источников в строковых выражениях.  <a href="structsimstr_1_1expr__stdstr.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1expr__replaced.html">simstr::expr_replaced&lt; K &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Строковое выражение, генерирующее строку с заменой всех вхождений заданной подстроки на другую строку.  <a href="structsimstr_1_1expr__replaced.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1expr__replaced__e.html">simstr::expr_replaced_e&lt; K, E &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Строковое выражение, генерирующее строку с заменой всех вхождений заданной подстроки на строковое выражение.  <a href="structsimstr_1_1expr__replaced__e.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1expr__replace__symbols.html">simstr::expr_replace_symbols&lt; K, UseVectorForReplace &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Тип для строкового выражения, генерирующее строку, в которой заданные символы заменяются на заданные строки.  <a href="structsimstr_1_1expr__replace__symbols.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1e__concat.html">simstr::e_concat&lt; K, G, Arg, Args &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Строковое выражения, объединяющее указанные строковые выражения, с использованием заданного разделителя.  <a href="structsimstr_1_1e__concat.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1e__subst.html">simstr::e_subst&lt; K, PtLen, Args &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Строковое выражение, которое подставляет в заданные места в строковом литерале - образце значения переданных строковых выражений. @en.  <a href="structsimstr_1_1e__subst.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimstr_1_1e__vsubst.html">simstr::e_vsubst&lt; K, Args &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Строковое выражение, которое подставляет в заданные места в строке-образце, задаваемой в рантайме, значения переданных строковых выражений. @en.  <a href="structsimstr_1_1e__vsubst.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
+Перечисления</h2></td></tr>
+<tr class="memitem:ga680097382d9bc271c361f85828ac741f" id="r_ga680097382d9bc271c361f85828ac741f"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga680097382d9bc271c361f85828ac741f">simstr::HexFlags</a> : unsigned { <a class="el" href="#gga680097382d9bc271c361f85828ac741fad4ddbe11a4c8e3daca5795ad268df0c4">simstr::Short</a> = 1
+, <b>No0x</b> = 2
+, <b>Lcase</b> = 4
+ }</td></tr>
+<tr class="memdesc:ga680097382d9bc271c361f85828ac741f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Флаги для функции e_hex. @en.  <a href="#ga680097382d9bc271c361f85828ac741f">Подробнее...</a><br /></td></tr>
+<tr class="separator:ga680097382d9bc271c361f85828ac741f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:ga9742e8cdcccc67c0746578f3579127e2" id="r_ga9742e8cdcccc67c0746578f3579127e2"><td class="memTemplParams" colspan="2">template&lt;StrExpr A, StrExprForType&lt; typename A::symb_type &gt; B&gt; </td></tr>
+<tr class="memitem:ga9742e8cdcccc67c0746578f3579127e2"><td class="memTemplItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1strexprjoin.html">strexprjoin</a>&lt; A, B &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga9742e8cdcccc67c0746578f3579127e2">simstr::operator+</a> (const A &amp;a, const B &amp;b)</td></tr>
+<tr class="memdesc:ga9742e8cdcccc67c0746578f3579127e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Оператор сложения двух произвольных строковых выражения для одинакового типа символов.  <br /></td></tr>
+<tr class="separator:ga9742e8cdcccc67c0746578f3579127e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga9d8bc7652fac165ad43ae054fb083616" id="r_ga9d8bc7652fac165ad43ae054fb083616"><td class="memTemplParams" colspan="2">template&lt;typename K, StrExprForType&lt; K &gt; A&gt; </td></tr>
+<tr class="memitem:ga9d8bc7652fac165ad43ae054fb083616"><td class="memTemplItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1strexprjoin__c.html">strexprjoin_c</a>&lt; A, expr_char&lt; K &gt; &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga9d8bc7652fac165ad43ae054fb083616">simstr::operator+</a> (const A &amp;a, K s)</td></tr>
+<tr class="memdesc:ga9d8bc7652fac165ad43ae054fb083616"><td class="mdescLeft">&#160;</td><td class="mdescRight">Оператор сложения строкового выражения и одного символа.  <br /></td></tr>
+<tr class="separator:ga9d8bc7652fac165ad43ae054fb083616"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gab0d62d117c726329b31a3ab6b35e8153" id="r_gab0d62d117c726329b31a3ab6b35e8153"><td class="memTemplParams" colspan="2">template&lt;typename K&gt; </td></tr>
+<tr class="memitem:gab0d62d117c726329b31a3ab6b35e8153"><td class="memTemplItemLeft" align="right" valign="top">constexpr expr_char&lt; K &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#gab0d62d117c726329b31a3ab6b35e8153">simstr::e_char</a> (K s)</td></tr>
+<tr class="memdesc:gab0d62d117c726329b31a3ab6b35e8153"><td class="mdescLeft">&#160;</td><td class="mdescRight">Генерирует строку из 1 заданного символа.  <br /></td></tr>
+<tr class="separator:gab0d62d117c726329b31a3ab6b35e8153"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga9e9c377a32a2cc243efce977c4adffe3" id="r_ga9e9c377a32a2cc243efce977c4adffe3"><td class="memTemplParams" colspan="2">template&lt;typename T, size_t N = const_lit&lt;T&gt;::Count&gt; </td></tr>
+<tr class="memitem:ga9e9c377a32a2cc243efce977c4adffe3"><td class="memTemplItemLeft" align="right" valign="top">constexpr expr_literal&lt; typename const_lit&lt; T &gt;::symb_type, static_cast&lt; size_t &gt;(N - 1)&gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga9e9c377a32a2cc243efce977c4adffe3">simstr::e_t</a> (T &amp;&amp;s)</td></tr>
+<tr class="memdesc:ga9e9c377a32a2cc243efce977c4adffe3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Преобразует строковый литерал в строковое выражение.  <br /></td></tr>
+<tr class="separator:ga9e9c377a32a2cc243efce977c4adffe3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga426dd6edd38c382f64fb4cc547896c80" id="r_ga426dd6edd38c382f64fb4cc547896c80"><td class="memTemplParams" colspan="2">template&lt;StrExpr A, typename T, typename P = typename const_lit&lt;T&gt;::symb_type, size_t N = const_lit&lt;T&gt;::Count&gt; <br />
+requires is_equal_str_type_v&lt;typename A::symb_type, P&gt;</td></tr>
+<tr class="memitem:ga426dd6edd38c382f64fb4cc547896c80"><td class="memTemplItemLeft" align="right" valign="top">constexpr expr_literal_join&lt; false, P,(N - 1), A &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga426dd6edd38c382f64fb4cc547896c80">simstr::operator+</a> (const A &amp;a, T &amp;&amp;s)</td></tr>
+<tr class="memdesc:ga426dd6edd38c382f64fb4cc547896c80"><td class="mdescLeft">&#160;</td><td class="mdescRight">Оператор сложения для строкового выражения и строкового литерала такого же типа символов.  <br /></td></tr>
+<tr class="separator:ga426dd6edd38c382f64fb4cc547896c80"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga07c35bc9eecc1509118d73ef5e27d303" id="r_ga07c35bc9eecc1509118d73ef5e27d303"><td class="memTemplParams" colspan="2">template&lt;StrExpr A, typename T, typename P = typename const_lit&lt;T&gt;::symb_type, size_t N = const_lit&lt;T&gt;::Count&gt; <br />
+requires is_equal_str_type_v&lt;typename A::symb_type, P&gt;</td></tr>
+<tr class="memitem:ga07c35bc9eecc1509118d73ef5e27d303"><td class="memTemplItemLeft" align="right" valign="top">constexpr expr_literal_join&lt; true, P,(N - 1), A &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga07c35bc9eecc1509118d73ef5e27d303">simstr::operator+</a> (T &amp;&amp;s, const A &amp;a)</td></tr>
+<tr class="memdesc:ga07c35bc9eecc1509118d73ef5e27d303"><td class="mdescLeft">&#160;</td><td class="mdescRight">Оператор сложения для строкового литерала такого же типа символов и строкового выражения.  <br /></td></tr>
+<tr class="separator:ga07c35bc9eecc1509118d73ef5e27d303"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga33e02268e25a635b4b7e14d0744b46c1" id="r_ga33e02268e25a635b4b7e14d0744b46c1"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
+<tr class="memitem:ga33e02268e25a635b4b7e14d0744b46c1"><td class="memTemplItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1expr__spaces.html">expr_spaces</a>&lt; u8s, N &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga33e02268e25a635b4b7e14d0744b46c1">simstr::e_spca</a> ()</td></tr>
+<tr class="memdesc:ga33e02268e25a635b4b7e14d0744b46c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Генерирует строку из N char пробелов.  <br /></td></tr>
+<tr class="separator:ga33e02268e25a635b4b7e14d0744b46c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga23b5d15132fcc706d1edc1364673a4ab" id="r_ga23b5d15132fcc706d1edc1364673a4ab"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
+<tr class="memitem:ga23b5d15132fcc706d1edc1364673a4ab"><td class="memTemplItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1expr__spaces.html">expr_spaces</a>&lt; uws, N &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga23b5d15132fcc706d1edc1364673a4ab">simstr::e_spcw</a> ()</td></tr>
+<tr class="memdesc:ga23b5d15132fcc706d1edc1364673a4ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Генерирует строку из N wchar_t пробелов.  <br /></td></tr>
+<tr class="separator:ga23b5d15132fcc706d1edc1364673a4ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gab54b64072b9629a32837d9197dfe51b5" id="r_gab54b64072b9629a32837d9197dfe51b5"><td class="memTemplParams" colspan="2">template&lt;typename K&gt; </td></tr>
+<tr class="memitem:gab54b64072b9629a32837d9197dfe51b5"><td class="memTemplItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1expr__pad.html">expr_pad</a>&lt; K &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#gab54b64072b9629a32837d9197dfe51b5">simstr::e_c</a> (size_t l, K s)</td></tr>
+<tr class="memdesc:gab54b64072b9629a32837d9197dfe51b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Генерирует строку из l символов s типа K.  <br /></td></tr>
+<tr class="separator:gab54b64072b9629a32837d9197dfe51b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga9d17e531ba0aa5e62e0480fa8b1a1497" id="r_ga9d17e531ba0aa5e62e0480fa8b1a1497"><td class="memTemplParams" colspan="2">template&lt;typename T, typename K = const_lit&lt;T&gt;::symb_type, size_t M = const_lit&lt;T&gt;::Count&gt; <br />
+requires (M &gt; 0)</td></tr>
+<tr class="memitem:ga9d17e531ba0aa5e62e0480fa8b1a1497"><td class="memTemplItemLeft" align="right" valign="top">constexpr expr_repeat_lit&lt; K, M - 1 &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga9d17e531ba0aa5e62e0480fa8b1a1497">simstr::e_repeat</a> (T &amp;&amp;s, size_t l)</td></tr>
+<tr class="memdesc:ga9d17e531ba0aa5e62e0480fa8b1a1497"><td class="mdescLeft">&#160;</td><td class="mdescRight">Генерирует строку из l строковых констант s типа K.  <br /></td></tr>
+<tr class="separator:ga9d17e531ba0aa5e62e0480fa8b1a1497"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga110a07b71eab2b667f78afc1068df0a9" id="r_ga110a07b71eab2b667f78afc1068df0a9"><td class="memTemplParams" colspan="2">template&lt;StrExpr A&gt; </td></tr>
+<tr class="memitem:ga110a07b71eab2b667f78afc1068df0a9"><td class="memTemplItemLeft" align="right" valign="top">constexpr expr_repeat_expr&lt; A &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga110a07b71eab2b667f78afc1068df0a9">simstr::e_repeat</a> (const A &amp;s, size_t l)</td></tr>
+<tr class="memdesc:ga110a07b71eab2b667f78afc1068df0a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Генерирует строку из l строковых выражений s типа K.  <br /></td></tr>
+<tr class="separator:ga110a07b71eab2b667f78afc1068df0a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gab058a69a654cf3a0fce197e862a7400e" id="r_gab058a69a654cf3a0fce197e862a7400e"><td class="memTemplParams" colspan="2">template&lt;StrExpr A, StrExprForType&lt; typename A::symb_type &gt; B&gt; </td></tr>
+<tr class="memitem:gab058a69a654cf3a0fce197e862a7400e"><td class="memTemplItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1expr__choice.html">expr_choice</a>&lt; A, B &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#gab058a69a654cf3a0fce197e862a7400e">simstr::e_choice</a> (bool c, const A &amp;a, const B &amp;b)</td></tr>
+<tr class="memdesc:gab058a69a654cf3a0fce197e862a7400e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создание условного строкового выражения <a class="el" href="structsimstr_1_1expr__choice.html" title="Строковое выражение условного выбора.">expr_choice</a>.  <br /></td></tr>
+<tr class="separator:gab058a69a654cf3a0fce197e862a7400e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga83da2cba80aa8121f4a43727a2914a35" id="r_ga83da2cba80aa8121f4a43727a2914a35"><td class="memTemplParams" colspan="2">template&lt;StrExpr A, typename T, size_t N = const_lit_for&lt;typename A::symb_type, T&gt;::Count&gt; </td></tr>
+<tr class="memitem:ga83da2cba80aa8121f4a43727a2914a35"><td class="memTemplItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1expr__choice__one__lit.html">expr_choice_one_lit</a>&lt; typename const_lit&lt; T &gt;::symb_type, A, N - 1, true &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga83da2cba80aa8121f4a43727a2914a35">simstr::e_choice</a> (bool c, const A &amp;a, T &amp;&amp;str)</td></tr>
+<tr class="memdesc:ga83da2cba80aa8121f4a43727a2914a35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перегрузка e_choice, когда третий аргумент - строковый литерал. @en.  <br /></td></tr>
+<tr class="separator:ga83da2cba80aa8121f4a43727a2914a35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gad305cec2225b216a16282ce343ef4162" id="r_gad305cec2225b216a16282ce343ef4162"><td class="memTemplParams" colspan="2">template&lt;StrExpr A, typename T, size_t N = const_lit_for&lt;typename A::symb_type, T&gt;::Count&gt; </td></tr>
+<tr class="memitem:gad305cec2225b216a16282ce343ef4162"><td class="memTemplItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1expr__choice__one__lit.html">expr_choice_one_lit</a>&lt; typename const_lit&lt; T &gt;::symb_type, A, N - 1, false &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#gad305cec2225b216a16282ce343ef4162">simstr::e_choice</a> (bool c, T &amp;&amp;str, const A &amp;a)</td></tr>
+<tr class="memdesc:gad305cec2225b216a16282ce343ef4162"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перегрузка e_choice, когда второй аргумент - строковый литерал. @en.  <br /></td></tr>
+<tr class="separator:gad305cec2225b216a16282ce343ef4162"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga081bd71800edf88c06cbfbbd9aba4107" id="r_ga081bd71800edf88c06cbfbbd9aba4107"><td class="memTemplParams" colspan="2">template&lt;typename T, typename L, typename K = typename const_lit&lt;T&gt;::symb_type, typename P = typename const_lit&lt;L&gt;::symb_type, size_t N = const_lit&lt;T&gt;::Count, size_t M = const_lit_for&lt;typename const_lit&lt;T&gt;::symb_type, L&gt;::Count&gt; <br />
+requires is_equal_str_type_v&lt;K, P&gt;</td></tr>
+<tr class="memitem:ga081bd71800edf88c06cbfbbd9aba4107"><td class="memTemplItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1expr__choice__two__lit.html">expr_choice_two_lit</a>&lt; K, N -1, P, M - 1 &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga081bd71800edf88c06cbfbbd9aba4107">simstr::e_choice</a> (bool c, T &amp;&amp;str_a, L &amp;&amp;str_b)</td></tr>
+<tr class="memdesc:ga081bd71800edf88c06cbfbbd9aba4107"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перегрузка e_choice, когда второй и третий аргумент - строковые литералы. @en.  <br /></td></tr>
+<tr class="separator:ga081bd71800edf88c06cbfbbd9aba4107"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga1f2bd93f7c79b2c59ddf5adb18246751" id="r_ga1f2bd93f7c79b2c59ddf5adb18246751"><td class="memTemplParams" colspan="2">template&lt;StrExpr A&gt; </td></tr>
+<tr class="memitem:ga1f2bd93f7c79b2c59ddf5adb18246751"><td class="memTemplItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1expr__if.html">expr_if</a>&lt; A &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga1f2bd93f7c79b2c59ddf5adb18246751">simstr::e_if</a> (bool c, const A &amp;a)</td></tr>
+<tr class="memdesc:ga1f2bd93f7c79b2c59ddf5adb18246751"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создание условного строкового выражения <a class="el" href="structsimstr_1_1expr__if.html" title="Строковое выражение условного выбора.">expr_if</a>.  <br /></td></tr>
+<tr class="separator:ga1f2bd93f7c79b2c59ddf5adb18246751"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gacaea41c25b6dc26662221fd1c5fb705c" id="r_gacaea41c25b6dc26662221fd1c5fb705c"><td class="memTemplParams" colspan="2">template&lt;typename T, size_t N = const_lit&lt;T&gt;::Count&gt; </td></tr>
+<tr class="memitem:gacaea41c25b6dc26662221fd1c5fb705c"><td class="memTemplItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#gacaea41c25b6dc26662221fd1c5fb705c">simstr::e_if</a> (bool c, T &amp;&amp;str)</td></tr>
+<tr class="memdesc:gacaea41c25b6dc26662221fd1c5fb705c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перегрузка e_if, когда второй аргумент - строковый литерал. @en.  <br /></td></tr>
+<tr class="separator:gacaea41c25b6dc26662221fd1c5fb705c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga4bd001ccf59de81ceb1493eff2d2214f" id="r_ga4bd001ccf59de81ceb1493eff2d2214f"><td class="memTemplParams" colspan="2">template&lt;typename K, FromIntNumber T&gt; </td></tr>
+<tr class="memitem:ga4bd001ccf59de81ceb1493eff2d2214f"><td class="memTemplItemLeft" align="right" valign="top">constexpr expr_num&lt; K, T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga4bd001ccf59de81ceb1493eff2d2214f">simstr::e_num</a> (T t)</td></tr>
+<tr class="memdesc:ga4bd001ccf59de81ceb1493eff2d2214f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Преобразование целого числа в строковое выражение.  <br /></td></tr>
+<tr class="separator:ga4bd001ccf59de81ceb1493eff2d2214f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gac127100019d8bb5561ca5c3f9ecb7c90" id="r_gac127100019d8bb5561ca5c3f9ecb7c90"><td class="memTemplParams" colspan="2">template&lt;unsigned R, auto fp = f::df, FromIntNumber T&gt; <br />
+requires good_int_flags&lt;flags_checker&lt;R, T, decltype(fp)&gt;, false&gt;</td></tr>
+<tr class="memitem:gac127100019d8bb5561ca5c3f9ecb7c90"><td class="memTemplItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#gac127100019d8bb5561ca5c3f9ecb7c90">simstr::e_int</a> (T v)</td></tr>
+<tr class="memdesc:gac127100019d8bb5561ca5c3f9ecb7c90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создает объект, который преобразовывается в строковое выражение, генерирующее строковое представление числа.  <br /></td></tr>
+<tr class="separator:gac127100019d8bb5561ca5c3f9ecb7c90"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gacea7fe28fcd6fdb6dcae8035eb3b8744" id="r_gacea7fe28fcd6fdb6dcae8035eb3b8744"><td class="memTemplParams" colspan="2">template&lt;typename K&gt; <br />
+requires is_one_of_char_v&lt;K&gt;</td></tr>
+<tr class="memitem:gacea7fe28fcd6fdb6dcae8035eb3b8744"><td class="memTemplItemLeft" align="right" valign="top">constexpr expr_real&lt; K &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#gacea7fe28fcd6fdb6dcae8035eb3b8744">simstr::e_num</a> (double t)</td></tr>
+<tr class="memdesc:gacea7fe28fcd6fdb6dcae8035eb3b8744"><td class="mdescLeft">&#160;</td><td class="mdescRight">Преобразование <code>double</code> числа в строковое выражение.  <br /></td></tr>
+<tr class="separator:gacea7fe28fcd6fdb6dcae8035eb3b8744"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga6ae75ae56c754403fbf9f5b610a3326b" id="r_ga6ae75ae56c754403fbf9f5b610a3326b"><td class="memTemplParams" colspan="2">template&lt;unsigned Flags = 0, FromIntNumber T&gt; </td></tr>
+<tr class="memitem:ga6ae75ae56c754403fbf9f5b610a3326b"><td class="memTemplItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga6ae75ae56c754403fbf9f5b610a3326b">simstr::e_hex</a> (T v)</td></tr>
+<tr class="memdesc:ga6ae75ae56c754403fbf9f5b610a3326b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создает объект, который может преобразовываться в строковое выражение, генерирующее 16ричное представление числа.  <br /></td></tr>
+<tr class="separator:ga6ae75ae56c754403fbf9f5b610a3326b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga29b819f35d451888d14bae0217478561" id="r_ga29b819f35d451888d14bae0217478561"><td class="memTemplParams" colspan="2">template&lt;StrExpr A, typename K = typename A::symb_type&gt; </td></tr>
+<tr class="memitem:ga29b819f35d451888d14bae0217478561"><td class="memTemplItemLeft" align="right" valign="top">expr_fill&lt; K, A, true &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga29b819f35d451888d14bae0217478561">simstr::e_fill_left</a> (const A &amp;a, size_t width, K symbol=K(' '))</td></tr>
+<tr class="memdesc:ga29b819f35d451888d14bae0217478561"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создает выражение, которое дополняет указанное строковое выражение до заданной длины заданным символом слева.  <br /></td></tr>
+<tr class="separator:ga29b819f35d451888d14bae0217478561"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaa35d4285042cb44083773109576055f7" id="r_gaa35d4285042cb44083773109576055f7"><td class="memTemplParams" colspan="2">template&lt;StrExpr A, typename K = typename A::symb_type&gt; </td></tr>
+<tr class="memitem:gaa35d4285042cb44083773109576055f7"><td class="memTemplItemLeft" align="right" valign="top">expr_fill&lt; K, A, false &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#gaa35d4285042cb44083773109576055f7">simstr::e_fill_right</a> (const A &amp;a, size_t width, K symbol=K(' '))</td></tr>
+<tr class="memdesc:gaa35d4285042cb44083773109576055f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создает выражение, которое дополняет указанное строковое выражение до заданной длины заданным символом справа.  <br /></td></tr>
+<tr class="separator:gaa35d4285042cb44083773109576055f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gafd2e6b8a52bfe20c0b86d25f9f78cb52" id="r_gafd2e6b8a52bfe20c0b86d25f9f78cb52"><td class="memTemplParams" colspan="2">template&lt;bool tail = false, bool skip_empty = false, typename L, typename K = typename const_lit&lt;L&gt;::symb_type, size_t I = const_lit&lt;L&gt;::Count, typename T&gt; </td></tr>
+<tr class="memitem:gafd2e6b8a52bfe20c0b86d25f9f78cb52"><td class="memTemplItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#gafd2e6b8a52bfe20c0b86d25f9f78cb52">simstr::e_join</a> (const T &amp;s, L &amp;&amp;d)</td></tr>
+<tr class="memdesc:gafd2e6b8a52bfe20c0b86d25f9f78cb52"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить строковое выражение, конкатенирующее строки в контейнере в одну строку с заданным разделителем.  <br /></td></tr>
+<tr class="separator:gafd2e6b8a52bfe20c0b86d25f9f78cb52"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaf15a081168adaeea745b16a254c0230c" id="r_gaf15a081168adaeea745b16a254c0230c"><td class="memTemplParams" colspan="2">template&lt;char... Chars&gt; </td></tr>
+<tr class="memitem:gaf15a081168adaeea745b16a254c0230c"><td class="memTemplItemLeft" align="right" valign="top">SS_CONSTEVAL auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#gaf15a081168adaeea745b16a254c0230c">simstr::operator&quot;&quot;_fmt</a> ()</td></tr>
+<tr class="memdesc:gaf15a081168adaeea745b16a254c0230c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создает набор из основания системы счисления и флагов, который может быть применён к целым числам для задания параметров форматирования с помощью оператора деления: <code>num / 0xПараметрыФорматирования_fmt</code>. Параметры форматирования задаются следующим образом: сначала идёт <code>0x</code>, затем основание счисления, записанное в десятичном виде. Далее могут идти символы, обозначающие различные флаги:  <br /></td></tr>
+<tr class="separator:gaf15a081168adaeea745b16a254c0230c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gafb0987b3c98cd839334c33bc1c94bead" id="r_gafb0987b3c98cd839334c33bc1c94bead"><td class="memTemplParams" colspan="2">template&lt;StrSource A, typename K = symb_type_from_src_t&lt;A&gt;, typename T, size_t N = const_lit_for&lt;K, T&gt;::Count, typename X, size_t L = const_lit_for&lt;K, X&gt;::Count&gt; <br />
+requires (N &gt; 1)</td></tr>
+<tr class="memitem:gafb0987b3c98cd839334c33bc1c94bead"><td class="memTemplItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#gafb0987b3c98cd839334c33bc1c94bead">simstr::e_repl</a> (A &amp;&amp;w, T &amp;&amp;p, X &amp;&amp;r)</td></tr>
+<tr class="memdesc:gafb0987b3c98cd839334c33bc1c94bead"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить строковое выражение, генерирующее строку с заменой всех вхождений заданной подстроки.  <br /></td></tr>
+<tr class="separator:gafb0987b3c98cd839334c33bc1c94bead"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga6cc0ac8162caa4ae9c808b435397704a" id="r_ga6cc0ac8162caa4ae9c808b435397704a"><td class="memTemplParams" colspan="2">template&lt;StrSource A, typename K = symb_type_from_src_t&lt;A&gt;, typename T, typename X&gt; <br />
+requires (std::is_constructible_v&lt;<a class="el" href="structsimstr_1_1str__src.html">str_src</a>&lt;K&gt;, T&gt; &amp;&amp; std::is_constructible_v&lt;<a class="el" href="structsimstr_1_1str__src.html">str_src</a>&lt;K&gt;, X&gt; &amp;&amp; (!is_const_lit_v&lt;T&gt; || !is_const_lit_v&lt;X&gt;))</td></tr>
+<tr class="memitem:ga6cc0ac8162caa4ae9c808b435397704a"><td class="memTemplItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga6cc0ac8162caa4ae9c808b435397704a">simstr::e_repl</a> (A &amp;&amp;w, T &amp;&amp;p, X &amp;&amp;r)</td></tr>
+<tr class="memdesc:ga6cc0ac8162caa4ae9c808b435397704a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить строковое выражение, генерирующее строку с заменой всех вхождений заданной подстроки.  <br /></td></tr>
+<tr class="separator:ga6cc0ac8162caa4ae9c808b435397704a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gad6d0c57d07e6546628ca08398c5ebee6" id="r_gad6d0c57d07e6546628ca08398c5ebee6"><td class="memTemplParams" colspan="2">template&lt;StrSource A, typename K = symb_type_from_src_t&lt;A&gt;, typename T, StrExprForType&lt; K &gt; E&gt; <br />
+requires std::is_constructible_v&lt;<a class="el" href="structsimstr_1_1str__src.html">str_src</a>&lt;K&gt;, T&gt;</td></tr>
+<tr class="memitem:gad6d0c57d07e6546628ca08398c5ebee6"><td class="memTemplItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#gad6d0c57d07e6546628ca08398c5ebee6">simstr::e_repl</a> (A &amp;&amp;w, T &amp;&amp;p, const E &amp;expr)</td></tr>
+<tr class="memdesc:gad6d0c57d07e6546628ca08398c5ebee6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить строковое выражение, генерирующее строку с заменой всех вхождений заданной подстроки.  <br /></td></tr>
+<tr class="separator:gad6d0c57d07e6546628ca08398c5ebee6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gac0d4ca53513bcc0d1c0730940ec8a8a1" id="r_gac0d4ca53513bcc0d1c0730940ec8a8a1"><td class="memTemplParams" colspan="2">template&lt;bool UseVector = false, StrSource A, typename K = symb_type_from_src_t&lt;A&gt;, typename ... Repl&gt; <br />
+requires (sizeof...(Repl) % 2 == 0)</td></tr>
+<tr class="memitem:gac0d4ca53513bcc0d1c0730940ec8a8a1"><td class="memTemplItemLeft" align="right" valign="top">auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#gac0d4ca53513bcc0d1c0730940ec8a8a1">simstr::e_repl_const_symbols</a> (A &amp;&amp;src, Repl &amp;&amp;... other)</td></tr>
+<tr class="memdesc:gac0d4ca53513bcc0d1c0730940ec8a8a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает строковое выражение, генерирующее строку, в которой заданные символы заменены на заданные подстроки.  <br /></td></tr>
+<tr class="separator:gac0d4ca53513bcc0d1c0730940ec8a8a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga22ea6d3c42a2de8611842e367c1bc327" id="r_ga22ea6d3c42a2de8611842e367c1bc327"><td class="memTemplParams" colspan="2">template&lt;simstr::StdStrSource T&gt; </td></tr>
+<tr class="memitem:ga22ea6d3c42a2de8611842e367c1bc327"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structsimstr_1_1expr__stdstr.html">simstr::expr_stdstr</a>&lt; typename T::value_type, T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ga22ea6d3c42a2de8611842e367c1bc327">std::operator+</a> (const T &amp;str)</td></tr>
+<tr class="memdesc:ga22ea6d3c42a2de8611842e367c1bc327"><td class="mdescLeft">&#160;</td><td class="mdescRight">Унарный оператор+ для преобразования стандартных строк в строковые выражения.  <br /></td></tr>
+<tr class="separator:ga22ea6d3c42a2de8611842e367c1bc327"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+Переменные</h2></td></tr>
+<tr class="memitem:gab19693e574a384f42220cf115ec86c75" id="r_gab19693e574a384f42220cf115ec86c75"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1empty__expr.html">empty_expr</a>&lt; u8s &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab19693e574a384f42220cf115ec86c75">simstr::eea</a> {}</td></tr>
+<tr class="memdesc:gab19693e574a384f42220cf115ec86c75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пустое строковое выражение типа char. @en.  <br /></td></tr>
+<tr class="separator:gab19693e574a384f42220cf115ec86c75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga4c3f0c2c7465a313b1e2a64bd453c582" id="r_ga4c3f0c2c7465a313b1e2a64bd453c582"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1empty__expr.html">empty_expr</a>&lt; ubs &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4c3f0c2c7465a313b1e2a64bd453c582">simstr::eeb</a> {}</td></tr>
+<tr class="memdesc:ga4c3f0c2c7465a313b1e2a64bd453c582"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пустое строковое выражение типа char8_t. @en.  <br /></td></tr>
+<tr class="separator:ga4c3f0c2c7465a313b1e2a64bd453c582"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga2ebc01b80560370b2f318d897bb6000a" id="r_ga2ebc01b80560370b2f318d897bb6000a"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1empty__expr.html">empty_expr</a>&lt; uws &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2ebc01b80560370b2f318d897bb6000a">simstr::eew</a> {}</td></tr>
+<tr class="memdesc:ga2ebc01b80560370b2f318d897bb6000a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пустое строковое выражение типа wchar_t. @en.  <br /></td></tr>
+<tr class="separator:ga2ebc01b80560370b2f318d897bb6000a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gab96ac61f552b627d623bf4958337242a" id="r_gab96ac61f552b627d623bf4958337242a"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1empty__expr.html">empty_expr</a>&lt; u16s &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab96ac61f552b627d623bf4958337242a">simstr::eeu</a> {}</td></tr>
+<tr class="memdesc:gab96ac61f552b627d623bf4958337242a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пустое строковое выражение типа char16_t. @en.  <br /></td></tr>
+<tr class="separator:gab96ac61f552b627d623bf4958337242a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga470627498bd16d6b5337607650d1c699" id="r_ga470627498bd16d6b5337607650d1c699"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1empty__expr.html">empty_expr</a>&lt; u32s &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga470627498bd16d6b5337607650d1c699">simstr::eeuu</a> {}</td></tr>
+<tr class="memdesc:ga470627498bd16d6b5337607650d1c699"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пустое строковое выражение типа char32_t. @en.  <br /></td></tr>
+<tr class="separator:ga470627498bd16d6b5337607650d1c699"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<p>Описание строковых выражений </p>
+<p>Description of String Expressions.</p>
+<p>@ru</p>
+<p>Все типы владеющих строк в simstr могут инициализироваться с помощью "строковых выражений". (по сути это вариант <a href="https://en.wikipedia.org/wiki/Expression_templates">https://en.wikipedia.org/wiki/Expression_templates</a> для строк). Строковое выражение - это объект произвольного типа, у которого имеются методы:</p><ul>
+<li><code>size_t length() const</code>: выдает длину строки</li>
+<li><code>K* place(K*) const</code>: скопировать символы строки в предназначенный буфер и вернуть указатель за последним символом</li>
+<li><code>typename symb_type</code>: показывает, с каким типом символов он работает.</li>
+</ul>
+<p>При инициализации строковый объект запрашивает у строкового выражения его размер, выделяет необходимую память, и передает память строковому выражению, которое помещает символы в отведённый буфер.</p>
+<p>Кроме того, для совместимости с <code>std</code>, строковые выражения simstr могут конвертироваться в стандартные строки (std::basic_string) совместимых типов. До C++23 используется <code>resize</code> и потом заполнение через <code>data()</code>, начиная с C++23 используется более оптимальный <code>resize_and_overwrite</code>. Это позволяет использовать быструю конкатенацию там, где требуются стандартные строки.</p>
+<p>Все строковые объекты библиотеки сами являются строковыми выражениями, которые просто копирует исходную строку. В-основном строковые выражения используются для конкатенации или конвертации строк.</p>
+<p>Для всех строковых выражений определен <a class="el" href="#op_plus_str_expr">operator +</a>, который из двух операндов создает новое строковое выражение <a class="el" href="structsimstr_1_1strexprjoin.html" title="Шаблонный класс для конкатенации двух строковых выражений в одно с помощью operator +">simstr::strexprjoin</a>, объединяющее два строковых выражения, и которое в методе <code>length</code> возвращает сумму <code>length</code> исходных операндов, а в методе <code>place</code> - размещает в буфер результата сначала первый операнд, потом второй. И так как этот оператор сам возвращает строковое выражение, то к нему снова можно применить <code>operator +</code>, формируя цепочку из нескольких строковых выражений, и в итоге "материализовать" последний получившийся объект, который сначала посчитает размер всей общей памяти для конечного результата, а затем разместит вложенные подвыражения в один буфер.</p>
+<p>Также <code>operator +</code> определён для строковых выражений и строковых литералов, строковых выражений и чисел (числа конвертируются в десятичное представление), а также вы можете сами добавить желаемые типы строковых выражений. Пример: </p><div class="fragment"><div class="line">stringa text = header + <span class="stringliteral">&quot;, count = &quot;</span> + count + <span class="stringliteral">&quot;, done&quot;</span>;</div>
+</div><!-- fragment --><p> Существует несколько типов строковых выражений "из коробки", для выполнения различных операций со строками</p><ul>
+<li><code><a class="el" href="structsimstr_1_1expr__spaces.html" title="Тип строкового выражения, возвращающего N заданных символов.">expr_spaces</a>&lt; ТипСимвола, КоличествоСимволов, Символ&gt;{}</code>: выдает строку длиной КоличествоСимволов, заполненную заданным символом. Количество символов и символ - константы времени компиляции. Для некоторых случаев есть сокращенная запись:<ul>
+<li><code>e_spca&lt; КоличествоСимволов&gt;()</code>: строка char пробелов</li>
+<li><code>e_spcw&lt; КоличествоСимволов&gt;()</code>: строка w_char пробелов</li>
+</ul>
+</li>
+<li><code><a class="el" href="structsimstr_1_1expr__pad.html" title="Тип строкового выражения, возвращающего N заданных символов.">expr_pad</a>&lt; ТипСимвола&gt;{КоличествоСимволов, Символ}</code>: выдает строку длинной КоличествоСимволов, заполненную заданным символом. Количество символов и символ могут задаваться в рантайме. Сокращенная запись: <code>e_c (КоличествоСимволов, Символ)</code></li>
+<li><code>e_choice (bool Condition, StrExpr1, StrExpr2)</code>: если Condition == true, результат будет равен StrExpr1, иначе StrExpr2</li>
+<li><code>e_num&lt; ТипСимвола&gt;(ЦелоеЧисло)</code>: конвертирует число в десятичное представление. Редко используется, так как для строковых выражений и чисел переопределен оператор "+", и число можно просто написать как text + number;</li>
+<li><code>e_real&lt; ТипСимвола&gt;(ВещественноеЧисло)</code>: конвертирует число в десятичное представление. Редко используется, так как для строковых выражений и чисел переопределен оператор "+", и число можно просто написать как <code>text + number</code>;</li>
+<li><code>e_join&lt; bool ПослеПоследнего = false, bool ПропускатьПустые = false&gt;(контейнер, "Разделитель")</code>: конкатенирует все строки в контейнере, используя разделитель. Если <code>ПослеПоследнего == true</code>, то разделитель добавляется и после последнего элемента контейнера, иначе только между элементами. Если <code>ПропускатьПустые == true</code>, то пустые строки не добавляют разделитель, иначе для каждой пустой строки тоже вставляется разделитель</li>
+<li><code>e_repl(ИсходнаяСтрока, Искать, Заменять)</code>: заменяет в исходной строке вхождения Искать на Заменять.</li>
+<li><code>e_hex(Число)</code>: генерирует строку с 16ричным представлением числа.</li>
+<li><code>e_fill_left(StrExpr, width, symbol)</code>, <code>e_fill_right(StrExpr, width, symbol)</code>: дополняет строковое выражение до нужной длины заданным символом. и т.д. и т.п.</li>
+</ul>
+<p>В одно выражение могут объединятся строковые выражения для символов разных, но совместимых типов. То есть можно сочетать <code>char</code> и <code>char8_t</code>, под Linux <code>wchar_t</code> и <code>char32_t</code>, под Windows <code>wchar_t</code> и <code>char16_t</code>.</p>
+<p>Помните: строковое выражение - это не строка, это только "инструкция", как собрать строку.</p>
+<p>Важно: строковое выражение - это временный объект, предназначенный только для немедленной материализации. Его нельзя сохранять в переменную и переиспользовать: объект выражения должен быть использован ровно один раз, методы <code>length()</code> и <code>place()</code> вызываются для него ровно один раз. Многие типы выражений (e_repl, e_num, e_hex, e_repl_symbols, ...) кэшируют промежуточные результаты внутри <code>length()</code>, и повторная материализация того же объекта даст неверный результат. Если результат нужен несколько раз - материализуйте его в строку один раз, а дальше используйте строку.</p>
+<p>@en</p>
+<p>All owning string types can be initialized using "string expressions" (essentially a variant of <a href="https://en.wikipedia.org/wiki/Expression_templates">https://en.wikipedia.org/wiki/Expression_templates</a> for strings). A string expression is an object of an arbitrary type that has methods:</p><ul>
+<li><code>size_t length() const</code>: returns the length of the string</li>
+<li><code>K* place(K*) const</code>: copy the characters of the string to the intended buffer and return a pointer behind the last character</li>
+<li><code>typename symb_type</code>: shows what type of symbols it works with.</li>
+</ul>
+<p>During initialization, a string object asks the string expression for its size, allocates the necessary memory, and passes the memory to a string expression that places the characters in the allocated buffer.</p>
+<p>Additionally, for compatibility with <code>std</code>, simstr string expressions can be converted to standard strings (std::basic_string) compatible types. Before C++23, <code>resize</code> and <code>data</code> is used, starting with C++23 the more optimal <code>resize_and_overwrite</code> is used. This allows for fast concatenation where standard strings are required.</p>
+<p>All library string objects are themselves string expressions that simply copy the original string. Basically, string expressions are used to concatenate or convert strings.</p>
+<p>For all string expressions, <a class="el" href="#op_plus_str_expr">operator +</a> is defined, which creates a new string expression from two operands <a class="el" href="structsimstr_1_1strexprjoin.html" title="Шаблонный класс для конкатенации двух строковых выражений в одно с помощью operator +">simstr::strexprjoin</a>, which combines two string expressions, and which in the <code>length</code> method returns the sum of the <code>length</code> original operands, and in the <code>place</code> method - places first the first operand, then the second, into the result buffer. And since this operator itself returns a string expression, you can again apply <code>operator +</code> to it, forming a chain of several string expressions, and eventually “materialize” the last resulting object, which will first calculate the size of the entire shared memory for the final result, and then will place the nested subexpressions into a single buffer.</p>
+<p>Also <code>operator +</code> is defined for string expressions and string literals, string expressions and numbers (numbers are converted to decimal representation), and you can also add the desired types of string expressions yourself. Example: </p><div class="fragment"><div class="line">stringa text = header + <span class="stringliteral">&quot;, count = &quot;</span> + count + <span class="stringliteral">&quot;, done&quot;</span>;</div>
+</div><!-- fragment --><p> There are several types of string expressions out of the box to perform various operations on strings</p><ul>
+<li><code><a class="el" href="structsimstr_1_1expr__spaces.html" title="Тип строкового выражения, возвращающего N заданных символов.">expr_spaces</a>&lt; Character Type, Number of Characters, Symbol&gt;{}</code>: returns a string of length Number of Characters, filled with the specified character. The number of characters and character are compile-time constants. For some cases there is a shorthand notation:<ul>
+<li><code>e_spca&lt; Number of Characters&gt;()</code>: char string of spaces</li>
+<li><code>e_spcw&lt; Number of Characters&gt;()</code>: w_char string of spaces</li>
+</ul>
+</li>
+<li><code><a class="el" href="structsimstr_1_1expr__pad.html" title="Тип строкового выражения, возвращающего N заданных символов.">expr_pad</a>&lt; Character Type&gt;{Number of Characters, Symbol}</code>: produces a string long Number of Characters, filled with the specified character. The number of characters and the symbol can be set at runtime. Shorthand: <code>e_c(Number of Characters, Character)</code></li>
+<li><code>e_choice(bool Condition, StrExpr1, StrExpr2)</code>: if Condition == true, the result will be StrExpr1, otherwise StrExpr2</li>
+<li><code>e_num&lt; CharacterType&gt;(IntegerNumber)</code>: Converts a number to decimal notation. Rarely used because for string expressions and numbers the "+" operator is redefined, and the number can simply be written as text + number;</li>
+<li><code>e_real&lt; CharacterType&gt;(RealNumber)</code>: Converts a number to decimal notation. Rarely used because for string expressions and numbers the "+" operator is overridden, and the number can simply be written as <code>text + number</code>;</li>
+<li><code>e_join&lt; bool AfterLast = false, bool SkipEmpty = false&gt;(container, "Separator")</code>: concatenates all strings in a container using a separator. If <code>AfterLast == true</code>, then the separator is added after the last element of the container, otherwise only between elements. If <code>Skip Empty == true</code>, then empty lines do not add a separator, otherwise for each empty line a separator is also inserted</li>
+<li><code>e_repl(SourceString, Search, Replace)</code>: replaces the occurrences of Search with Replace in the source string.</li>
+<li><code>e_hex(Number)</code>: generates a string with hexadecimal representation of the number.</li>
+<li><code>e_fill_left(StrExpr, width, symbol)</code>, <code>e_fill_right(StrExpr, width, symbol)</code>: fills a string expression to the required length with a given character. etc. etc.</li>
+</ul>
+<p>String expressions for characters of different but compatible types can be combined into one expression. That is, you can combine <code>char</code> and <code>char8_t</code>, and under Linux <code>wchar_t</code> and <code>char32_t</code>, under Windows <code>wchar_t</code> and <code>char16_t</code>.</p>
+<p>Remember: a string expression is not a string, it is only an "instruction" on how to assemble the string.</p>
+<p>Important: a string expression is a temporary object intended for immediate materialization only. It must not be stored in a variable or reused: an expression object must be used exactly once, its <code>length()</code> and <code>place()</code> methods are called exactly once. Many expression types (e_repl, e_num, e_hex, e_repl_symbols, ...) cache intermediate results inside <code>length()</code>, and materializing the same object twice will produce a wrong result. If the result is needed more than once, materialize it into a string once, and use the string afterwards. </p>
+<h2 class="groupheader">Перечисления</h2>
+<a id="ga680097382d9bc271c361f85828ac741f" name="ga680097382d9bc271c361f85828ac741f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga680097382d9bc271c361f85828ac741f">&#9670;&#160;</a></span>HexFlags</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#ga680097382d9bc271c361f85828ac741f">simstr::HexFlags</a> : unsigned</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Флаги для функции e_hex. @en. </p>
+<p>@ru Flags for the e_hex function. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Элементы перечислений</th></tr><tr><td class="fieldname"><a id="gga680097382d9bc271c361f85828ac741fad4ddbe11a4c8e3daca5795ad268df0c4" name="gga680097382d9bc271c361f85828ac741fad4ddbe11a4c8e3daca5795ad268df0c4"></a>Short&#160;</td><td class="fielddoc"><p>without leading zeroes </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">Функции</h2>
+<a id="gab54b64072b9629a32837d9197dfe51b5" name="gab54b64072b9629a32837d9197dfe51b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab54b64072b9629a32837d9197dfe51b5">&#9670;&#160;</a></span>e_c()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1expr__pad.html">expr_pad</a>&lt; K &gt; simstr::e_c </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">K</td>          <td class="paramname"><span class="paramname"><em>s</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Генерирует строку из l символов s типа K. </p>
+<p>@ru</p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- тип символа. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>- количество символов. </td></tr>
+    <tr><td class="paramname">s</td><td>- символ. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>строковое выражение, генерирующее строку из l символов k. @en Generates a string of l characters s of type K. </dd></dl>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>is a symbol. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>- number of characters. </td></tr>
+    <tr><td class="paramname">s</td><td>- symbol. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>a string expression that generates a string of l characters k. </dd></dl>
+
+</div>
+</div>
+<a id="gab0d62d117c726329b31a3ab6b35e8153" name="gab0d62d117c726329b31a3ab6b35e8153"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab0d62d117c726329b31a3ab6b35e8153">&#9670;&#160;</a></span>e_char()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">expr_char&lt; K &gt; simstr::e_char </td>
+          <td>(</td>
+          <td class="paramtype">K</td>          <td class="paramname"><span class="paramname"><em>s</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Генерирует строку из 1 заданного символа. </p>
+<p>@ru</p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>- символ. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>строковое выражение для строки из одного символа.</dd></dl>
+<p>@en Generates a string of 1 given character. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>- symbol. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>string expression for a single character string. </dd></dl>
+
+</div>
+</div>
+<a id="gab058a69a654cf3a0fce197e862a7400e" name="gab058a69a654cf3a0fce197e862a7400e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab058a69a654cf3a0fce197e862a7400e">&#9670;&#160;</a></span>e_choice() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StrExpr A, StrExprForType&lt; typename A::symb_type &gt; B&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1expr__choice.html">expr_choice</a>&lt; A, B &gt; simstr::e_choice </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const A &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const B &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Создание условного строкового выражения <a class="el" href="structsimstr_1_1expr__choice.html" title="Строковое выражение условного выбора.">expr_choice</a>. </p>
+<p>@ru </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">A</td><td>- Тип выражение при истинности условия, выводится из аргумента. </td></tr>
+    <tr><td class="paramname">B</td><td>- Тип выражения при ложности условия, выводится из аргумента. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">c</td><td>- булево условие. </td></tr>
+    <tr><td class="paramname">a</td><td>- строковое выражение, выполняющееся при <code>c == true</code>. </td></tr>
+    <tr><td class="paramname">b</td><td>- строковое выражение, выполняющееся при <code>c == false</code>.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Служит для возможности в одном выражении выбирать разные варианты в зависимости от условия. @en Create a conditional string expression <a class="el" href="structsimstr_1_1expr__choice.html" title="Строковое выражение условного выбора.">expr_choice</a>. </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">A</td><td>- Type expression when the condition is true, inferred from the argument. </td></tr>
+    <tr><td class="paramname">B</td><td>- The type of expression when the condition is false, inferred from the argument. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">c</td><td>is a Boolean condition. </td></tr>
+    <tr><td class="paramname">a</td><td>is a string expression that is executed when <code>c == true</code>. </td></tr>
+    <tr><td class="paramname">b</td><td>is a string expression that is executed when <code>c == false</code>.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Serves to allow you to select different options in one expression depending on the condition.</p>
+<p>@ru Примеры: @en Example: </p><div class="fragment"><div class="line">columns_metadata.emplace_back(<a class="code hl_function" href="#gab058a69a654cf3a0fce197e862a7400e">e_choice</a>(name.is_empty(), <span class="stringliteral">&quot;?column?&quot;</span>, name) + <span class="stringliteral">&quot;::&quot;</span> + metadata_column.type.to_string());</div>
+<div class="ttc" id="agroup___str_exprs_html_gab058a69a654cf3a0fce197e862a7400e"><div class="ttname"><a href="#gab058a69a654cf3a0fce197e862a7400e">simstr::e_choice</a></div><div class="ttdeci">constexpr expr_choice&lt; A, B &gt; e_choice(bool c, const A &amp;a, const B &amp;b)</div><div class="ttdoc">Создание условного строкового выражения expr_choice.</div><div class="ttdef"><b>Определения</b> strexpr.h:1486</div></div>
+</div><!-- fragment --> <div class="fragment"><div class="line">lstringa&lt;512&gt; <a class="code hl_namespace" href="namespacesimstr_1_1str.html">str</a> = <a class="code hl_function" href="#gab058a69a654cf3a0fce197e862a7400e">e_choice</a>(!ret_type_resolver_, sql_value::type_name(ret_type_), <span class="stringliteral">&quot;any&quot;</span>) + <span class="stringliteral">&quot; &quot;</span> + name_ + <span class="stringliteral">&quot;(&quot;</span>;</div>
+<div class="ttc" id="anamespacesimstr_1_1str_html"><div class="ttname"><a href="namespacesimstr_1_1str.html">simstr::str</a></div><div class="ttdoc">Небольшое пространство для методов работы со стандартными строками. @en.</div><div class="ttdef"><b>Определения</b> strexpr.h:1620</div></div>
+</div><!-- fragment --><p> @ru Иначе такие операции приходилось бы разбивать на несколько модификаций строки или применению временных строк, что не оптимально и снизит производительность. (Это проверяется в бенчмарке "Build Full Func Name") @en Otherwise, such operations would have to be split into several string modifications or the use of temporary strings, which is not optimal and will reduce performance. (This is checked in the "Build Full Func Name" benchmark) </p>
+
+</div>
+</div>
+<a id="ga83da2cba80aa8121f4a43727a2914a35" name="ga83da2cba80aa8121f4a43727a2914a35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga83da2cba80aa8121f4a43727a2914a35">&#9670;&#160;</a></span>e_choice() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StrExpr A, typename T, size_t N = const_lit_for&lt;typename A::symb_type, T&gt;::Count&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1expr__choice__one__lit.html">expr_choice_one_lit</a>&lt; typename const_lit&lt; T &gt;::symb_type, A, N - 1, true &gt; simstr::e_choice </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const A &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Перегрузка e_choice, когда третий аргумент - строковый литерал. @en. </p>
+<p>@ru Overload e_choice when the third argument is a string literal. </p>
+
+</div>
+</div>
+<a id="gad305cec2225b216a16282ce343ef4162" name="gad305cec2225b216a16282ce343ef4162"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad305cec2225b216a16282ce343ef4162">&#9670;&#160;</a></span>e_choice() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StrExpr A, typename T, size_t N = const_lit_for&lt;typename A::symb_type, T&gt;::Count&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1expr__choice__one__lit.html">expr_choice_one_lit</a>&lt; typename const_lit&lt; T &gt;::symb_type, A, N - 1, false &gt; simstr::e_choice </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const A &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Перегрузка e_choice, когда второй аргумент - строковый литерал. @en. </p>
+<p>@ru Overload e_choice when the second argument is a string literal. </p>
+
+</div>
+</div>
+<a id="ga081bd71800edf88c06cbfbbd9aba4107" name="ga081bd71800edf88c06cbfbbd9aba4107"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga081bd71800edf88c06cbfbbd9aba4107">&#9670;&#160;</a></span>e_choice() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename L, typename K = typename const_lit&lt;T&gt;::symb_type, typename P = typename const_lit&lt;L&gt;::symb_type, size_t N = const_lit&lt;T&gt;::Count, size_t M = const_lit_for&lt;typename const_lit&lt;T&gt;::symb_type, L&gt;::Count&gt; <br />
+requires is_equal_str_type_v&lt;K, P&gt;</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1expr__choice__two__lit.html">expr_choice_two_lit</a>&lt; K, N -1, P, M - 1 &gt; simstr::e_choice </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>str_a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">L &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>str_b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Перегрузка e_choice, когда второй и третий аргумент - строковые литералы. @en. </p>
+<p>@ru Overload e_choice when the second and third arguments are string literals. </p>
+
+</div>
+</div>
+<a id="ga29b819f35d451888d14bae0217478561" name="ga29b819f35d451888d14bae0217478561"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga29b819f35d451888d14bae0217478561">&#9670;&#160;</a></span>e_fill_left()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StrExpr A, typename K = typename A::symb_type&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">expr_fill&lt; K, A, true &gt; simstr::e_fill_left </td>
+          <td>(</td>
+          <td class="paramtype">const A &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">K</td>          <td class="paramname"><span class="paramname"><em>symbol</em></span><span class="paramdefsep"> = </span><span class="paramdefval">K('&#160;')</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Создает выражение, которое дополняет указанное строковое выражение до заданной длины заданным символом слева. </p>
+<p>@ru</p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">width</td><td>- дополнять до этой ширины </td></tr>
+    <tr><td class="paramname">symbol</td><td>- символ для заполнения</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Если строковое выражение выдаёт строку короче заданной длины, добавляет перед ней указанный символ, дополняя до нужной длины. Не обрезает строку до указанной длины. Будьте внимательны, длина берётся в code units, не в code points, а символ заполнения не может быть суррогатным, то есть занимать более одного code unit. Если надо быть точным с Unicode-символами - используйте конвертацию в char32_t и обратно. @en Creates an expression that expands the specified string expression to the specified length given character to the left. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">width</td><td>- pad to this width </td></tr>
+    <tr><td class="paramname">symbol</td><td>- symbol to fill</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>If a string expression produces a string shorter than the given length, prepend it with the specified character, padding to the desired length. Does not truncate the string to the specified length. Be careful, the length is taken in code units, not in code points, and the padding character cannot be a surrogate, that is, occupy more than one code unit. If you have to be precise with Unicode characters - use conversion to char32_t and vice versa. </p>
+
+</div>
+</div>
+<a id="gaa35d4285042cb44083773109576055f7" name="gaa35d4285042cb44083773109576055f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa35d4285042cb44083773109576055f7">&#9670;&#160;</a></span>e_fill_right()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StrExpr A, typename K = typename A::symb_type&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">expr_fill&lt; K, A, false &gt; simstr::e_fill_right </td>
+          <td>(</td>
+          <td class="paramtype">const A &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">K</td>          <td class="paramname"><span class="paramname"><em>symbol</em></span><span class="paramdefsep"> = </span><span class="paramdefval">K('&#160;')</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Создает выражение, которое дополняет указанное строковое выражение до заданной длины заданным символом справа. </p>
+<p>@ru</p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">width</td><td>- дополнять до этой ширины </td></tr>
+    <tr><td class="paramname">symbol</td><td>- символ для заполнения</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Если строковое выражение выдаёт строку короче заданной длины, добавляет к ней указанный символ, дополняя до нужной длины. Не обрезает строку до указанной длины. Будьте внимательны, длина берётся в code units, не в code points, а символ заполнения не может быть суррогатным, то есть занимать более одного code unit. Если надо быть точным с Unicode-символами - используйте конвертацию в char32_t и обратно. @en Creates an expression that expands the specified string expression to the specified length given character to the right. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">width</td><td>- pad to this width </td></tr>
+    <tr><td class="paramname">symbol</td><td>- symbol to fill</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>If a string expression produces a string shorter than the given length, appends it the specified character, padding to the desired length. Does not truncate the string to the specified length. Be careful, the length is taken in code units, not in code points, and the padding character cannot be a surrogate, that is, occupy more than one code unit. If you have to be precise with Unicode characters - use conversion to char32_t and vice versa. </p>
+
+</div>
+</div>
+<a id="ga6ae75ae56c754403fbf9f5b610a3326b" name="ga6ae75ae56c754403fbf9f5b610a3326b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6ae75ae56c754403fbf9f5b610a3326b">&#9670;&#160;</a></span>e_hex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;unsigned Flags = 0, FromIntNumber T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto simstr::e_hex </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Создает объект, который может преобразовываться в строковое выражение, генерирующее 16ричное представление числа. </p>
+<p>@ru </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Flags</td><td>- флаги форматирования, побитовое ИЛИ из <a class="el" href="#ga680097382d9bc271c361f85828ac741f" title="Флаги для функции e_hex. @en.">HexFlags</a>. </td></tr>
+    <tr><td class="paramname">T</td><td>- тип числа, выводится автоматически. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">v</td><td>- число.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Это более быстрое преобразование в строку в 16ричном виде, чем через <code>e_int</code>, однако с меньшими возможностями форматирования. По умолчанию создается представление в виде <code>0x000012AB</code>, то есть префикс <code>0x</code> и дополнения нулями до ширины по размеру типа числа (2 символа на байт). Можно указать флаги:</p><ul>
+<li><a class="el" href="#gga680097382d9bc271c361f85828ac741fad4ddbe11a4c8e3daca5795ad268df0c4" title="without leading zeroes">HexFlags::Short</a> - не дополнять нулями до фиксированной ширины.</li>
+<li>HexFlags::Lcase - выводить символы в нижнем регистре.</li>
+<li>HexFlags::No0x - не выводить префикс.</li>
+</ul>
+<p>Кроме того, возможна краткая запись этого выражения в виде <code>num / N_f16</code> N обозначает флаги форматирования</p><ul>
+<li>1 - <a class="el" href="#gga680097382d9bc271c361f85828ac741fad4ddbe11a4c8e3daca5795ad268df0c4" title="without leading zeroes">HexFlags::Short</a></li>
+<li>2 - HexFlags::Lcase</li>
+<li>3 - HexFlags::No0x</li>
+</ul>
+<p>@en Creates an object that can be converted to a string expression that generates a hexadecimal representation of a number. </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Flags</td><td>- format flags, bitwise OR of <a class="el" href="#ga680097382d9bc271c361f85828ac741f" title="Флаги для функции e_hex. @en.">HexFlags</a>. </td></tr>
+    <tr><td class="paramname">T</td><td>- number type, deducted automatically. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">v</td><td>- number.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>This is a faster conversion to a hexadecimal string than <code>e_int</code>, but with less power formatting. By default, a representation of the form <code>0x000012AB</code> is created, that is, prefixed with <code>0x</code> and padded with zeros to the width by number type size (2 characters per byte). You can specify flags:</p><ul>
+<li><a class="el" href="#gga680097382d9bc271c361f85828ac741fad4ddbe11a4c8e3daca5795ad268df0c4" title="without leading zeroes">HexFlags::Short</a> - do not pad with zeros to a fixed width.</li>
+<li>HexFlags::Lcase - display characters in lowercase.</li>
+<li>HexFlags::No0x - do not display the prefix.</li>
+</ul>
+<p>In addition, this expression can be written briefly as <code>num / N_f16</code> N stands for formatting flags</p><ul>
+<li>1 - <a class="el" href="#gga680097382d9bc271c361f85828ac741fad4ddbe11a4c8e3daca5795ad268df0c4" title="without leading zeroes">HexFlags::Short</a></li>
+<li>2 - HexFlags::Lcase</li>
+<li>3 - HexFlags::No0x</li>
+</ul>
+<p>@ru Пример @en Example </p><div class="fragment"><div class="line">stringa text = +<span class="stringliteral">&quot;val = &quot;</span>sv + <a class="code hl_function" href="#ga6ae75ae56c754403fbf9f5b610a3326b">e_hex</a>(10);</div>
+<div class="line">EXPECT_EQ(text, <span class="stringliteral">&quot;val = 0x0000000A&quot;</span>);</div>
+<div class="line"> </div>
+<div class="line">stringu textu = +u<span class="stringliteral">&quot;val = 0X&quot;</span>sv + <a class="code hl_function" href="#ga6ae75ae56c754403fbf9f5b610a3326b">e_hex&lt;HexFlags::No0x | HexFlags::Short | HexFlags::Lcase&gt;</a>(0x12A);</div>
+<div class="line">EXPECT_EQ(textu, u<span class="stringliteral">&quot;val = 0X12a&quot;</span>);</div>
+<div class="line"> </div>
+<div class="line">text = <span class="stringliteral">&quot;Num in hex: &quot;</span> + num / 0_f16;      <span class="comment">// same as e_hex(num);</span></div>
+<div class="line">text = <span class="stringliteral">&quot;Num in hex: &quot;</span> + num / 13_f16;     <span class="comment">// same as e_hex&lt;HexFlags::Short | HexFlags::No0x&gt;(num);</span></div>
+<div class="line">text = <span class="stringliteral">&quot;Num in hex: &quot;</span> + num / 123_f16;    <span class="comment">// same as e_hex&lt;HexFlags::Short | HexFlags::No0x | HexFlags::Lcase&gt;(num);</span></div>
+<div class="line">text = <span class="stringliteral">&quot;Num in hex: &quot;</span> + num / 2_f16;      <span class="comment">// same as e_hex&lt;HexFlags::No0x | HexFlags::Lcase&gt;(num);</span></div>
+<div class="ttc" id="agroup___str_exprs_html_ga6ae75ae56c754403fbf9f5b610a3326b"><div class="ttname"><a href="#ga6ae75ae56c754403fbf9f5b610a3326b">simstr::e_hex</a></div><div class="ttdeci">constexpr auto e_hex(T v)</div><div class="ttdoc">Создает объект, который может преобразовываться в строковое выражение, генерирующее 16ричное представ...</div><div class="ttdef"><b>Определения</b> strexpr.h:2604</div></div>
+</div><!-- fragment --> 
+</div>
+</div>
+<a id="ga1f2bd93f7c79b2c59ddf5adb18246751" name="ga1f2bd93f7c79b2c59ddf5adb18246751"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1f2bd93f7c79b2c59ddf5adb18246751">&#9670;&#160;</a></span>e_if() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StrExpr A&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1expr__if.html">expr_if</a>&lt; A &gt; simstr::e_if </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const A &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Создание условного строкового выражения <a class="el" href="structsimstr_1_1expr__if.html" title="Строковое выражение условного выбора.">expr_if</a>. </p>
+<p>@ru </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">A</td><td>- Тип выражение при истинности условия, выводится из аргумента </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">c</td><td>- булево условие </td></tr>
+    <tr><td class="paramname">a</td><td>- строковое выражение, выполняющееся при <code>c == true</code></td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Служит для возможности в одном выражении генерировать в зависимости от условия либо указанный вариант, либо пустую строку. @en Creating a conditional string expression <a class="el" href="structsimstr_1_1expr__if.html" title="Строковое выражение условного выбора.">expr_if</a> </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">A</td><td>- Type expression when the condition is true, inferred from the argument </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">c</td><td>- boolean condition </td></tr>
+    <tr><td class="paramname">a</td><td>- string expression executed when <code>c == true</code></td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Serves to allow one expression to generate, depending on the condition, either the specified option or an empty string.</p>
+<p>@ru Примеры: @en Example </p><div class="fragment"><div class="line"><span class="keywordtype">void</span> sql_func_info::build_full_name() {</div>
+<div class="line">    <span class="comment">// Временный буфер для результата, возьмём с запасом</span></div>
+<div class="line">    <span class="comment">// Temporary buffer for the result, take it with reserve</span></div>
+<div class="line">    lstringa&lt;512&gt; <a class="code hl_namespace" href="namespacesimstr_1_1str.html">str</a> = <a class="code hl_function" href="#gab058a69a654cf3a0fce197e862a7400e">e_choice</a>(!ret_type_resolver_, sql_value::type_name(ret_type_), <span class="stringliteral">&quot;any&quot;</span>) + <span class="stringliteral">&quot; &quot;</span> + name_ + <span class="stringliteral">&quot;(&quot;</span>;</div>
+<div class="line"> </div>
+<div class="line">    <span class="keywordtype">bool</span> add_comma = <span class="keyword">false</span>;</div>
+<div class="line"> </div>
+<div class="line">    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; param : params_) {</div>
+<div class="line">        <a class="code hl_namespace" href="namespacesimstr_1_1str.html">str</a> += <a class="code hl_function" href="#ga1f2bd93f7c79b2c59ddf5adb18246751">e_if</a>(add_comma, <span class="stringliteral">&quot;, &quot;</span>) + <a class="code hl_function" href="#ga1f2bd93f7c79b2c59ddf5adb18246751">e_if</a>(param.optional_, <span class="stringliteral">&quot;[&quot;</span>);</div>
+<div class="line">        <span class="comment">// Добавляет к str названия допустимых типов</span></div>
+<div class="line">        <span class="comment">// Adds the names of valid types to str</span></div>
+<div class="line">        param.allowed_types.to_string(<a class="code hl_namespace" href="namespacesimstr_1_1str.html">str</a>);</div>
+<div class="line">        <span class="keywordflow">if</span> (param.optional_) {</div>
+<div class="line">            <a class="code hl_namespace" href="namespacesimstr_1_1str.html">str</a> += <span class="stringliteral">&quot;]&quot;</span>;</div>
+<div class="line">        }</div>
+<div class="line">        add_comma = <span class="keyword">true</span>;</div>
+<div class="line">    }</div>
+<div class="line">    <span class="comment">// Сохраним в stringa</span></div>
+<div class="line">    <span class="comment">// Save it in stringa</span></div>
+<div class="line">    full_name_ = <a class="code hl_namespace" href="namespacesimstr_1_1str.html">str</a> + <a class="code hl_function" href="#ga1f2bd93f7c79b2c59ddf5adb18246751">e_if</a>(unlim_params_, <a class="code hl_function" href="#ga1f2bd93f7c79b2c59ddf5adb18246751">e_if</a>(add_comma, <span class="stringliteral">&quot;, &quot;</span>) + <span class="stringliteral">&quot;...&quot;</span>) + <span class="stringliteral">&quot;)&quot;</span>;</div>
+<div class="line">}</div>
+<div class="ttc" id="agroup___str_exprs_html_ga1f2bd93f7c79b2c59ddf5adb18246751"><div class="ttname"><a href="#ga1f2bd93f7c79b2c59ddf5adb18246751">simstr::e_if</a></div><div class="ttdeci">constexpr expr_if&lt; A &gt; e_if(bool c, const A &amp;a)</div><div class="ttdoc">Создание условного строкового выражения expr_if.</div><div class="ttdef"><b>Определения</b> strexpr.h:1564</div></div>
+</div><!-- fragment --><p> @ru Иначе такие операции приходилось бы разбивать на несколько модификаций строки или применению временных строк, что не оптимально и снизит производительность. (Этот пример проверяется в бенчмарке "Build Full Func Name") @en Otherwise, such operations would have to be split into several string modifications or the use of temporary strings, which is not optimal and will reduce performance. (This example is tested in the "Build Full Func Name" benchmark) </p>
+
+</div>
+</div>
+<a id="gacaea41c25b6dc26662221fd1c5fb705c" name="gacaea41c25b6dc26662221fd1c5fb705c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gacaea41c25b6dc26662221fd1c5fb705c">&#9670;&#160;</a></span>e_if() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, size_t N = const_lit&lt;T&gt;::Count&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto simstr::e_if </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Перегрузка e_if, когда второй аргумент - строковый литерал. @en. </p>
+<p>@ru Overload e_if when the second argument is a string literal. </p>
+
+</div>
+</div>
+<a id="gac127100019d8bb5561ca5c3f9ecb7c90" name="gac127100019d8bb5561ca5c3f9ecb7c90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac127100019d8bb5561ca5c3f9ecb7c90">&#9670;&#160;</a></span>e_int()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;unsigned R, auto fp = f::df, FromIntNumber T&gt; <br />
+requires good_int_flags&lt;flags_checker&lt;R, T, decltype(fp)&gt;, false&gt;</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto simstr::e_int </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Создает объект, который преобразовывается в строковое выражение, генерирующее строковое представление числа. </p>
+<p>@ru </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- Основание счисления, должно быть от 2 до 36. </td></tr>
+    <tr><td class="paramname">fp</td><td>- параметры для форматирования числа. </td></tr>
+    <tr><td class="paramname">T</td><td>- тип числа, выводится из аргумента. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">v</td><td>- число. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>источник для строкового выражения expr_integer_src.</dd></dl>
+<p>параметры форматирования числа задаются набором констант, через '|'.</p><ul>
+<li>f::l при задании ширины поля выравнивать влево.</li>
+<li>f::r при задании ширины поля выравнивать вправо.</li>
+<li>f::с при задании ширины поля выравнивать по центру.</li>
+<li>f::p выводить префикс системы счисления, 0b для 2, 0 для 8, 0x для 16.</li>
+<li>f::P выводить префикс системы счисления, 0B для 2, 0 для 8, 0X для 16.</li>
+<li>f::z дополнять число до заданной ширины нулями слева. Не совместимо с опциями выравнивания.</li>
+<li>f::u Для систем счисления более 10, выводить символы в верхнем регистре.</li>
+<li>f::sp Для знаковых типов чисел для положительных значений выводить '+' перед числом.</li>
+<li>f::ss Для знаковых типов чисел для положительных значений выводить пробел перед числом.</li>
+<li>f::f&lt;'c'&gt;&lsquo; Задаёт символ-заполнитель при указании ширины поля. По умолчанию - пробел.</li>
+<li>f::w&lt;N&gt; Задаёт ширину поля. При указании ширины можно либо указать желаемое выравнивание (r, l, c), либо дополнение нулями (z), но не оба сразу. Если ничего из этого не указано, применяется выравнивание вправо. Число дополняется до заданной ширины, если оно короче. Если длиннее, то выводится всё число.</li>
+<li>f::wp То же самое, что и f::w&lt;-1&gt;. В этом случае ширина должна передаваться дополнительным аргументом e_int. <br  />
+ @en Creates an object that is converted to a string expression that generates a string representation of a number. <dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- Number base, must be from 2 to 36. </td></tr>
+    <tr><td class="paramname">fp</td><td>- parameters for format number. </td></tr>
+    <tr><td class="paramname">T</td><td>- number type, deduced from the argument. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">v</td><td>- number. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>the source for the string expression expr_integer_src.</dd></dl>
+number formatting parameters are specified by a set of constants, via &rsquo;|'.</li>
+<li>f::l when setting the field width, align to the left.</li>
+<li>f::r when setting the field width, align to the right.</li>
+<li>f::с when setting the field width, align to the center.</li>
+<li>f::p print number system prefix, 0b for 2, 0 for 8, 0x for 16.</li>
+<li>f::P print number system prefix, 0B for 2, 0 for 8, 0X for 16.</li>
+<li>f::z pad the number to the specified width with zeros on the let. Not compatible with alignment options.</li>
+<li>f::u For radix greater than 10, output characters in uppercase.</li>
+<li>f::sp For signed number types, print '+' before the number for positive values.</li>
+<li>f::ss For signed number types, print a space before the number for positive values.</li>
+<li>f::f&lt;'c'&gt; Specifies a placeholder character when specifying the field width. Default is space.</li>
+<li>f::w&lt;N&gt; Sets the field width. When specifying the width, you can either specify the desired alignment (r, l, c), or zero padding (z), but not both. If none of these are specified, right alignment is applied. The number is padded to the given width if it is shorter. If it is longer, then the entire number is displayed.</li>
+<li>f::wp Same as f::w&lt;-1&gt;. In this case, the width must be passed as an additional argument e_int. <br  />
+ @ru Пример: @en Example: <div class="fragment"><div class="line">stringu u16t = u<span class="stringliteral">&quot;Number &quot;</span>_ss + num</div>
+<div class="line">    + <span class="stringliteral">&quot; in octal is &quot;</span> + <a class="code hl_function" href="#gac127100019d8bb5561ca5c3f9ecb7c90">e_int&lt;8, f::w&lt;16&gt;</a> | f::z&gt;(num)</div>
+<div class="line">    + <span class="stringliteral">&quot;, in binary is &quot;</span> + <a class="code hl_function" href="#gac127100019d8bb5561ca5c3f9ecb7c90">e_int</a>&lt;2, f::w&lt;32&gt; | f::p | f::z&gt;(num);</div>
+<div class="ttc" id="agroup___str_exprs_html_gac127100019d8bb5561ca5c3f9ecb7c90"><div class="ttname"><a href="#gac127100019d8bb5561ca5c3f9ecb7c90">simstr::e_int</a></div><div class="ttdeci">constexpr auto e_int(T v)</div><div class="ttdoc">Создает объект, который преобразовывается в строковое выражение, генерирующее строковое представление...</div><div class="ttdef"><b>Определения</b> strexpr.h:2403</div></div>
+</div><!-- fragment --> @ru Возможна также сокращённая запись этой функции в виде <code>num / 0xПараметрыФорматирования_fmt</code>. Параметры форматирования задаются следующим образом: сначала идёт <code>0x</code>, затем основание счисления, записанное в десятичном виде. Далее могут идти символы, обозначающие различные флаги:</li>
+<li>b при задании ширины поля выравнивать влево, аналог f::l.</li>
+<li>d при задании ширины поля выравнивать вправо, аналог f::r.</li>
+<li>с при задании ширины поля выравнивать по центру, аналог f::c.</li>
+<li>a выводить префикс системы счисления, 0b для 2, 0 для 8, 0x для 16, аналог f::p.</li>
+<li>A выводить префикс системы счисления, 0B для 2, 0 для 8, 0X для 16, аналог f::P.</li>
+<li>0 дополнять число до заданной ширины нулями слева. Не совместимо с опциями выравнивания, аналог f::z.</li>
+<li>E Для систем счисления более 10, выводить символы в верхнем регистре, аналог f::u.</li>
+<li>e Для знаковых типов чисел для положительных значений выводить '+' перед числом, аналог f::sp.</li>
+<li>f Для знаковых типов чисел для положительных значений выводить пробел перед числом, аналог f::ss.</li>
+<li>FКодCимволаВhex Задаёт код символа-заполнителя при указании ширины поля, аналог f::f&lt;'c'&gt;.</li>
+<li>Число в десятичном виде, начинающееся не с 0. Задаёт ширину поля, аналог f::w&lt;N&gt;. При указании ширины можно либо указать желаемое выравнивание (b, c, d), либо дополнение нулями (0), но не оба сразу. Если ничего из этого не указано, применяется выравнивание вправо. Число дополняется до заданной ширины, если оно короче. Если длиннее, то выводится всё число.</li>
+<li>' разделитель, пропускается.</li>
+</ul>
+<p>Так как после <code>F</code> все символы воспринимаются как hex код символа разделителя, при необходимости его использования лучше ставить его в конце литерала форматирования, или отделять '. <br  />
+ @en It is also possible to write this function in a shortened form: <code>num / 0xFormatOptions_fmt</code>. Formatting parameters are set as follows: first comes <code>0x</code>, then the radix written in decimal form. Next may be symbols indicating various flags:</p><ul>
+<li>b when setting the field width, align to the left, analogous to f::l.</li>
+<li>d when setting the field width, align to the right, analogous to f::r.</li>
+<li>c when setting the field width, align to the center, analogous to f::c.</li>
+<li>a display the number system prefix, 0b for 2, 0 for 8, 0x for 16, analogous to f::p.</li>
+<li>A display the number system prefix, 0B for 2, 0 for 8, 0X for 16, analogous to f::P.</li>
+<li>0 pad the number to the specified width with zeros on the left. Not compatible with alignment options, similar to f::z.</li>
+<li>E For radix greater than 10, display characters in uppercase, analogous to f::u.</li>
+<li>e For signed number types, for positive values, print '+' before the number, analogous to f::sp.</li>
+<li>f For signed number types, for positive values, print a space before the number, analogous to f::ss.</li>
+<li>FCodeInhex Sets the code of the filler character when specifying the field width, analogous to f::f&lt;'c'&gt;.</li>
+<li>Number in decimal form, not starting from 0. Sets the field width, analogous to f::w&lt;N&gt;. When specifying the width, you can either specify the desired alignment (b, c, d), or zero padding (0), but not both. If none of these are specified, right alignment is applied. The number is padded to the given width if it is shorter. If it is longer, then the entire number is displayed.</li>
+<li>' delimiter, skipped.</li>
+</ul>
+<p>Since after <code>F</code> all characters are perceived as hex code of the delimiter character, if necessary, use it it is better to put it at the end of format literal, or separate with '. <br  />
+ @ru Пример: @en Example: </p><div class="fragment"><div class="line">stringu u16t = u<span class="stringliteral">&quot;Number &quot;</span>_ss + num</div>
+<div class="line">    + <span class="stringliteral">&quot; in octal is &quot;</span> + num / 0x8&#39;016_fmt      <span class="comment">// same as e_int&lt;8, f::w&lt;16&gt; | f::z&gt;(num)</span></div>
+<div class="line">    + <span class="stringliteral">&quot;, in binary is &quot;</span> + num / 0x2a032_fmt;   <span class="comment">// same as e_int&lt;2, f::w&lt;32&gt; | f::p | f::z&gt;(num);</span></div>
+<div class="line"> ....</div>
+<div class="line">stringa text = <span class="stringliteral">&quot;Count is &quot;</span>_ss + count / 0x16A08E_fmt; <span class="comment">// same as e_int&lt;16, f::P | f::z | f::w&lt;8&gt; | f::u&gt;(count)</span></div>
+<div class="line"> ....</div>
+<div class="line">stringa text = <span class="stringliteral">&quot;Number &quot;</span>_ss + count / 0x16c20EF5F_fmt; <span class="comment">// same as e_int&lt;16, f::c | f::w&lt;20&gt; | f::u | f::f&lt;&#39;_&#39;&gt;&gt;(count)</span></div>
+</div><!-- fragment --> 
+</div>
+</div>
+<a id="gafd2e6b8a52bfe20c0b86d25f9f78cb52" name="gafd2e6b8a52bfe20c0b86d25f9f78cb52"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gafd2e6b8a52bfe20c0b86d25f9f78cb52">&#9670;&#160;</a></span>e_join()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool tail = false, bool skip_empty = false, typename L, typename K = typename const_lit&lt;L&gt;::symb_type, size_t I = const_lit&lt;L&gt;::Count, typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto simstr::e_join </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">L &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>d</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить строковое выражение, конкатенирующее строки в контейнере в одну строку с заданным разделителем. </p>
+<p>@ru</p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">tail</td><td>- добавлять ли разделитель после последней строки. </td></tr>
+    <tr><td class="paramname">skip_empty</td><td>- пропускать пустые строки без добавления разделителя. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>- контейнер со строками, должен поддерживать <code>range for</code>. </td></tr>
+    <tr><td class="paramname">d</td><td>- разделитель, строковый литерал. @en Get a string expression concatenating the strings in the container into a single string with the given delimiter.limiter.limiter. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">tail</td><td>- whether to add a separator after the last string. </td></tr>
+    <tr><td class="paramname">skip_empty</td><td>- skip empty lines without adding a separator. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>- container with strings, must support <code>range for</code>. </td></tr>
+    <tr><td class="paramname">d</td><td>- delimiter, string literal. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="gacea7fe28fcd6fdb6dcae8035eb3b8744" name="gacea7fe28fcd6fdb6dcae8035eb3b8744"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gacea7fe28fcd6fdb6dcae8035eb3b8744">&#9670;&#160;</a></span>e_num() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K&gt; <br />
+requires is_one_of_char_v&lt;K&gt;</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">expr_real&lt; K &gt; simstr::e_num </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Преобразование <code>double</code> числа в строковое выражение. </p>
+<p>@ru</p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>- число.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Возвращает строковое выражение, которое генерирует десятичное представление заданного числа. с помощью <code>sprintf("%.16g")</code>. Может использоваться, когда надо конкатенировть число и строковый литерал. @en Convert a <code>double</code> number to a string expression. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>- number.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Returns a string expression that generates the decimal representation of the given number. using <code>sprintf("%.16g")</code>. Can be used when you need to concatenate a number and a string literal. </p>
+
+</div>
+</div>
+<a id="ga4bd001ccf59de81ceb1493eff2d2214f" name="ga4bd001ccf59de81ceb1493eff2d2214f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4bd001ccf59de81ceb1493eff2d2214f">&#9670;&#160;</a></span>e_num() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K, FromIntNumber T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">expr_num&lt; K, T &gt; simstr::e_num </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Преобразование целого числа в строковое выражение. </p>
+<p>@ru</p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- тип символов. </td></tr>
+    <tr><td class="paramname">T</td><td>- тип числа, выводится из аргумента. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>- число.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Возвращает строковое выражение, которое генерирует десятичное представление заданного числа. Может использоваться, когда надо конкатенировать число и строковый литерал. @en Convert an integer to a string expression. </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- character type. </td></tr>
+    <tr><td class="paramname">T</td><td>- number type, inferred from the argument. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>- number.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Returns a string expression that generates the decimal representation of the given number. Can be used when you need to concatenate a number and a string literal. </p>
+
+</div>
+</div>
+<a id="ga110a07b71eab2b667f78afc1068df0a9" name="ga110a07b71eab2b667f78afc1068df0a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga110a07b71eab2b667f78afc1068df0a9">&#9670;&#160;</a></span>e_repeat() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StrExpr A&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">expr_repeat_expr&lt; A &gt; simstr::e_repeat </td>
+          <td>(</td>
+          <td class="paramtype">const A &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>l</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Генерирует строку из l строковых выражений s типа K. </p>
+<p>@ru</p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- тип символа </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>- количество повторов </td></tr>
+    <tr><td class="paramname">s</td><td>- строковое выражение </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>строковое выражение, генерирующее строку из l строковых выражений s @en Generate a string from l string expressions s of type K </dd></dl>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- character type </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>- number of repetitions </td></tr>
+    <tr><td class="paramname">s</td><td>- string expression </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>a string expression generating a string of l string expressions s </dd></dl>
+
+</div>
+</div>
+<a id="ga9d17e531ba0aa5e62e0480fa8b1a1497" name="ga9d17e531ba0aa5e62e0480fa8b1a1497"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9d17e531ba0aa5e62e0480fa8b1a1497">&#9670;&#160;</a></span>e_repeat() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename K = const_lit&lt;T&gt;::symb_type, size_t M = const_lit&lt;T&gt;::Count&gt; <br />
+requires (M &gt; 0)</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">expr_repeat_lit&lt; K, M - 1 &gt; simstr::e_repeat </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>l</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Генерирует строку из l строковых констант s типа K. </p>
+<p>@ru</p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- тип символа </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>- количество повторов </td></tr>
+    <tr><td class="paramname">s</td><td>- строковый литерал </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>строковое выражение, генерирующее строку из l строк s @en Generate a string from l string constants s of type K </dd></dl>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- character type </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>- number of repetitions </td></tr>
+    <tr><td class="paramname">s</td><td>- string literal </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>a string expression generating a string of l strings s </dd></dl>
+
+</div>
+</div>
+<a id="gad6d0c57d07e6546628ca08398c5ebee6" name="gad6d0c57d07e6546628ca08398c5ebee6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad6d0c57d07e6546628ca08398c5ebee6">&#9670;&#160;</a></span>e_repl() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StrSource A, typename K = symb_type_from_src_t&lt;A&gt;, typename T, StrExprForType&lt; K &gt; E&gt; <br />
+requires std::is_constructible_v&lt;<a class="el" href="structsimstr_1_1str__src.html">str_src</a>&lt;K&gt;, T&gt;</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto simstr::e_repl </td>
+          <td>(</td>
+          <td class="paramtype">A &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>w</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const E &amp;</td>          <td class="paramname"><span class="paramname"><em>expr</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить строковое выражение, генерирующее строку с заменой всех вхождений заданной подстроки. </p>
+<p>@ru</p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- тип символа, выводится из первого аргумента. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">w</td><td>- начальная строка. </td></tr>
+    <tr><td class="paramname">p</td><td>- строковый объект, искомая подстрока, может быть рантайм. </td></tr>
+    <tr><td class="paramname">expr</td><td>- строковое выражение, на что заменять. @en Get a string expression that generates a string with all occurrences of a given substring replaced. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- the type of the symbol, inferred from the first argument. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">w</td><td>- starting string. </td></tr>
+    <tr><td class="paramname">p</td><td>- string object, searched substring, maybe runtime. </td></tr>
+    <tr><td class="paramname">expr</td><td>- string expression, what to replace with. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="gafb0987b3c98cd839334c33bc1c94bead" name="gafb0987b3c98cd839334c33bc1c94bead"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gafb0987b3c98cd839334c33bc1c94bead">&#9670;&#160;</a></span>e_repl() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StrSource A, typename K = symb_type_from_src_t&lt;A&gt;, typename T, size_t N = const_lit_for&lt;K, T&gt;::Count, typename X, size_t L = const_lit_for&lt;K, X&gt;::Count&gt; <br />
+requires (N &gt; 1)</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto simstr::e_repl </td>
+          <td>(</td>
+          <td class="paramtype">A &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>w</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">X &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить строковое выражение, генерирующее строку с заменой всех вхождений заданной подстроки. </p>
+<p>@ru</p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- тип символа, выводится из первого аргумента. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">w</td><td>- начальная строка. </td></tr>
+    <tr><td class="paramname">p</td><td>- строковый литерал, искомая подстрока. </td></tr>
+    <tr><td class="paramname">r</td><td>- строковый литерал, на что заменять. @en Get a string expression that generates a string with all occurrences of a given substring replaced. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- the type of the symbol, inferred from the first argument. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">w</td><td>- starting string. </td></tr>
+    <tr><td class="paramname">p</td><td>- string literal, searched substring. </td></tr>
+    <tr><td class="paramname">r</td><td>- string literal, what to replace with. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ga6cc0ac8162caa4ae9c808b435397704a" name="ga6cc0ac8162caa4ae9c808b435397704a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6cc0ac8162caa4ae9c808b435397704a">&#9670;&#160;</a></span>e_repl() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StrSource A, typename K = symb_type_from_src_t&lt;A&gt;, typename T, typename X&gt; <br />
+requires (std::is_constructible_v&lt;<a class="el" href="structsimstr_1_1str__src.html">str_src</a>&lt;K&gt;, T&gt; &amp;&amp; std::is_constructible_v&lt;<a class="el" href="structsimstr_1_1str__src.html">str_src</a>&lt;K&gt;, X&gt; &amp;&amp; (!is_const_lit_v&lt;T&gt; || !is_const_lit_v&lt;X&gt;))</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto simstr::e_repl </td>
+          <td>(</td>
+          <td class="paramtype">A &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>w</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">X &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить строковое выражение, генерирующее строку с заменой всех вхождений заданной подстроки. </p>
+<p>@ru</p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- тип символа, выводится из первого аргумента. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">w</td><td>- начальная строка. </td></tr>
+    <tr><td class="paramname">p</td><td>- строковый объект, искомая подстрока, может быть рантайм. </td></tr>
+    <tr><td class="paramname">r</td><td>- строковый объект, на что заменять, может быть рантайм. @en Get a string expression that generates a string with all occurrences of a given substring replaced. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>- the type of the symbol, inferred from the first argument. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">w</td><td>- starting string. </td></tr>
+    <tr><td class="paramname">p</td><td>- string object, searched substring, maybe runtime. </td></tr>
+    <tr><td class="paramname">r</td><td>- string object, replace substring, maybe runtime. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="gac0d4ca53513bcc0d1c0730940ec8a8a1" name="gac0d4ca53513bcc0d1c0730940ec8a8a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac0d4ca53513bcc0d1c0730940ec8a8a1">&#9670;&#160;</a></span>e_repl_const_symbols()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool UseVector = false, StrSource A, typename K = symb_type_from_src_t&lt;A&gt;, typename ... Repl&gt; <br />
+requires (sizeof...(Repl) % 2 == 0)</div>
+      <table class="memname">
+        <tr>
+          <td class="memname">auto simstr::e_repl_const_symbols </td>
+          <td>(</td>
+          <td class="paramtype">A &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>src</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Repl &amp;&amp;...</td>          <td class="paramname"><span class="paramname"><em>other</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает строковое выражение, генерирующее строку, в которой заданные символы заменены на заданные подстроки. </p>
+<p>@ru </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">UseVector</td><td>- использовать вектор для сохранения результатов поиска символов. Более подробно описано в <code><a class="el" href="structsimstr_1_1expr__replace__symbols.html" title="Тип для строкового выражения, генерирующее строку, в которой заданные символы заменяются на заданные ...">expr_replace_symbols</a></code>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">src</td><td>- исходная строка. </td></tr>
+    <tr><td class="paramname">symbol</td><td>- константный символ, который надо заменять. </td></tr>
+    <tr><td class="paramname">repl</td><td>- строковый литерал, на который заменять символ. </td></tr>
+    <tr><td class="paramname">...</td><td>symbol, repl - другие символы и строки.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Применяется для генерации замены символов на строки, в случае если все они известны в compile time. Пример: @en Returns a string expression that generates a string containing the given characters replaced with given substrings. </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">UseVector</td><td>- use a vector to save symbol search results. Described in more detail in <code><a class="el" href="structsimstr_1_1expr__replace__symbols.html" title="Тип для строкового выражения, генерирующее строку, в которой заданные символы заменяются на заданные ...">expr_replace_symbols</a></code>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">src</td><td>- source string. </td></tr>
+    <tr><td class="paramname">symbol</td><td>- constant symbol that needs to be replaced. </td></tr>
+    <tr><td class="paramname">repl</td><td>- string literal to replace the character with. </td></tr>
+    <tr><td class="paramname">...</td><td>symbol, repl - other symbols and strings.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Used to generate character replacements for strings if all of them are known at compile time. Example:</p>
+<div class="fragment"><div class="line">out += <span class="stringliteral">&quot;&lt;div&gt;&quot;</span> + <a class="code hl_function" href="#gac0d4ca53513bcc0d1c0730940ec8a8a1">e_repl_const_symbols</a>(text, <span class="charliteral">&#39;\&quot;&#39;</span>, <span class="stringliteral">&quot;&amp;quot;&quot;</span>, <span class="charliteral">&#39;&lt;&#39;</span>, <span class="stringliteral">&quot;&amp;lt;&quot;</span>, <span class="charliteral">&#39;\&#39;&#39;</span>, <span class="stringliteral">&quot;&amp;#39;&quot;</span>, <span class="charliteral">&#39;&amp;&#39;</span>, <span class="stringliteral">&quot;&amp;amp;&quot;</span>) + <span class="stringliteral">&quot;&lt;/div&gt;&quot;</span>;</div>
+<div class="ttc" id="agroup___str_exprs_html_gac0d4ca53513bcc0d1c0730940ec8a8a1"><div class="ttname"><a href="#gac0d4ca53513bcc0d1c0730940ec8a8a1">simstr::e_repl_const_symbols</a></div><div class="ttdeci">auto e_repl_const_symbols(A &amp;&amp;src, Repl &amp;&amp;... other)</div><div class="ttdoc">Возвращает строковое выражение, генерирующее строку, в которой заданные символы заменены на заданные ...</div><div class="ttdef"><b>Определения</b> strexpr.h:6753</div></div>
+</div><!-- fragment --><p> @ru В принципе, <code>e_repl_const_symbols</code> вполне безопасно возвращать из функции, если исходная строка внешняя по отношению к функции. @en In principle, <code>e_repl_const_symbols</code> is quite safe to return from a function if the source string external to function.</p>
+<div class="fragment"><div class="line"><span class="keyword">auto</span> repl_html_symbols(ssa text) {</div>
+<div class="line">    <span class="keywordflow">return</span> <a class="code hl_function" href="#gac0d4ca53513bcc0d1c0730940ec8a8a1">e_repl_const_symbols</a>(text, <span class="charliteral">&#39;\&quot;&#39;</span>, <span class="stringliteral">&quot;&amp;quot;&quot;</span>, <span class="charliteral">&#39;&lt;&#39;</span>, <span class="stringliteral">&quot;&amp;lt;&quot;</span>, <span class="charliteral">&#39;\&#39;&#39;</span>, <span class="stringliteral">&quot;&amp;#39;&quot;</span>, <span class="charliteral">&#39;&amp;&#39;</span>, <span class="stringliteral">&quot;&amp;amp;&quot;</span>);</div>
+<div class="line">}</div>
+<div class="line">....</div>
+<div class="line">out += <span class="stringliteral">&quot;&lt;div&gt;&quot;</span> + repl_html_symbols(content) + <span class="stringliteral">&quot;&lt;/div&gt;&quot;</span>;</div>
+</div><!-- fragment --> 
+</div>
+</div>
+<a id="ga33e02268e25a635b4b7e14d0744b46c1" name="ga33e02268e25a635b4b7e14d0744b46c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga33e02268e25a635b4b7e14d0744b46c1">&#9670;&#160;</a></span>e_spca()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t N&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1expr__spaces.html">expr_spaces</a>&lt; u8s, N &gt; simstr::e_spca </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Генерирует строку из N char пробелов. </p>
+<p>@ru </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>- Количество пробелов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>строковое выражение для N char пробелов. @en Generates a string of N char spaces. </dd></dl>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>- Number of spaces. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>string expression for N char spaces.</dd></dl>
+<p>@ru Пример: @en Example: </p><div class="fragment"><div class="line">stringa text = <a class="code hl_function" href="#ga33e02268e25a635b4b7e14d0744b46c1">e_spca&lt;10&gt;</a>() + text + <a class="code hl_function" href="#ga33e02268e25a635b4b7e14d0744b46c1">e_spca&lt;10&gt;</a>();</div>
+<div class="ttc" id="agroup___str_exprs_html_ga33e02268e25a635b4b7e14d0744b46c1"><div class="ttname"><a href="#ga33e02268e25a635b4b7e14d0744b46c1">simstr::e_spca</a></div><div class="ttdeci">constexpr expr_spaces&lt; u8s, N &gt; e_spca()</div><div class="ttdoc">Генерирует строку из N char пробелов.</div><div class="ttdef"><b>Определения</b> strexpr.h:1110</div></div>
+</div><!-- fragment --> 
+</div>
+</div>
+<a id="ga23b5d15132fcc706d1edc1364673a4ab" name="ga23b5d15132fcc706d1edc1364673a4ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga23b5d15132fcc706d1edc1364673a4ab">&#9670;&#160;</a></span>e_spcw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t N&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1expr__spaces.html">expr_spaces</a>&lt; uws, N &gt; simstr::e_spcw </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Генерирует строку из N wchar_t пробелов. </p>
+<p>@ru </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>- Количество пробелов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>строковое выражение для N wchar_t пробелов. @en Generates a string of N wchar_t spaces. </dd></dl>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>- Number of spaces. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>string expression for N wchar_t spaces.</dd></dl>
+<p>@ru Пример: @en Example: </p><div class="fragment"><div class="line">stringw text = <a class="code hl_function" href="#ga23b5d15132fcc706d1edc1364673a4ab">e_spcw&lt;10&gt;</a>() + text + <a class="code hl_function" href="#ga23b5d15132fcc706d1edc1364673a4ab">e_spcw&lt;10&gt;</a>();</div>
+<div class="ttc" id="agroup___str_exprs_html_ga23b5d15132fcc706d1edc1364673a4ab"><div class="ttname"><a href="#ga23b5d15132fcc706d1edc1364673a4ab">simstr::e_spcw</a></div><div class="ttdeci">constexpr expr_spaces&lt; uws, N &gt; e_spcw()</div><div class="ttdoc">Генерирует строку из N wchar_t пробелов.</div><div class="ttdef"><b>Определения</b> strexpr.h:1128</div></div>
+</div><!-- fragment --> 
+</div>
+</div>
+<a id="ga9e9c377a32a2cc243efce977c4adffe3" name="ga9e9c377a32a2cc243efce977c4adffe3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9e9c377a32a2cc243efce977c4adffe3">&#9670;&#160;</a></span>e_t()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, size_t N = const_lit&lt;T&gt;::Count&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">expr_literal&lt; typename const_lit&lt; T &gt;::symb_type, static_cast&lt; size_t &gt;(N - 1)&gt; simstr::e_t </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Преобразует строковый литерал в строковое выражение. </p>
+<p>@ru</p>
+<p>Строковые литералы сами по себе не являются строковыми выражениями. Обычно в операциях конкатенации это не вызывает проблем, так как второй операнд уже является строковым выражением, и для него срабатывает сложение с литералом. Но есть ситуации, когда второй операнд тоже не является строковым выражением. Например: </p><div class="fragment"><div class="line"><span class="keywordtype">int</span> intVar = calculate();</div>
+<div class="line">...</div>
+<div class="line">res = <span class="stringliteral">&quot;text&quot;</span> + intVar;</div>
+<div class="line">...</div>
+<div class="line">res = intVar + <span class="stringliteral">&quot;text&quot;</span>;</div>
+</div><!-- fragment --><p> В этом случае можно преобразовать литерал в строковое выражение двумя способами:</p><ul>
+<li>дописать _ss: <code>"text"_ss</code>, что преобразует литерал в <a class="el" href="structsimstr_1_1simple__str__nt.html" title="Класс, заявляющий, что ссылается на нуль-терминированную строку.">simple_str_nt</a>: <code>res = "text"_ss + intVar</code></li>
+<li>применить e_t: <code>e_t("text")</code>, что преобразует литерал в expr_literal: <code>res = e_t("text") + intVar</code></li>
+</ul>
+<p>Во втором способе компилятор может более агрессивно применить оптимизации, связанные с известным при компиляции размером литерала.</p>
+<p>Хотя строго говоря, в этих ситуации можно пользоваться и другими способами:</p><ul>
+<li>Добавить операнд - пустое строковое выражение: <code>result = eea + "text" + intVar</code>, <code>result = "text" + eea + intVar</code></li>
+<li>Преобразовать другой операнд в строковое выражение: <code>result = "text" + e_num&lt;u8s&gt;(intVar)</code>.</li>
+</ul>
+<p>Все эти способы работают и выдают одинаковый результат. Каким пользоваться - дело вкуса.</p>
+<p>@en Converts a string literal to a string expression.</p>
+<p>String literals are not themselves string expressions. This usually does not cause problems in concatenation operations, since the second operand is already a string expression, and addition with a literal works for it. But there are situations when the second operand is not either string expression. For example: </p><div class="fragment"><div class="line"> <span class="keywordtype">int</span> intVar = calculate();</div>
+<div class="line"> ...</div>
+<div class="line">res = <span class="stringliteral">&quot;text&quot;</span> + intVar;</div>
+<div class="line"> ...</div>
+<div class="line">res = intVar + <span class="stringliteral">&quot;text&quot;</span>;</div>
+</div><!-- fragment --><p> In this case, you can convert the literal to a string expression in two ways:</p><ul>
+<li>add _ss: <code>"text"_ss</code>, which converts the literal to <a class="el" href="structsimstr_1_1simple__str__nt.html" title="Класс, заявляющий, что ссылается на нуль-терминированную строку.">simple_str_nt</a>: <code>res = "text"_ss + intVar</code></li>
+<li>apply e_t: <code>e_t("text")</code>, which converts the literal to expr_literal: <code>res = e_t("text") + intVar</code></li>
+</ul>
+<p>In the second method, the compiler can more aggressively apply optimizations related to what is known at compilation literal size.</p>
+<p>Although strictly speaking, in these situations you can use other methods:</p><ul>
+<li>Add an operand - an empty string expression: <code>result = eea + "text" + intVar</code>, <code>result = "text" + eea + intVar</code></li>
+<li>Convert another operand to a string expression: <code>result = "text" + e_num&lt;u8s&gt;(intVar)</code>.</li>
+</ul>
+<p>All these methods work and give the same result. Which one to use is a matter of taste. </p>
+
+</div>
+</div>
+<a id="gaf15a081168adaeea745b16a254c0230c" name="gaf15a081168adaeea745b16a254c0230c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf15a081168adaeea745b16a254c0230c">&#9670;&#160;</a></span>operator&quot;&quot;_fmt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;char... Chars&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">SS_CONSTEVAL auto simstr::literals::operator&quot;&quot;_fmt </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Создает набор из основания системы счисления и флагов, который может быть применён к целым числам для задания параметров форматирования с помощью оператора деления: <code>num / 0xПараметрыФорматирования_fmt</code>. Параметры форматирования задаются следующим образом: сначала идёт <code>0x</code>, затем основание счисления, записанное в десятичном виде. Далее могут идти символы, обозначающие различные флаги: </p>
+<p>@ru - b при задании ширины поля выравнивать влево, аналог f::l.</p><ul>
+<li>d при задании ширины поля выравнивать вправо, аналог f::r.</li>
+<li>c при задании ширины поля выравнивать по центру, аналог f::c.</li>
+<li>a выводить префикс системы счисления, 0b для 2, 0 для 8, 0x для 16, аналог f::p.</li>
+<li>A выводить префикс системы счисления, 0B для 2, 0 для 8, 0X для 16, аналог f::P.</li>
+<li>0 дополнять число до заданной ширины нулями слева. Не совместимо с опциями выравнивания, аналог f::z.</li>
+<li>E Для систем счисления более 10, выводить символы в верхнем регистре, аналог f::u.</li>
+<li>e Для знаковых типов чисел для положительных значений выводить '+' перед числом, аналог f::sp.</li>
+<li>f Для знаковых типов чисел для положительных значений выводить пробел перед числом, аналог f::ss.</li>
+<li>FКодCимволаВhex Задаёт код символа-заполнителя при указании ширины поля, аналог f::f&lt;'c'&gt;.</li>
+<li>Число в десятичном виде, начинающееся не с 0. Задаёт ширину поля, аналог f::w&lt;N&gt;. При указании ширины можно либо указать желаемое выравнивание (b, c, d), либо дополнение нулями (0), но не оба сразу. Если ничего из этого не указано, применяется выравнивание вправо. Число дополняется до заданной ширины, если оно короче. Если длиннее, то выводится всё число.</li>
+<li>' разделитель, пропускается.</li>
+</ul>
+<p>Так как после <code>F</code> все символы воспринимаются как hex код символа разделителя, при необходимости его использования лучше ставить его в конце литерала форматирования, или отделять '. <br  />
+ @en Creates a set of radix and flags that can be applied to integers numbers to set formatting parameters using the division operator: <code>num / 0xFormatOptions_fmt</code>. Formatting parameters are set as follows: first comes <code>0x</code>, then the radix written in decimal form. Next may be symbols indicating various flags:</p><ul>
+<li>b when setting the field width, align to the left, analogous to f::l.</li>
+<li>d when setting the field width, align to the right, analogous to f::r.</li>
+<li>c when setting the field width, align to the center, analogous to f::c.</li>
+<li>a display the number system prefix, 0b for 2, 0 for 8, 0x for 16, analogous to f::p.</li>
+<li>A display the number system prefix, 0B for 2, 0 for 8, 0X for 16, analogous to f::P.</li>
+<li>0 pad the number to the specified width with zeros on the left. Not compatible with alignment options, similar to f::z.</li>
+<li>E For radix greater than 10, display characters in uppercase, analogous to f::u.</li>
+<li>e For signed number types, for positive values, print '+' before the number, analogous to f::sp.</li>
+<li>f For signed number types, for positive values, print a space before the number, analogous to f::ss.</li>
+<li>FCodeInhex Sets the code of the filler character when specifying the field width, analogous to f::f&lt;'c'&gt;.</li>
+<li>Number in decimal form, not starting from 0. Sets the field width, analogous to f::w&lt;N&gt;. When specifying the width, you can either specify the desired alignment (b, c, d), or zero padding (0), but not both. If none of these are specified, right alignment is applied. The number is padded to the given width if it is shorter. If it is longer, then the entire number is displayed.</li>
+<li>' delimiter, skipped.</li>
+</ul>
+<p>Since after <code>F</code> all characters are perceived as hex code of the delimiter character, if necessary, use it it is better to put it at the end of format literal, or separate with '. <br  />
+ @ru Пример: @en Example: </p><div class="fragment"><div class="line">stringu u16t = u<span class="stringliteral">&quot;Number &quot;</span>_ss + num</div>
+<div class="line">    + <span class="stringliteral">&quot; in octal is &quot;</span> + num / 0x8&#39;016_fmt      <span class="comment">// same as e_int&lt;8, f::w&lt;16&gt; | f::z&gt;(num)</span></div>
+<div class="line">    + <span class="stringliteral">&quot;, in binary is &quot;</span> + num / 0x2a032_fmt;   <span class="comment">// same as e_int&lt;2, f::w&lt;32&gt; | f::p | f::z&gt;(num);</span></div>
+<div class="line"> ....</div>
+<div class="line">stringa text = <span class="stringliteral">&quot;Count is &quot;</span>_ss + count / 0x16A08E_fmt; <span class="comment">// same as e_int&lt;16, f::P | f::z | f::w&lt;8&gt; | f::u&gt;(count)</span></div>
+<div class="line"> ....</div>
+<div class="line">stringa text = <span class="stringliteral">&quot;Number &quot;</span>_ss + count / 0x16c20EF5F_fmt; <span class="comment">// same as e_int&lt;16, f::c | f::w&lt;20&gt; | f::u | f::f&lt;&#39;_&#39;&gt;&gt;(count)</span></div>
+</div><!-- fragment --> 
+</div>
+</div>
+<a id="ga9742e8cdcccc67c0746578f3579127e2" name="ga9742e8cdcccc67c0746578f3579127e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9742e8cdcccc67c0746578f3579127e2">&#9670;&#160;</a></span>operator+() <span class="overload">[1/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StrExpr A, StrExprForType&lt; typename A::symb_type &gt; B&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1strexprjoin.html">strexprjoin</a>&lt; A, B &gt; simstr::operator+ </td>
+          <td>(</td>
+          <td class="paramtype">const A &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const B &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Оператор сложения двух произвольных строковых выражения для одинакового типа символов. </p>
+<p><a class="anchor" id="op_plus_str_expr"></a>@ru</p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>- первое строковое выражение. </td></tr>
+    <tr><td class="paramname">b</td><td>- второе строковое выражение. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd><a class="el" href="structsimstr_1_1strexprjoin.html" title="Шаблонный класс для конкатенации двух строковых выражений в одно с помощью operator +">strexprjoin&lt;A, B&gt;</a>, строковое выражение, генерирующее объединение переданных выражений.</dd></dl>
+<p>Когда складываются два объекта - строковых выражения, один типа <code>A</code>, другой типа <code>B</code>, мы возвращаем объект типа <a class="el" href="structsimstr_1_1strexprjoin.html" title="Шаблонный класс для конкатенации двух строковых выражений в одно с помощью operator +">strexprjoin&lt;A, B&gt;</a>, который содержит ссылки на два этих операнда. А сам объект <a class="el" href="structsimstr_1_1strexprjoin.html" title="Шаблонный класс для конкатенации двух строковых выражений в одно с помощью operator +">strexprjoin&lt;A, B&gt;</a> тоже в свою очередь является строковым выражением, и может участвовать в следующих операциях сложения. Таким образом формируется "дерево" из исходных строковых выражений, которое потом за один вызов "материализуется" в конечный результат.</p>
+<p>@en An addition operator for two arbitrary string expressions of the same character type. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>- first string expression </td></tr>
+    <tr><td class="paramname">b</td><td>- second string expression </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd><a class="el" href="structsimstr_1_1strexprjoin.html" title="Шаблонный класс для конкатенации двух строковых выражений в одно с помощью operator +">strexprjoin&lt;A, B&gt;</a>, a string expression that generates a join of the given expressions.</dd></dl>
+<p>When two objects are added - string expressions, one of type <code>A</code>, the other of type <code>B</code>, we return an object of type <a class="el" href="structsimstr_1_1strexprjoin.html" title="Шаблонный класс для конкатенации двух строковых выражений в одно с помощью operator +">strexprjoin&lt;A, B&gt;</a>, which contains references to these two operands. And the <a class="el" href="structsimstr_1_1strexprjoin.html" title="Шаблонный класс для конкатенации двух строковых выражений в одно с помощью operator +">strexprjoin&lt;A, B&gt;</a> object itself, in turn, is also a string expression, and can participate in the following addition operations. In this way, a “tree” is formed from the original strings expressions, which are then “materialized” into the final result in one call. </p>
+
+</div>
+</div>
+<a id="ga9d8bc7652fac165ad43ae054fb083616" name="ga9d8bc7652fac165ad43ae054fb083616"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9d8bc7652fac165ad43ae054fb083616">&#9670;&#160;</a></span>operator+() <span class="overload">[2/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K, StrExprForType&lt; K &gt; A&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1strexprjoin__c.html">strexprjoin_c</a>&lt; A, expr_char&lt; K &gt; &gt; simstr::operator+ </td>
+          <td>(</td>
+          <td class="paramtype">const A &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">K</td>          <td class="paramname"><span class="paramname"><em>s</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Оператор сложения строкового выражения и одного символа. </p>
+<p>@ru </p><dl class="section return"><dt>Возвращает</dt><dd>строковое выражение, объединяющее переданное выражение и символ. @en Addition operator of a string expression and one character. </dd>
+<dd>
+a string expression that combines the passed expression and a character.</dd></dl>
+<p>@ru Пример: @en Example:</p>
+<div class="fragment"><div class="line">reply = prompt + <span class="charliteral">&#39;&gt;&#39;</span> + result;</div>
+</div><!-- fragment --> 
+</div>
+</div>
+<a id="ga426dd6edd38c382f64fb4cc547896c80" name="ga426dd6edd38c382f64fb4cc547896c80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga426dd6edd38c382f64fb4cc547896c80">&#9670;&#160;</a></span>operator+() <span class="overload">[3/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StrExpr A, typename T, typename P = typename const_lit&lt;T&gt;::symb_type, size_t N = const_lit&lt;T&gt;::Count&gt; <br />
+requires is_equal_str_type_v&lt;typename A::symb_type, P&gt;</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">expr_literal_join&lt; false, P,(N - 1), A &gt; simstr::operator+ </td>
+          <td>(</td>
+          <td class="paramtype">const A &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Оператор сложения для строкового выражения и строкового литерала такого же типа символов. </p>
+<p>@ru</p><dl class="section return"><dt>Возвращает</dt><dd>Строковое выражение, объединяющее операнды. @en The addition operator for a string expression and a string literal of the same character type. </dd>
+<dd>
+A string expression concatenating the operands. </dd></dl>
+
+</div>
+</div>
+<a id="ga07c35bc9eecc1509118d73ef5e27d303" name="ga07c35bc9eecc1509118d73ef5e27d303"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga07c35bc9eecc1509118d73ef5e27d303">&#9670;&#160;</a></span>operator+() <span class="overload">[4/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;StrExpr A, typename T, typename P = typename const_lit&lt;T&gt;::symb_type, size_t N = const_lit&lt;T&gt;::Count&gt; <br />
+requires is_equal_str_type_v&lt;typename A::symb_type, P&gt;</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">expr_literal_join&lt; true, P,(N - 1), A &gt; simstr::operator+ </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const A &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Оператор сложения для строкового литерала такого же типа символов и строкового выражения. </p>
+<p>@ru</p><dl class="section return"><dt>Возвращает</dt><dd>Строковое выражение, объединяющее операнды. @en The addition operator for a string literal of the same character type and string expression. </dd>
+<dd>
+A string expression concatenating the operands. </dd></dl>
+
+</div>
+</div>
+<a id="ga22ea6d3c42a2de8611842e367c1bc327" name="ga22ea6d3c42a2de8611842e367c1bc327"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga22ea6d3c42a2de8611842e367c1bc327">&#9670;&#160;</a></span>operator+() <span class="overload">[5/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;simstr::StdStrSource T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1expr__stdstr.html">simstr::expr_stdstr</a>&lt; typename T::value_type, T &gt; std::operator+ </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Унарный оператор+ для преобразования стандартных строк в строковые выражения. </p>
+<p>@ru</p>
+<p>Стандартные строки могут напрямую участвовать в строковых выражениях только когда другой операнд тоже является строковым выражением. Если другой операнд - не строковое выражение, используйте этот оператор, чтобы превратить <code>std::basic_string</code> или <code>std::basic_string_view</code> в строковое выражение. @en Unary operator + for converting standard strings to string expressions.</p>
+<p>Standard strings can only participate directly in string expressions when the other operand is also a string expression. If the other operand is not a string expression, use this operator to turn <code>std::basic_string</code> or <code>std::basic_string_view</code> into string expression. @ru Пример: @en Example </p><div class="fragment"><div class="line">std::string make_text(<span class="keyword">const</span> std::string&amp; text, <span class="keywordtype">int</span> count, std::string_view what, std::string_view what_p = <span class="stringliteral">&quot;&quot;</span>sv) {</div>
+<div class="line">    <span class="keywordflow">return</span> +text + <span class="stringliteral">&quot; &quot;</span> + count + <span class="stringliteral">&quot; &quot;</span> + e_choice(what_p.empty(), what + e_if(count &gt; 1, <span class="stringliteral">&quot;s&quot;</span>), e_choice(count &gt; 1, +what_p, +what));</div>
+<div class="line">}</div>
+</div><!-- fragment --> 
+</div>
+</div>
+<h2 class="groupheader">Переменные</h2>
+<a id="gab19693e574a384f42220cf115ec86c75" name="gab19693e574a384f42220cf115ec86c75"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab19693e574a384f42220cf115ec86c75">&#9670;&#160;</a></span>eea</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1empty__expr.html">empty_expr</a>&lt;u8s&gt; simstr::eea {}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Пустое строковое выражение типа char. @en. </p>
+<p>@ru Empty string expression of type char. </p>
+
+</div>
+</div>
+<a id="ga4c3f0c2c7465a313b1e2a64bd453c582" name="ga4c3f0c2c7465a313b1e2a64bd453c582"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4c3f0c2c7465a313b1e2a64bd453c582">&#9670;&#160;</a></span>eeb</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1empty__expr.html">empty_expr</a>&lt;ubs&gt; simstr::eeb {}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Пустое строковое выражение типа char8_t. @en. </p>
+<p>@ru Empty string expression of type char8_t. </p>
+
+</div>
+</div>
+<a id="gab96ac61f552b627d623bf4958337242a" name="gab96ac61f552b627d623bf4958337242a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab96ac61f552b627d623bf4958337242a">&#9670;&#160;</a></span>eeu</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1empty__expr.html">empty_expr</a>&lt;u16s&gt; simstr::eeu {}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Пустое строковое выражение типа char16_t. @en. </p>
+<p>@ru Empty string expression of type char16_t. </p>
+
+</div>
+</div>
+<a id="ga470627498bd16d6b5337607650d1c699" name="ga470627498bd16d6b5337607650d1c699"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga470627498bd16d6b5337607650d1c699">&#9670;&#160;</a></span>eeuu</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1empty__expr.html">empty_expr</a>&lt;u32s&gt; simstr::eeuu {}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Пустое строковое выражение типа char32_t. @en. </p>
+<p>@ru Empty string expression of type char32_t. </p>
+
+</div>
+</div>
+<a id="ga2ebc01b80560370b2f318d897bb6000a" name="ga2ebc01b80560370b2f318d897bb6000a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2ebc01b80560370b2f318d897bb6000a">&#9670;&#160;</a></span>eew</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1empty__expr.html">empty_expr</a>&lt;uws&gt; simstr::eew {}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Пустое строковое выражение типа wchar_t. @en. </p>
+<p>@ru Empty string expression of type wchar_t. </p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.2 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -32,7 +32,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">simstr<span id="projectnumber">&#160;2.2.4</span>
+   <div id="projectname">simstr<span id="projectnumber">&#160;2.3.0</span>
    </div>
    <div id="projectbrief">Yet another strings library</div>
   </td>
@@ -485,6 +485,9 @@ constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>is_ascii</b
 <tr class="memitem:ab3f6c202d1c1723297d46a45d82c5808" id="r_ab3f6c202d1c1723297d46a45d82c5808"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="classsimstr_1_1_splitter_base.html">SplitterBase</a>&lt; K, <a class="el" href="structsimstr_1_1str__src.html">str_piece</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ab3f6c202d1c1723297d46a45d82c5808">splitter</a> (<a class="el" href="structsimstr_1_1str__src.html">str_piece</a> delimiter) const</td></tr>
 <tr class="memdesc:ab3f6c202d1c1723297d46a45d82c5808"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve a <code>Splitter</code> object by the given splitter, which allows sequential get substrings using the <code>next()</code> method while <code>is_done()</code> is false.  <br /></td></tr>
 <tr class="separator:ab3f6c202d1c1723297d46a45d82c5808"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a848d7be20a45185f00a31e27a786f5bd" id="r_a848d7be20a45185f00a31e27a786f5bd"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1null__terminated.html#a848d7be20a45185f00a31e27a786f5bd">operator const K *</a> () const noexcept</td></tr>
+<tr class="memdesc:a848d7be20a45185f00a31e27a786f5bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Conversion operator to a null-terminated C string.  <br /></td></tr>
+<tr class="separator:a848d7be20a45185f00a31e27a786f5bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac476d90d2e02d4e72e99f4b4e40f3fec" id="r_ac476d90d2e02d4e72e99f4b4e40f3fec"><td class="memItemLeft" align="right" valign="top">constexpr const K *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1null__terminated.html#ac476d90d2e02d4e72e99f4b4e40f3fec">c_str</a> () const</td></tr>
 <tr class="memdesc:ac476d90d2e02d4e72e99f4b4e40f3fec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a pointer to a constant character buffer of a string.  <br /></td></tr>
 <tr class="separator:ac476d90d2e02d4e72e99f4b4e40f3fec"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -2114,6 +2117,36 @@ template&lt;typename K&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Substring, <a class="el" href="structsimstr_1_1str__src.html" title="The simplest class of an immutable non-owning string.">str_src</a>. </dd></dl>
+
+</div>
+</div>
+<a id="a848d7be20a45185f00a31e27a786f5bd" name="a848d7be20a45185f00a31e27a786f5bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a848d7be20a45185f00a31e27a786f5bd">&#9670;&#160;</a></span>operator const K *()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename K, typename Impl&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">simstr::null_terminated&lt; K, Impl &gt;::operator const K * </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Conversion operator to a null-terminated C string. </p>
+<dl class="section return"><dt>Returns</dt><dd>const K* - pointer to the beginning of the string. </dd></dl>
 
 </div>
 </div>

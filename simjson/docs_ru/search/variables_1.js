@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['is_5fequal_5fstr_5ftype_5fv_0',['is_equal_str_type_v',['../group___str_exprs.html#ga4cc5f9a930baa653948843b0d2284b27',1,'simstr']]]
+  ['jsonvaluetempl_3c_20k_20_3e_3a_3aundefined_0',['UNDEFINED',['../namespacesimjson.html#a42bf98743fddb019642369c025670ecc',1,'simjson']]]
 ];

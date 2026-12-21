@@ -24,40 +24,9 @@
 */
 var NAVTREE =
 [
-  [ "simstr", "index.html", [
-    [ "Библиотека simstr.", "index.html", "index" ],
-    [ "Обзор", "overview.html", [
-      [ "Строки в С++", "overview.html#autotoc_md19", [
-        [ "Что было и есть", "overview.html#autotoc_md20", [
-          [ "Ресурсы", "overview.html#autotoc_md21", null ],
-          [ "Мутабельность / иммутабельность", "overview.html#autotoc_md22", null ],
-          [ "Конкатенация строк", "overview.html#autotoc_md23", null ]
-        ] ],
-        [ "Библиотека simstr", "overview.html#autotoc_md24", [
-          [ "Классы строк.", "overview.html#autotoc_md25", [
-            [ "Первый самый простой класс строки называется, естественно, simple_str :)", "overview.html#autotoc_md26", null ],
-            [ "Второй класс — simple_str_nt", "overview.html#autotoc_md27", null ],
-            [ "Класс sstring (shared string).", "overview.html#autotoc_md28", null ],
-            [ "Класс lstring<K, N, forShared> (local string)", "overview.html#autotoc_md29", null ]
-          ] ],
-          [ "Строковые выражения", "overview.html#autotoc_md30", [
-            [ "expr_spaces<ТипСимвола, КоличествоСимволов, Символ = ' '>{}", "overview.html#autotoc_md31", null ],
-            [ "expr_pad<ТипСимвола>{КоличествоСимволов, Символ = ' '}", "overview.html#autotoc_md32", null ],
-            [ "e_repeat{Str, count}", "overview.html#autotoc_md33", null ],
-            [ "e_choice(bool Condition, StrExpr1, StrExpr2)", "overview.html#autotoc_md34", null ],
-            [ "e_if(bool Condition, StrExpr1)", "overview.html#autotoc_md35", null ],
-            [ "expr_num<ТипСимвола>(ЦелоеЧисло)", "overview.html#autotoc_md36", null ],
-            [ "expr_real<ТипСимвола>(ВещественноеЧисло)", "overview.html#autotoc_md37", null ],
-            [ "e_join<bool ПослеПоследнего = false, bool ТолькоНеПустые = false>>(контейнер, \"Разделитель\")", "overview.html#autotoc_md38", null ],
-            [ "e_repl(ИсходнаяСтрока, \"Искать\", \"Заменять\")", "overview.html#autotoc_md39", null ],
-            [ "expr_replaced<ТипСимвола>{ИсходнаяСтрока, Искать, Заменять}", "overview.html#autotoc_md40", null ],
-            [ "empty_expr<ТипСимвола>", "overview.html#autotoc_md41", null ],
-            [ "Свои строковые выражения", "overview.html#autotoc_md42", null ]
-          ] ],
-          [ "Класс chunked_string_builder", "overview.html#autotoc_md43", null ]
-        ] ]
-      ] ]
-    ] ],
+  [ "simjson", "index.html", [
+    [ "Библиотека simjson.", "index.html", null ],
+    [ "Обзор", "overview.html", null ],
     [ "Разделы", "topics.html", "topics" ],
     [ "Пространства имен", "namespaces.html", [
       [ "Пространства имен", "namespaces.html", "namespaces_dup" ],
@@ -90,14 +59,16 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"classsimstr_1_1lstring.html#a992a3ed434bc8ecc755076da742f8e5b",
-"classsimstr_1_1sstring.html#a6d9409e48b2f182546b7f7186af2477e",
-"classsimstr_1_1str__algs.html#aab67ba06c8637f93984e45cf349c3eb8",
-"classsimstr_1_1str__src__algs.html#a8bcde5878d3d7fd5138d38ff2f1df4d2",
-"namespacesimstr.html#a1b4b1f04b733739606d97f79caa02dd9ac15b8c76611746ee6c491a03f31855df",
-"structsimstr_1_1simple__str.html#aadf998cb7041ac3fcd4b31496a1d7832",
-"structsimstr_1_1simple__str__nt.html#adffb295777b82a1475a4fc0d9754481b",
-"structsimstr_1_1str__src__nt.html#a44ede528e694988f26555e91cf9a1ca2"
+"classsimstr_1_1lstring.html#a26465c7fdac87e8d215e836bdbf6e8c3",
+"classsimstr_1_1lstring.html#abcae77eab91707d4b3fa578dde83d34a",
+"classsimstr_1_1sstring.html#a796a8cc46cebc9d711da90d00d04aedf",
+"classsimstr_1_1str__algs.html#a6f2c87339751b614db9523fc91e6e795",
+"classsimstr_1_1str__src__algs.html#a1ddd0a1f9b25247465fb55c79b58826d",
+"functions_func_n.html",
+"structsimstr_1_1simple__str.html#a3b9b0cb780c465cb9b6bd925d712ff07",
+"structsimstr_1_1simple__str__nt.html#a2febfef44dabdf863a74db2049410e9f",
+"structsimstr_1_1str__src.html#a2c56c3345019c8d5dc20717092d52101",
+"structsimstr_1_1str__src__nt.html#a4b10b1045e187638501edb2bcedc475a"
 ];
 
 var SYNCONMSG = 'нажмите на выключить для синхронизации панелей';

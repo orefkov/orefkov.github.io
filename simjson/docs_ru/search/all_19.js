@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['vformat_0',['vformat',['../classsimstr_1_1str__mutable.html#a4c0ab4a1d48cbf3b7c3474a4bf28569c',1,'simstr::str_mutable::vformat()'],['../classsimstr_1_1sstring.html#abebd675d7e83e75c271113dd48115980',1,'simstr::sstring::vformat()']]],
-  ['vformat_5ffrom_1',['vformat_from',['../classsimstr_1_1str__mutable.html#a7cf2545d9002b51989700a64d7aaff0e',1,'simstr::str_mutable']]],
-  ['vformat_5fn_2',['vformat_n',['../classsimstr_1_1str__mutable.html#a85893478637a79c79321e5c15cab9763',1,'simstr::str_mutable']]]
+  ['задание_20дефолтных_20значений_20чтение_20из_20файла_20и_20объединение_20с_20дефолтными_20значениями_0',['Пример: Задание дефолтных значений, чтение из файла и объединение с дефолтными значениями.',['../index.html#autotoc_md7',1,'']]],
+  ['значений_20чтение_20из_20файла_20и_20объединение_20с_20дефолтными_20значениями_1',['Пример: Задание дефолтных значений, чтение из файла и объединение с дефолтными значениями.',['../index.html#autotoc_md7',1,'']]],
+  ['значениями_2',['Пример: Задание дефолтных значений, чтение из файла и объединение с дефолтными значениями.',['../index.html#autotoc_md7',1,'']]]
 ];

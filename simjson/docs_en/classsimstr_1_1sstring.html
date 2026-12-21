@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.13.2"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>simstr: simstr::sstring&lt; K, Allocator &gt; Class Template Reference</title>
+<title>simjson: simstr::sstring&lt; K, Allocator &gt; Class Template Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -32,9 +32,9 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">simstr<span id="projectnumber">&#160;1.6.6</span>
+   <div id="projectname">simjson<span id="projectnumber">&#160;1.3.4</span>
    </div>
-   <div id="projectbrief">Yet another strings library</div>
+   <div id="projectbrief">Very simple JSON library for simstr</div>
   </td>
     <td>        <div id="MSearchBox" class="MSearchBoxInactive">
         <span class="left">
@@ -215,7 +215,7 @@ constexpr const K *&#160;</td><td class="memItemRight" valign="bottom"><b>symbol
 <tr class="separator:a3f608228b4db83ce396f48ec5373b36f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8c22e6630eb8ec76c43da7c13f2adf83" id="r_a8c22e6630eb8ec76c43da7c13f2adf83"><td class="memItemLeft" align="right" valign="top"><a id="a8c22e6630eb8ec76c43da7c13f2adf83" name="a8c22e6630eb8ec76c43da7c13f2adf83"></a>
 constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><b>length</b> () const noexcept</td></tr>
-<tr class="memdesc:a8c22e6630eb8ec76c43da7c13f2adf83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Line length. <br /></td></tr>
+<tr class="memdesc:a8c22e6630eb8ec76c43da7c13f2adf83"><td class="mdescLeft">&#160;</td><td class="mdescRight">string length. <br /></td></tr>
 <tr class="separator:a8c22e6630eb8ec76c43da7c13f2adf83"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a35191ce33c60798706f8403507ea04f7" id="r_a35191ce33c60798706f8403507ea04f7"><td class="memItemLeft" align="right" valign="top"><a id="a35191ce33c60798706f8403507ea04f7" name="a35191ce33c60798706f8403507ea04f7"></a>
 constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>is_empty</b> () const noexcept</td></tr>
@@ -234,10 +234,10 @@ constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>empty</b> (
 <tr class="memitem:a4e79e99462478b57d62873f7942ff2b6" id="r_a4e79e99462478b57d62873f7942ff2b6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__algs.html#a4e79e99462478b57d62873f7942ff2b6">less_iu</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> text) const noexcept</td></tr>
 <tr class="memdesc:a4e79e99462478b57d62873f7942ff2b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a string is smaller than another string, character-by-character-insensitive, of the Unicode characters of the first plane (&lt;0xFFFF).  <br /></td></tr>
 <tr class="separator:a4e79e99462478b57d62873f7942ff2b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a26465c7fdac87e8d215e836bdbf6e8c3" id="r_a26465c7fdac87e8d215e836bdbf6e8c3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__algs.html#a26465c7fdac87e8d215e836bdbf6e8c3">starts_with_iu</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> prefix) const noexcept</td></tr>
+<tr class="memitem:a26465c7fdac87e8d215e836bdbf6e8c3" id="r_a26465c7fdac87e8d215e836bdbf6e8c3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__algs.html#a26465c7fdac87e8d215e836bdbf6e8c3">starts_with_iu</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22">prefix</a>) const noexcept</td></tr>
 <tr class="memdesc:a26465c7fdac87e8d215e836bdbf6e8c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the string starts with the given substring, case-insensitive Unicode characters of the first plane (&lt;0xFFFF).  <br /></td></tr>
 <tr class="separator:a26465c7fdac87e8d215e836bdbf6e8c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a535d655a6702861b788830a1d266e48f" id="r_a535d655a6702861b788830a1d266e48f"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__algs.html#a535d655a6702861b788830a1d266e48f">ends_with_iu</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> suffix) const noexcept</td></tr>
+<tr class="memitem:a535d655a6702861b788830a1d266e48f" id="r_a535d655a6702861b788830a1d266e48f"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__algs.html#a535d655a6702861b788830a1d266e48f">ends_with_iu</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aae7fc26a525b82e84ab60a2a796efd58">suffix</a>) const noexcept</td></tr>
 <tr class="memdesc:a535d655a6702861b788830a1d266e48f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the string ends with the specified substring, case-insensitive Unicode characters of the first plane (&lt;0xFFFF).  <br /></td></tr>
 <tr class="separator:a535d655a6702861b788830a1d266e48f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6ae3ef69a372dab777c952f22c492689" id="r_a6ae3ef69a372dab777c952f22c492689"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__algs.html#a6ae3ef69a372dab777c952f22c492689">upperred</a> () const</td></tr>
@@ -255,6 +255,18 @@ constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>empty</b> (
 <tr class="memitem:ac17421202713ebd4d62ddf175023f535" id="r_ac17421202713ebd4d62ddf175023f535"><td class="memItemLeft" align="right" valign="top">constexpr void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__algs.html#ac17421202713ebd4d62ddf175023f535">as_number</a> (T &amp;t) const</td></tr>
 <tr class="memdesc:ac17421202713ebd4d62ddf175023f535"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a string to an integer.  <br /></td></tr>
 <tr class="separator:ac17421202713ebd4d62ddf175023f535"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a796a8cc46cebc9d711da90d00d04aedf" id="r_a796a8cc46cebc9d711da90d00d04aedf"><td class="memItemLeft" align="right" valign="top">constexpr std::optional&lt; R &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__algs.html#a796a8cc46cebc9d711da90d00d04aedf">strip_prefix_iu</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22">prefix</a>) const</td></tr>
+<tr class="memdesc:a796a8cc46cebc9d711da90d00d04aedf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string without a prefix if it starts with it, insensitive to Unicode characters up to 0xFFFF.  <br /></td></tr>
+<tr class="separator:a796a8cc46cebc9d711da90d00d04aedf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab3e04a9dd8bc4fff05486ab99617d52d" id="r_ab3e04a9dd8bc4fff05486ab99617d52d"><td class="memItemLeft" align="right" valign="top">constexpr std::optional&lt; R &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__algs.html#ab3e04a9dd8bc4fff05486ab99617d52d">strip_suffix_iu</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aae7fc26a525b82e84ab60a2a796efd58">suffix</a>) const</td></tr>
+<tr class="memdesc:ab3e04a9dd8bc4fff05486ab99617d52d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string without a suffix if it ends with one in case-insensitive Unicode characters up to 0xFFFF.  <br /></td></tr>
+<tr class="separator:ab3e04a9dd8bc4fff05486ab99617d52d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a856a280cf097a7619ec05203811f2928" id="r_a856a280cf097a7619ec05203811f2928"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__algs.html#a856a280cf097a7619ec05203811f2928">trimmed_prefix_iu</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22">prefix</a>, size_t max_count=0) const</td></tr>
+<tr class="memdesc:a856a280cf097a7619ec05203811f2928"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a string with the beginning of the string removed if it begins with the specified prefix, case-insensitive Unicode characters up to 0xFFFF.  <br /></td></tr>
+<tr class="separator:a856a280cf097a7619ec05203811f2928"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcd6f5cbeb2cd99a9ba71ab89070b214" id="r_adcd6f5cbeb2cd99a9ba71ab89070b214"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__algs.html#adcd6f5cbeb2cd99a9ba71ab89070b214">trimmed_suffix_iu</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aae7fc26a525b82e84ab60a2a796efd58">suffix</a>) const</td></tr>
+<tr class="memdesc:adcd6f5cbeb2cd99a9ba71ab89070b214"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a string with the end of the string removed if it ends with the specified suffix of case-insensitive Unicode characters up to 0xFFFF.  <br /></td></tr>
+<tr class="separator:adcd6f5cbeb2cd99a9ba71ab89070b214"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af893677739e0d24418f6acc0a29090cc" id="r_af893677739e0d24418f6acc0a29090cc"><td class="memItemLeft" align="right" valign="top">constexpr K *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#af893677739e0d24418f6acc0a29090cc">place</a> (K *ptr) const noexcept</td></tr>
 <tr class="memdesc:af893677739e0d24418f6acc0a29090cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy the string to the specified buffer.  <br /></td></tr>
 <tr class="separator:af893677739e0d24418f6acc0a29090cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -285,6 +297,24 @@ constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>empty</b> (
 <tr class="memitem:ace8f275b33545d2491850f49ba3b7876" id="r_ace8f275b33545d2491850f49ba3b7876"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ace8f275b33545d2491850f49ba3b7876">operator()</a> (ptrdiff_t from, ptrdiff_t len=0) const noexcept</td></tr>
 <tr class="memdesc:ace8f275b33545d2491850f49ba3b7876"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get part of a string as "str_src".  <br /></td></tr>
 <tr class="separator:ace8f275b33545d2491850f49ba3b7876"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6ed0b54ba5a9b09ec7f4aa73292b4eb1" id="r_a6ed0b54ba5a9b09ec7f4aa73292b4eb1"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a6ed0b54ba5a9b09ec7f4aa73292b4eb1">slice</a> (S start, E end) const noexcept</td></tr>
+<tr class="memdesc:a6ed0b54ba5a9b09ec7f4aa73292b4eb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get part of a string as "str_src".  <br /></td></tr>
+<tr class="separator:a6ed0b54ba5a9b09ec7f4aa73292b4eb1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa731ce40c3aa9fd45103715b94c04e22" id="r_aa731ce40c3aa9fd45103715b94c04e22"><td class="memItemLeft" align="right" valign="top"><a id="aa731ce40c3aa9fd45103715b94c04e22" name="aa731ce40c3aa9fd45103715b94c04e22"></a>
+constexpr <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a>&#160;</td><td class="memItemRight" valign="bottom"><b>prefix</b> (E count) const noexcept</td></tr>
+<tr class="memdesc:aa731ce40c3aa9fd45103715b94c04e22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wraps <code>slice(0, count)</code>. It also allows you to set the boundary using a search method. <br /></td></tr>
+<tr class="separator:aa731ce40c3aa9fd45103715b94c04e22"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aab075ec80bbd4ec7891787d40244738e" id="r_aab075ec80bbd4ec7891787d40244738e"><td class="memItemLeft" align="right" valign="top"><a id="aab075ec80bbd4ec7891787d40244738e" name="aab075ec80bbd4ec7891787d40244738e"></a>
+constexpr <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a>&#160;</td><td class="memItemRight" valign="bottom"><b>tail</b> (E count) const noexcept</td></tr>
+<tr class="memdesc:aab075ec80bbd4ec7891787d40244738e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wraps <code>slice(count, to_end)</code>. It also allows you to set the boundary using a search method. <br /></td></tr>
+<tr class="separator:aab075ec80bbd4ec7891787d40244738e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae7fc26a525b82e84ab60a2a796efd58" id="r_aae7fc26a525b82e84ab60a2a796efd58"><td class="memItemLeft" align="right" valign="top"><a id="aae7fc26a525b82e84ab60a2a796efd58" name="aae7fc26a525b82e84ab60a2a796efd58"></a>
+constexpr <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a>&#160;</td><td class="memItemRight" valign="bottom"><b>suffix</b> (E count) const noexcept</td></tr>
+<tr class="memdesc:aae7fc26a525b82e84ab60a2a796efd58"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wraps <code>slice(from_end(count), to_end)</code>. It also allows you to set the boundary using a search method. <br /></td></tr>
+<tr class="separator:aae7fc26a525b82e84ab60a2a796efd58"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad14757c2c353c28d173f820a9171191d" id="r_ad14757c2c353c28d173f820a9171191d"><td class="memItemLeft" align="right" valign="top">constexpr std::tuple&lt; R, R, size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ad14757c2c353c28d173f820a9171191d">before_and_after</a> (E delimeter) const noexcept</td></tr>
+<tr class="memdesc:ad14757c2c353c28d173f820a9171191d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Splits a string into two parts by the given delimiter.  <br /></td></tr>
+<tr class="separator:ad14757c2c353c28d173f820a9171191d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a507a43e6ebcc51e6409874712abbbd63" id="r_a507a43e6ebcc51e6409874712abbbd63"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a507a43e6ebcc51e6409874712abbbd63">mid</a> (size_t from, size_t len=-1) const noexcept</td></tr>
 <tr class="memdesc:a507a43e6ebcc51e6409874712abbbd63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get part of a string as "string chunk".  <br /></td></tr>
 <tr class="separator:a507a43e6ebcc51e6409874712abbbd63"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -337,9 +367,9 @@ constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>operator!</
 <tr class="memitem:a129d72cc64be6029f10bbe1f8385f3ea" id="r_a129d72cc64be6029f10bbe1f8385f3ea"><td class="memItemLeft" align="right" valign="top">constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a129d72cc64be6029f10bbe1f8385f3ea">find</a> (K s, size_t offset=0) const noexcept</td></tr>
 <tr class="memdesc:a129d72cc64be6029f10bbe1f8385f3ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a character in this string.  <br /></td></tr>
 <tr class="separator:a129d72cc64be6029f10bbe1f8385f3ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a40ab0482ea5f02bc0c3097bed6c9a5fa" id="r_a40ab0482ea5f02bc0c3097bed6c9a5fa"><td class="memItemLeft" align="right" valign="top">constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a40ab0482ea5f02bc0c3097bed6c9a5fa">find_or_throw</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern, size_t offset=0, Args &amp;&amp;... args) const noexcept</td></tr>
-<tr class="memdesc:a40ab0482ea5f02bc0c3097bed6c9a5fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the beginning of the first occurrence of a substring in this string or throw an exception.  <br /></td></tr>
-<tr class="separator:a40ab0482ea5f02bc0c3097bed6c9a5fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af102fc124ef5b7c403b90872ae19929d" id="r_af102fc124ef5b7c403b90872ae19929d"><td class="memItemLeft" align="right" valign="top">constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#af102fc124ef5b7c403b90872ae19929d">find_or_throw</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern, size_t offset=0, Args &amp;&amp;... args) const</td></tr>
+<tr class="memdesc:af102fc124ef5b7c403b90872ae19929d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the beginning of the first occurrence of a substring in this string or throw an exception.  <br /></td></tr>
+<tr class="separator:af102fc124ef5b7c403b90872ae19929d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8bcde5878d3d7fd5138d38ff2f1df4d2" id="r_a8bcde5878d3d7fd5138d38ff2f1df4d2"><td class="memItemLeft" align="right" valign="top">constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a8bcde5878d3d7fd5138d38ff2f1df4d2">find_end</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern, size_t offset=0) const noexcept</td></tr>
 <tr class="memdesc:a8bcde5878d3d7fd5138d38ff2f1df4d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the end of the occurrence of a substring in this string.  <br /></td></tr>
 <tr class="separator:a8bcde5878d3d7fd5138d38ff2f1df4d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -364,15 +394,21 @@ constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>operator!</
 <tr class="memitem:a6a5bdd0e7ab4f7e64e1e776f4dabe11c" id="r_a6a5bdd0e7ab4f7e64e1e776f4dabe11c"><td class="memItemLeft" align="right" valign="top">constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a6a5bdd0e7ab4f7e64e1e776f4dabe11c">find_last_or_all</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern, size_t offset=-1) const noexcept</td></tr>
 <tr class="memdesc:a6a5bdd0e7ab4f7e64e1e776f4dabe11c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the beginning of the last occurrence of a substring in this string or the end of the string.  <br /></td></tr>
 <tr class="separator:a6a5bdd0e7ab4f7e64e1e776f4dabe11c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae281c63da2d81ef8aac65a2dad77eb93" id="r_ae281c63da2d81ef8aac65a2dad77eb93"><td class="memItemLeft" align="right" valign="top">constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ae281c63da2d81ef8aac65a2dad77eb93">find_end_of_last_or_all</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern, size_t offset=-1) const noexcept</td></tr>
-<tr class="memdesc:ae281c63da2d81ef8aac65a2dad77eb93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the end of the last occurrence of a substring in this string, or the end of a string.  <br /></td></tr>
-<tr class="separator:ae281c63da2d81ef8aac65a2dad77eb93"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afcc7d25e9507bd1dfddce3488d8d86f5" id="r_afcc7d25e9507bd1dfddce3488d8d86f5"><td class="memItemLeft" align="right" valign="top">constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#afcc7d25e9507bd1dfddce3488d8d86f5">find_end_last_or_all</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern, size_t offset=-1) const noexcept</td></tr>
+<tr class="memdesc:afcc7d25e9507bd1dfddce3488d8d86f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the end of the last occurrence of a substring in this string, or the end of a string.  <br /></td></tr>
+<tr class="separator:afcc7d25e9507bd1dfddce3488d8d86f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac4d712294186e2e181910677ba9c3ca7" id="r_ac4d712294186e2e181910677ba9c3ca7"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ac4d712294186e2e181910677ba9c3ca7">contains</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern, size_t offset=0) const noexcept</td></tr>
 <tr class="memdesc:ac4d712294186e2e181910677ba9c3ca7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the string contains the specified substring.  <br /></td></tr>
 <tr class="separator:ac4d712294186e2e181910677ba9c3ca7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8185ccf8fc2297b628cce3c83b6a0b4c" id="r_a8185ccf8fc2297b628cce3c83b6a0b4c"><td class="memItemLeft" align="right" valign="top">constexpr void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a8185ccf8fc2297b628cce3c83b6a0b4c">for_all_finded</a> (const Op &amp;op, <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern, size_t offset=0, size_t maxCount=0) const</td></tr>
-<tr class="memdesc:a8185ccf8fc2297b628cce3c83b6a0b4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call a functor on all found occurrences of a substring in this string.  <br /></td></tr>
-<tr class="separator:a8185ccf8fc2297b628cce3c83b6a0b4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a624e4b950a90eb826d806c77a4ad0977" id="r_a624e4b950a90eb826d806c77a4ad0977"><td class="memItemLeft" align="right" valign="top">constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a624e4b950a90eb826d806c77a4ad0977">find_ia</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern, size_t offset=0) const noexcept</td></tr>
+<tr class="memdesc:a624e4b950a90eb826d806c77a4ad0977"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the start of the first occurrence of a substring within this string, ignoring ASCII case.  <br /></td></tr>
+<tr class="separator:a624e4b950a90eb826d806c77a4ad0977"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a840a664022f4601c1d2a3f6120819ecd" id="r_a840a664022f4601c1d2a3f6120819ecd"><td class="memItemLeft" align="right" valign="top">constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a840a664022f4601c1d2a3f6120819ecd">find_ia_lower</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern_lower, size_t offset=0) const noexcept</td></tr>
+<tr class="memdesc:a840a664022f4601c1d2a3f6120819ecd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the start of the first occurrence of a substring within this string, ignoring ASCII case, given that the search pattern is already in ASCII lowercase.  <br /></td></tr>
+<tr class="separator:a840a664022f4601c1d2a3f6120819ecd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ade882a1b490ee8f837adce8462871970" id="r_ade882a1b490ee8f837adce8462871970"><td class="memItemLeft" align="right" valign="top">constexpr void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ade882a1b490ee8f837adce8462871970">for_all_founded</a> (const Op &amp;op, <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern, size_t offset=0, size_t maxCount=0) const</td></tr>
+<tr class="memdesc:ade882a1b490ee8f837adce8462871970"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call a functor on all found occurrences of a substring in this string.  <br /></td></tr>
+<tr class="separator:ade882a1b490ee8f837adce8462871970"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa6d568443f3ed5752279098b9a488655" id="r_aa6d568443f3ed5752279098b9a488655"><td class="memItemLeft" align="right" valign="top">constexpr To&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#aa6d568443f3ed5752279098b9a488655">find_all</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern, size_t offset=0, size_t maxCount=0) const</td></tr>
 <tr class="memdesc:aa6d568443f3ed5752279098b9a488655"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find all occurrences of a substring in this string.  <br /></td></tr>
 <tr class="separator:aa6d568443f3ed5752279098b9a488655"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -397,6 +433,13 @@ constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>operator!</
 <tr class="memitem:a512eaf3c2c8736f3021a5bbe60823866" id="r_a512eaf3c2c8736f3021a5bbe60823866"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="classsimstr_1_1sstring.html">my_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a512eaf3c2c8736f3021a5bbe60823866">substr</a> (ptrdiff_t from, ptrdiff_t len=0) const</td></tr>
 <tr class="memdesc:a512eaf3c2c8736f3021a5bbe60823866"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a substring. Works similarly to operator(), only the result is the same type as the method applied to.  <br /></td></tr>
 <tr class="separator:a512eaf3c2c8736f3021a5bbe60823866"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a25e0fb508529624e08cd8ae694fcd801" id="r_a25e0fb508529624e08cd8ae694fcd801"><td class="memItemLeft" align="right" valign="top">constexpr T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a25e0fb508529624e08cd8ae694fcd801">slice_to</a> (S start, E end) const noexcept</td></tr>
+<tr class="memdesc:a25e0fb508529624e08cd8ae694fcd801"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the slice result and place it into an object of the specified type.  <br /></td></tr>
+<tr class="separator:a25e0fb508529624e08cd8ae694fcd801"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a44603768b77fff1a38d4c37ed0f72501" id="r_a44603768b77fff1a38d4c37ed0f72501"><td class="memItemLeft" align="right" valign="top"><a id="a44603768b77fff1a38d4c37ed0f72501" name="a44603768b77fff1a38d4c37ed0f72501"></a>
+constexpr <a class="el" href="classsimstr_1_1sstring.html">my_type</a>&#160;</td><td class="memItemRight" valign="bottom"><b>substring</b> (S start, E end) const noexcept</td></tr>
+<tr class="memdesc:a44603768b77fff1a38d4c37ed0f72501"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wrapper around slice_to&lt;my_type&gt; <br /></td></tr>
+<tr class="separator:a44603768b77fff1a38d4c37ed0f72501"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa77c31da012cf5cc23e0a60c1888cec2" id="r_aa77c31da012cf5cc23e0a60c1888cec2"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="classsimstr_1_1sstring.html">my_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#aa77c31da012cf5cc23e0a60c1888cec2">str_mid</a> (size_t from, size_t len=-1) const</td></tr>
 <tr class="memdesc:aa77c31da012cf5cc23e0a60c1888cec2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get part of a string with an object of the same type to which the method is applied, similar to mid.  <br /></td></tr>
 <tr class="separator:aa77c31da012cf5cc23e0a60c1888cec2"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -406,28 +449,40 @@ constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>operator!</
 <tr class="memitem:afa40ca4ad70df9ec0941599b88c443dc" id="r_afa40ca4ad70df9ec0941599b88c443dc"><td class="memItemLeft" align="right" valign="top">constexpr convert_result&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#afa40ca4ad70df9ec0941599b88c443dc">to_int</a> () const noexcept</td></tr>
 <tr class="memdesc:afa40ca4ad70df9ec0941599b88c443dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a string to a number of the given type.  <br /></td></tr>
 <tr class="separator:afa40ca4ad70df9ec0941599b88c443dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a037d07ad0ee024d983927cec3ee81908" id="r_a037d07ad0ee024d983927cec3ee81908"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a037d07ad0ee024d983927cec3ee81908">to_double_hex</a> () const noexcept</td></tr>
-<tr class="memdesc:a037d07ad0ee024d983927cec3ee81908"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert string in hex form to double.  <br /></td></tr>
-<tr class="separator:a037d07ad0ee024d983927cec3ee81908"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a91a1f104aea0e3cd1400dca2a4b005d6" id="r_a91a1f104aea0e3cd1400dca2a4b005d6"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a91a1f104aea0e3cd1400dca2a4b005d6">to_double_hex</a> () const noexcept</td></tr>
+<tr class="memdesc:a91a1f104aea0e3cd1400dca2a4b005d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert string in hex form to double.  <br /></td></tr>
+<tr class="separator:a91a1f104aea0e3cd1400dca2a4b005d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adffb295777b82a1475a4fc0d9754481b" id="r_adffb295777b82a1475a4fc0d9754481b"><td class="memItemLeft" align="right" valign="top">constexpr T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#adffb295777b82a1475a4fc0d9754481b">splitf</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> delimiter, const Op &amp;beforeFunc, size_t offset=0) const</td></tr>
 <tr class="memdesc:adffb295777b82a1475a4fc0d9754481b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Split a string into parts at a given delimiter, possibly applying a functor to each substring.  <br /></td></tr>
 <tr class="separator:adffb295777b82a1475a4fc0d9754481b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4ad7e9416ed3abc8689034463f497e6b" id="r_a4ad7e9416ed3abc8689034463f497e6b"><td class="memItemLeft" align="right" valign="top">constexpr T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a4ad7e9416ed3abc8689034463f497e6b">split</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> delimiter, size_t offset=0) const</td></tr>
 <tr class="memdesc:a4ad7e9416ed3abc8689034463f497e6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Split a string into substrings using a given delimiter.  <br /></td></tr>
 <tr class="separator:a4ad7e9416ed3abc8689034463f497e6b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2febfef44dabdf863a74db2049410e9f" id="r_a2febfef44dabdf863a74db2049410e9f"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a2febfef44dabdf863a74db2049410e9f">starts_with</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> prefix) const noexcept</td></tr>
+<tr class="memitem:a2febfef44dabdf863a74db2049410e9f" id="r_a2febfef44dabdf863a74db2049410e9f"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a2febfef44dabdf863a74db2049410e9f">starts_with</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22">prefix</a>) const noexcept</td></tr>
 <tr class="memdesc:a2febfef44dabdf863a74db2049410e9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the string begins with the given substring.  <br /></td></tr>
 <tr class="separator:a2febfef44dabdf863a74db2049410e9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6d9409e48b2f182546b7f7186af2477e" id="r_a6d9409e48b2f182546b7f7186af2477e"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a6d9409e48b2f182546b7f7186af2477e">starts_with_ia</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> prefix) const noexcept</td></tr>
+<tr class="memitem:a5547926085726b7790068222ba52c176" id="r_a5547926085726b7790068222ba52c176"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a5547926085726b7790068222ba52c176">starts_with_and_ws</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22">prefix</a>) const noexcept</td></tr>
+<tr class="memdesc:a5547926085726b7790068222ba52c176"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if a string begins with the specified substring followed by a whitespace ASCII character.  <br /></td></tr>
+<tr class="separator:a5547926085726b7790068222ba52c176"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afd6ec873302c4aa125eecd9de50672b9" id="r_afd6ec873302c4aa125eecd9de50672b9"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#afd6ec873302c4aa125eecd9de50672b9">starts_with_and_oneof</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22">prefix</a>, <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> next_symbol) const noexcept</td></tr>
+<tr class="memdesc:afd6ec873302c4aa125eecd9de50672b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if a string begins with the specified substring followed by one of the specified characters.  <br /></td></tr>
+<tr class="separator:afd6ec873302c4aa125eecd9de50672b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d9409e48b2f182546b7f7186af2477e" id="r_a6d9409e48b2f182546b7f7186af2477e"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a6d9409e48b2f182546b7f7186af2477e">starts_with_ia</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22">prefix</a>) const noexcept</td></tr>
 <tr class="memdesc:a6d9409e48b2f182546b7f7186af2477e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the string begins with the given substring in a case-insensitive ASCII character.  <br /></td></tr>
 <tr class="separator:a6d9409e48b2f182546b7f7186af2477e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a270dc187c30797920c0259611036ac12" id="r_a270dc187c30797920c0259611036ac12"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a270dc187c30797920c0259611036ac12">starts_with_ia_and_ws</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22">prefix</a>) const noexcept</td></tr>
+<tr class="memdesc:a270dc187c30797920c0259611036ac12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if a string begins with the specified case-insensitive ASCII substring followed by a whitespace ASCII character.  <br /></td></tr>
+<tr class="separator:a270dc187c30797920c0259611036ac12"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae94181a51944c299c42f5bf2e541466c" id="r_ae94181a51944c299c42f5bf2e541466c"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ae94181a51944c299c42f5bf2e541466c">starts_with_ia_and_oneof</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22">prefix</a>, <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> next_symbol) const noexcept</td></tr>
+<tr class="memdesc:ae94181a51944c299c42f5bf2e541466c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if a string begins with the specified case-insensitive ASCII substring followed by one of the specified characters.  <br /></td></tr>
+<tr class="separator:ae94181a51944c299c42f5bf2e541466c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae37c68155961c5c7b1609aa1b873b8d3" id="r_ae37c68155961c5c7b1609aa1b873b8d3"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ae37c68155961c5c7b1609aa1b873b8d3">prefix_in</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> text) const noexcept</td></tr>
 <tr class="memdesc:ae37c68155961c5c7b1609aa1b873b8d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this string is the beginning of another string.  <br /></td></tr>
 <tr class="separator:ae37c68155961c5c7b1609aa1b873b8d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a15504449e8d2a8f77832046b559ae0a8" id="r_a15504449e8d2a8f77832046b559ae0a8"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a15504449e8d2a8f77832046b559ae0a8">ends_with</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> suffix) const noexcept</td></tr>
+<tr class="memitem:a15504449e8d2a8f77832046b559ae0a8" id="r_a15504449e8d2a8f77832046b559ae0a8"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a15504449e8d2a8f77832046b559ae0a8">ends_with</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aae7fc26a525b82e84ab60a2a796efd58">suffix</a>) const noexcept</td></tr>
 <tr class="memdesc:a15504449e8d2a8f77832046b559ae0a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the string ends with the specified substring.  <br /></td></tr>
 <tr class="separator:a15504449e8d2a8f77832046b559ae0a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a63742e2c0e55c85b0569f6a0004e5418" id="r_a63742e2c0e55c85b0569f6a0004e5418"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a63742e2c0e55c85b0569f6a0004e5418">ends_with_ia</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> suffix) const noexcept</td></tr>
+<tr class="memitem:a63742e2c0e55c85b0569f6a0004e5418" id="r_a63742e2c0e55c85b0569f6a0004e5418"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a63742e2c0e55c85b0569f6a0004e5418">ends_with_ia</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aae7fc26a525b82e84ab60a2a796efd58">suffix</a>) const noexcept</td></tr>
 <tr class="memdesc:a63742e2c0e55c85b0569f6a0004e5418"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the string ends with the specified substring in a case-insensitive ASCII character.  <br /></td></tr>
 <tr class="separator:a63742e2c0e55c85b0569f6a0004e5418"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaeefcf45750a8260d5a57b3056a1521f" id="r_aaeefcf45750a8260d5a57b3056a1521f"><td class="memItemLeft" align="right" valign="top"><a id="aaeefcf45750a8260d5a57b3056a1521f" name="aaeefcf45750a8260d5a57b3056a1521f"></a>
@@ -443,63 +498,87 @@ constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>is_ascii</b
 <tr class="memitem:a606b0373189a0fb89bce3801e972e46a" id="r_a606b0373189a0fb89bce3801e972e46a"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a606b0373189a0fb89bce3801e972e46a">replaced</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern, <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> repl, size_t offset=0, size_t maxCount=0) const</td></tr>
 <tr class="memdesc:a606b0373189a0fb89bce3801e972e46a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a copy of the string with occurrences of substrings replaced.  <br /></td></tr>
 <tr class="separator:a606b0373189a0fb89bce3801e972e46a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a949b32f563c88e19ba892bf4807496c3" id="r_a949b32f563c88e19ba892bf4807496c3"><td class="memItemLeft" align="right" valign="top">constexpr std::optional&lt; R &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a949b32f563c88e19ba892bf4807496c3">strip_prefix</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22">prefix</a>) const</td></tr>
+<tr class="memdesc:a949b32f563c88e19ba892bf4807496c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string without a prefix if it starts with one.  <br /></td></tr>
+<tr class="separator:a949b32f563c88e19ba892bf4807496c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7fbce005bcb1b36d52c9f48d944a596" id="r_ae7fbce005bcb1b36d52c9f48d944a596"><td class="memItemLeft" align="right" valign="top">constexpr std::optional&lt; R &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ae7fbce005bcb1b36d52c9f48d944a596">strip_prefix_ia</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22">prefix</a>) const</td></tr>
+<tr class="memdesc:ae7fbce005bcb1b36d52c9f48d944a596"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string without a prefix if it starts with it, insensitive to ASCII characters.  <br /></td></tr>
+<tr class="separator:ae7fbce005bcb1b36d52c9f48d944a596"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a149f566252aa85b548e243440e8ffe30" id="r_a149f566252aa85b548e243440e8ffe30"><td class="memItemLeft" align="right" valign="top">constexpr std::optional&lt; R &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a149f566252aa85b548e243440e8ffe30">strip_suffix</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aae7fc26a525b82e84ab60a2a796efd58">suffix</a>) const</td></tr>
+<tr class="memdesc:a149f566252aa85b548e243440e8ffe30"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string without a suffix if it ends with one.  <br /></td></tr>
+<tr class="separator:a149f566252aa85b548e243440e8ffe30"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af34f5f81e22a77aa2171e6d85616dd7f" id="r_af34f5f81e22a77aa2171e6d85616dd7f"><td class="memItemLeft" align="right" valign="top">constexpr std::optional&lt; R &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#af34f5f81e22a77aa2171e6d85616dd7f">strip_suffix_ia</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aae7fc26a525b82e84ab60a2a796efd58">suffix</a>) const</td></tr>
+<tr class="memdesc:af34f5f81e22a77aa2171e6d85616dd7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string without a suffix if it ends with one in case-insensitive ASCII characters.  <br /></td></tr>
+<tr class="separator:af34f5f81e22a77aa2171e6d85616dd7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9bded9dcb3da163cf73d690dd63a73d4" id="r_a9bded9dcb3da163cf73d690dd63a73d4"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a9bded9dcb3da163cf73d690dd63a73d4">trimmed</a> () const</td></tr>
 <tr class="memdesc:a9bded9dcb3da163cf73d690dd63a73d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with whitespace removed on the left and right.  <br /></td></tr>
 <tr class="separator:a9bded9dcb3da163cf73d690dd63a73d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9b9958a7ba764ec2ee03fd5f205e3bcd" id="r_a9b9958a7ba764ec2ee03fd5f205e3bcd"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a9b9958a7ba764ec2ee03fd5f205e3bcd">trimmed</a> (T &amp;&amp;pattern) const</td></tr>
-<tr class="memdesc:a9b9958a7ba764ec2ee03fd5f205e3bcd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with the characters specified by the string literal removed from the left and right.  <br /></td></tr>
-<tr class="separator:a9b9958a7ba764ec2ee03fd5f205e3bcd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a16e8b3bad27529f5033fee8985dbec7d" id="r_a16e8b3bad27529f5033fee8985dbec7d"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a16e8b3bad27529f5033fee8985dbec7d">trimmed</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern) const</td></tr>
-<tr class="memdesc:a16e8b3bad27529f5033fee8985dbec7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with characters specified by another string removed, left and right.  <br /></td></tr>
-<tr class="separator:a16e8b3bad27529f5033fee8985dbec7d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a25d2652007aef40826102fb153134c4d" id="r_a25d2652007aef40826102fb153134c4d"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a25d2652007aef40826102fb153134c4d">trimmed_left</a> () const</td></tr>
-<tr class="memdesc:a25d2652007aef40826102fb153134c4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with whitespace removed on the left.  <br /></td></tr>
-<tr class="separator:a25d2652007aef40826102fb153134c4d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab7910e7f7cb59cad7452f79ee8f1921a" id="r_ab7910e7f7cb59cad7452f79ee8f1921a"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ab7910e7f7cb59cad7452f79ee8f1921a">trimmed_left</a> (T &amp;&amp;pattern) const</td></tr>
-<tr class="memdesc:ab7910e7f7cb59cad7452f79ee8f1921a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with the characters specified by the string literal removed from the left.  <br /></td></tr>
-<tr class="separator:ab7910e7f7cb59cad7452f79ee8f1921a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a17a1d3727d030ed34c789a1fd45a8038" id="r_a17a1d3727d030ed34c789a1fd45a8038"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a17a1d3727d030ed34c789a1fd45a8038">trimmed_left</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern) const</td></tr>
-<tr class="memdesc:a17a1d3727d030ed34c789a1fd45a8038"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with characters specified by another string removed from the left.  <br /></td></tr>
-<tr class="separator:a17a1d3727d030ed34c789a1fd45a8038"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0b3af5eab221e4645e6e91b7b1a6e7d2" id="r_a0b3af5eab221e4645e6e91b7b1a6e7d2"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a0b3af5eab221e4645e6e91b7b1a6e7d2">trimmed_right</a> () const</td></tr>
-<tr class="memdesc:a0b3af5eab221e4645e6e91b7b1a6e7d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with whitespace removed on the right.  <br /></td></tr>
-<tr class="separator:a0b3af5eab221e4645e6e91b7b1a6e7d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac82f1096d596015340377b58704030cf" id="r_ac82f1096d596015340377b58704030cf"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ac82f1096d596015340377b58704030cf">trimmed_right</a> (T &amp;&amp;pattern) const</td></tr>
-<tr class="memdesc:ac82f1096d596015340377b58704030cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with the characters specified by the string literal removed from the right.  <br /></td></tr>
-<tr class="separator:ac82f1096d596015340377b58704030cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa5a49ba436dd8d11037216dc97efcd4c" id="r_aa5a49ba436dd8d11037216dc97efcd4c"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#aa5a49ba436dd8d11037216dc97efcd4c">trimmed_right</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern) const</td></tr>
-<tr class="memdesc:aa5a49ba436dd8d11037216dc97efcd4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with characters specified by another string removed to the right.  <br /></td></tr>
-<tr class="separator:aa5a49ba436dd8d11037216dc97efcd4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab950f20c494e2c60b22dfe95e410ec25" id="r_ab950f20c494e2c60b22dfe95e410ec25"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ab950f20c494e2c60b22dfe95e410ec25">trimmed_with_spaces</a> (T &amp;&amp;pattern) const</td></tr>
-<tr class="memdesc:ab950f20c494e2c60b22dfe95e410ec25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with the characters specified by the string literal removed, as well as whitespace characters, left and right.  <br /></td></tr>
-<tr class="separator:ab950f20c494e2c60b22dfe95e410ec25"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6c2541095cb5e5a262b8e20c4dc8428b" id="r_a6c2541095cb5e5a262b8e20c4dc8428b"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a6c2541095cb5e5a262b8e20c4dc8428b">trimmed_with_spaces</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern) const</td></tr>
-<tr class="memdesc:a6c2541095cb5e5a262b8e20c4dc8428b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string, removing characters specified by another string, as well as whitespace characters, left and right.  <br /></td></tr>
-<tr class="separator:a6c2541095cb5e5a262b8e20c4dc8428b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae0e7c2822c67cc2ea9a0b8c8ed9e0280" id="r_ae0e7c2822c67cc2ea9a0b8c8ed9e0280"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ae0e7c2822c67cc2ea9a0b8c8ed9e0280">trimmed_left_with_spaces</a> (T &amp;&amp;pattern) const</td></tr>
-<tr class="memdesc:ae0e7c2822c67cc2ea9a0b8c8ed9e0280"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with the characters specified by the string literal removed, as well as whitespace characters, left.  <br /></td></tr>
-<tr class="separator:ae0e7c2822c67cc2ea9a0b8c8ed9e0280"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae9b80529d46935202969c279de481cda" id="r_ae9b80529d46935202969c279de481cda"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ae9b80529d46935202969c279de481cda">trimmed_left_with_spaces</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern) const</td></tr>
-<tr class="memdesc:ae9b80529d46935202969c279de481cda"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string, removing characters specified by another string, as well as whitespace characters, left.  <br /></td></tr>
-<tr class="separator:ae9b80529d46935202969c279de481cda"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad41853e3d4d2579fe7557873592e7302" id="r_ad41853e3d4d2579fe7557873592e7302"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ad41853e3d4d2579fe7557873592e7302">trimmed_right_with_spaces</a> (T &amp;&amp;pattern) const</td></tr>
-<tr class="memdesc:ad41853e3d4d2579fe7557873592e7302"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with the characters specified by the string literal removed, as well as whitespace characters, right.  <br /></td></tr>
-<tr class="separator:ad41853e3d4d2579fe7557873592e7302"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac21bff9dca83968de291faa2b6d59fa8" id="r_ac21bff9dca83968de291faa2b6d59fa8"><td class="memItemLeft" align="right" valign="top">R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ac21bff9dca83968de291faa2b6d59fa8">trimmed_right_with_spaces</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern) const</td></tr>
-<tr class="memdesc:ac21bff9dca83968de291faa2b6d59fa8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string, removing characters specified by another string, as well as whitespace characters, right.  <br /></td></tr>
-<tr class="separator:ac21bff9dca83968de291faa2b6d59fa8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae275d8ac86d7f96612728c0849e65c25" id="r_ae275d8ac86d7f96612728c0849e65c25"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ae275d8ac86d7f96612728c0849e65c25">trimmed</a> (T &amp;&amp;pattern) const</td></tr>
+<tr class="memdesc:ae275d8ac86d7f96612728c0849e65c25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with the characters specified by the string literal removed from the left and right.  <br /></td></tr>
+<tr class="separator:ae275d8ac86d7f96612728c0849e65c25"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a41c0fcefff8a612dc03f10a89f0c4881" id="r_a41c0fcefff8a612dc03f10a89f0c4881"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a41c0fcefff8a612dc03f10a89f0c4881">trimmed</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern) const</td></tr>
+<tr class="memdesc:a41c0fcefff8a612dc03f10a89f0c4881"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with characters specified by another string removed, left and right.  <br /></td></tr>
+<tr class="separator:a41c0fcefff8a612dc03f10a89f0c4881"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63444705ca9b40ffdc09348dadfcebf4" id="r_a63444705ca9b40ffdc09348dadfcebf4"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a63444705ca9b40ffdc09348dadfcebf4">trimmed_left</a> () const</td></tr>
+<tr class="memdesc:a63444705ca9b40ffdc09348dadfcebf4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with whitespace removed on the left.  <br /></td></tr>
+<tr class="separator:a63444705ca9b40ffdc09348dadfcebf4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aba1e40f82af4d790c464be5338396d63" id="r_aba1e40f82af4d790c464be5338396d63"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#aba1e40f82af4d790c464be5338396d63">trimmed_left</a> (T &amp;&amp;pattern) const</td></tr>
+<tr class="memdesc:aba1e40f82af4d790c464be5338396d63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with the characters specified by the string literal removed from the left.  <br /></td></tr>
+<tr class="separator:aba1e40f82af4d790c464be5338396d63"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac02e5bc849e5ce4ddb2f4c65edf3877d" id="r_ac02e5bc849e5ce4ddb2f4c65edf3877d"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ac02e5bc849e5ce4ddb2f4c65edf3877d">trimmed_left</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern) const</td></tr>
+<tr class="memdesc:ac02e5bc849e5ce4ddb2f4c65edf3877d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with characters specified by another string removed from the left.  <br /></td></tr>
+<tr class="separator:ac02e5bc849e5ce4ddb2f4c65edf3877d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a286143e9415b495b27e1cf9d909182e4" id="r_a286143e9415b495b27e1cf9d909182e4"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a286143e9415b495b27e1cf9d909182e4">trimmed_right</a> () const</td></tr>
+<tr class="memdesc:a286143e9415b495b27e1cf9d909182e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with whitespace removed on the right.  <br /></td></tr>
+<tr class="separator:a286143e9415b495b27e1cf9d909182e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adccc495139538d51d833f2679009c956" id="r_adccc495139538d51d833f2679009c956"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#adccc495139538d51d833f2679009c956">trimmed_right</a> (T &amp;&amp;pattern) const</td></tr>
+<tr class="memdesc:adccc495139538d51d833f2679009c956"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with the characters specified by the string literal removed from the right.  <br /></td></tr>
+<tr class="separator:adccc495139538d51d833f2679009c956"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65140dfc3c6b13b9db0cab139f67b6e9" id="r_a65140dfc3c6b13b9db0cab139f67b6e9"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a65140dfc3c6b13b9db0cab139f67b6e9">trimmed_right</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern) const</td></tr>
+<tr class="memdesc:a65140dfc3c6b13b9db0cab139f67b6e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with characters specified by another string removed to the right.  <br /></td></tr>
+<tr class="separator:a65140dfc3c6b13b9db0cab139f67b6e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6546e13020b4051678028f5f9fcb2413" id="r_a6546e13020b4051678028f5f9fcb2413"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a6546e13020b4051678028f5f9fcb2413">trimmed_with_spaces</a> (T &amp;&amp;pattern) const</td></tr>
+<tr class="memdesc:a6546e13020b4051678028f5f9fcb2413"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with the characters specified by the string literal removed, as well as whitespace characters, left and right.  <br /></td></tr>
+<tr class="separator:a6546e13020b4051678028f5f9fcb2413"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad42ca0198420b116b3aedcd2cac4bfce" id="r_ad42ca0198420b116b3aedcd2cac4bfce"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ad42ca0198420b116b3aedcd2cac4bfce">trimmed_with_spaces</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern) const</td></tr>
+<tr class="memdesc:ad42ca0198420b116b3aedcd2cac4bfce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string, removing characters specified by another string, as well as whitespace characters, left and right.  <br /></td></tr>
+<tr class="separator:ad42ca0198420b116b3aedcd2cac4bfce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f2c87339751b614db9523fc91e6e795" id="r_a6f2c87339751b614db9523fc91e6e795"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a6f2c87339751b614db9523fc91e6e795">trimmed_left_with_spaces</a> (T &amp;&amp;pattern) const</td></tr>
+<tr class="memdesc:a6f2c87339751b614db9523fc91e6e795"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with the characters specified by the string literal removed, as well as whitespace characters, left.  <br /></td></tr>
+<tr class="separator:a6f2c87339751b614db9523fc91e6e795"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a59fd4410c90e6dee1ff9b8e34d57bb45" id="r_a59fd4410c90e6dee1ff9b8e34d57bb45"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a59fd4410c90e6dee1ff9b8e34d57bb45">trimmed_left_with_spaces</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern) const</td></tr>
+<tr class="memdesc:a59fd4410c90e6dee1ff9b8e34d57bb45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string, removing characters specified by another string, as well as whitespace characters, left.  <br /></td></tr>
+<tr class="separator:a59fd4410c90e6dee1ff9b8e34d57bb45"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4b10b1045e187638501edb2bcedc475a" id="r_a4b10b1045e187638501edb2bcedc475a"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a4b10b1045e187638501edb2bcedc475a">trimmed_right_with_spaces</a> (T &amp;&amp;pattern) const</td></tr>
+<tr class="memdesc:a4b10b1045e187638501edb2bcedc475a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string with the characters specified by the string literal removed, as well as whitespace characters, right.  <br /></td></tr>
+<tr class="separator:a4b10b1045e187638501edb2bcedc475a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a04f84dcbffe55415e07ee3c091a6f485" id="r_a04f84dcbffe55415e07ee3c091a6f485"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a04f84dcbffe55415e07ee3c091a6f485">trimmed_right_with_spaces</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> pattern) const</td></tr>
+<tr class="memdesc:a04f84dcbffe55415e07ee3c091a6f485"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string, removing characters specified by another string, as well as whitespace characters, right.  <br /></td></tr>
+<tr class="separator:a04f84dcbffe55415e07ee3c091a6f485"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c1c81003bdf3ac2b6eb1a51301b5613" id="r_a6c1c81003bdf3ac2b6eb1a51301b5613"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a6c1c81003bdf3ac2b6eb1a51301b5613">trimmed_prefix</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22">prefix</a>, size_t max_count=0) const</td></tr>
+<tr class="memdesc:a6c1c81003bdf3ac2b6eb1a51301b5613"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a string with the beginning of the string removed if it begins with the specified prefix.  <br /></td></tr>
+<tr class="separator:a6c1c81003bdf3ac2b6eb1a51301b5613"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2c3965cc964a2ec2dd021295320af926" id="r_a2c3965cc964a2ec2dd021295320af926"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#a2c3965cc964a2ec2dd021295320af926">trimmed_prefix_ia</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aa731ce40c3aa9fd45103715b94c04e22">prefix</a>, size_t max_count=0) const</td></tr>
+<tr class="memdesc:a2c3965cc964a2ec2dd021295320af926"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a string with the beginning of the string removed if it begins with the specified prefix, insensitive to ASCII characters.  <br /></td></tr>
+<tr class="separator:a2c3965cc964a2ec2dd021295320af926"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af49d13cc7818832596f5c7cbf10a2f9b" id="r_af49d13cc7818832596f5c7cbf10a2f9b"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#af49d13cc7818832596f5c7cbf10a2f9b">trimmed_suffix</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aae7fc26a525b82e84ab60a2a796efd58">suffix</a>) const</td></tr>
+<tr class="memdesc:af49d13cc7818832596f5c7cbf10a2f9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a string with the beginning of the string removed if it begins with the specified prefix.  <br /></td></tr>
+<tr class="separator:af49d13cc7818832596f5c7cbf10a2f9b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac6c1d3dcf5699e66d7c366120810733a" id="r_ac6c1d3dcf5699e66d7c366120810733a"><td class="memItemLeft" align="right" valign="top">constexpr R&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ac6c1d3dcf5699e66d7c366120810733a">trimmed_suffix_ia</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html#aae7fc26a525b82e84ab60a2a796efd58">suffix</a>) const</td></tr>
+<tr class="memdesc:ac6c1d3dcf5699e66d7c366120810733a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a string with the end of the string removed if it ends with the specified suffix, insensitive to ASCII characters.  <br /></td></tr>
+<tr class="separator:ac6c1d3dcf5699e66d7c366120810733a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab3f6c202d1c1723297d46a45d82c5808" id="r_ab3f6c202d1c1723297d46a45d82c5808"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="classsimstr_1_1_splitter_base.html">SplitterBase</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__src__algs.html#ab3f6c202d1c1723297d46a45d82c5808">splitter</a> (<a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> delimiter) const</td></tr>
 <tr class="memdesc:ab3f6c202d1c1723297d46a45d82c5808"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieve a <code>Splitter</code> object by the given splitter, which allows sequential get substrings using the <code>next()</code> method while <code>is_done()</code> is false.  <br /></td></tr>
 <tr class="separator:ab3f6c202d1c1723297d46a45d82c5808"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af93a700258bc7492e53ceb2acf414315" id="r_af93a700258bc7492e53ceb2acf414315"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__storable.html#af93a700258bc7492e53ceb2acf414315">operator const K *</a> () const noexcept</td></tr>
-<tr class="memdesc:af93a700258bc7492e53ceb2acf414315"><td class="mdescLeft">&#160;</td><td class="mdescRight">Conversion operator to a null-terminated C string.  <br /></td></tr>
-<tr class="separator:af93a700258bc7492e53ceb2acf414315"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aed242dbe057042c9f72f9514aaf861ee" id="r_aed242dbe057042c9f72f9514aaf861ee"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structsimstr_1_1simple__str__nt.html">s_str_nt</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__storable.html#aed242dbe057042c9f72f9514aaf861ee">to_nts</a> (size_t from=0) const</td></tr>
 <tr class="memdesc:aed242dbe057042c9f72f9514aaf861ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get <a class="el" href="structsimstr_1_1simple__str__nt.html" title="A class that claims to refer to a null-terminated string.">simple_str_nt</a> starting at the given character.  <br /></td></tr>
 <tr class="separator:aed242dbe057042c9f72f9514aaf861ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abcae77eab91707d4b3fa578dde83d34a" id="r_abcae77eab91707d4b3fa578dde83d34a"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__storable.html#abcae77eab91707d4b3fa578dde83d34a">operator s_str_nt</a> () const</td></tr>
 <tr class="memdesc:abcae77eab91707d4b3fa578dde83d34a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert to <a class="el" href="structsimstr_1_1simple__str__nt.html" title="A class that claims to refer to a null-terminated string.">simple_str_nt</a>.  <br /></td></tr>
 <tr class="separator:abcae77eab91707d4b3fa578dde83d34a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a848d7be20a45185f00a31e27a786f5bd" id="r_a848d7be20a45185f00a31e27a786f5bd"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1null__terminated.html#a848d7be20a45185f00a31e27a786f5bd">operator const K *</a> () const noexcept</td></tr>
+<tr class="memdesc:a848d7be20a45185f00a31e27a786f5bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Conversion operator to a null-terminated C string.  <br /></td></tr>
+<tr class="separator:a848d7be20a45185f00a31e27a786f5bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac476d90d2e02d4e72e99f4b4e40f3fec" id="r_ac476d90d2e02d4e72e99f4b4e40f3fec"><td class="memItemLeft" align="right" valign="top">constexpr const K *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1null__terminated.html#ac476d90d2e02d4e72e99f4b4e40f3fec">c_str</a> () const</td></tr>
 <tr class="memdesc:ac476d90d2e02d4e72e99f4b4e40f3fec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a pointer to a constant character buffer of a string.  <br /></td></tr>
 <tr class="separator:ac476d90d2e02d4e72e99f4b4e40f3fec"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -518,7 +597,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:abebd675d7e83e75c271113dd48115980"><td class="memTemplItemLeft" align="right" valign="top">static <a class="el" href="classsimstr_1_1sstring.html">my_type</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#abebd675d7e83e75c271113dd48115980">vformat</a> (<a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt; fmtString, T &amp;&amp;... args)</td></tr>
 <tr class="memdesc:abebd675d7e83e75c271113dd48115980"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a string formatted with <code>std::vformat</code>.  <br /></td></tr>
 <tr class="separator:abebd675d7e83e75c271113dd48115980"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9b002a3618bbfcebc945cef197a397a1" id="r_a9b002a3618bbfcebc945cef197a397a1"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classsimstr_1_1sstring.html">my_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__storable.html#a9b002a3618bbfcebc945cef197a397a1">join</a> (const T &amp;strings, <a class="el" href="structsimstr_1_1simple__str.html">s_str</a> delimiter, bool tail=false, bool skip_empty=false, Args &amp;&amp;... args)</td></tr>
+<tr class="memitem:a9b002a3618bbfcebc945cef197a397a1" id="r_a9b002a3618bbfcebc945cef197a397a1"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classsimstr_1_1sstring.html">my_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__storable.html#a9b002a3618bbfcebc945cef197a397a1">join</a> (const T &amp;strings, <a class="el" href="structsimstr_1_1simple__str.html">s_str</a> delimiter, bool <a class="el" href="classsimstr_1_1str__src__algs.html#aab075ec80bbd4ec7891787d40244738e">tail</a>=false, bool skip_empty=false, Args &amp;&amp;... args)</td></tr>
 <tr class="memdesc:a9b002a3618bbfcebc945cef197a397a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Concatenate strings from the container into one string.  <br /></td></tr>
 <tr class="separator:a9b002a3618bbfcebc945cef197a397a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6cb647956eba06372b0cef5328a0bc91" id="r_a6cb647956eba06372b0cef5328a0bc91"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classsimstr_1_1sstring.html">my_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsimstr_1_1str__storable.html#a6cb647956eba06372b0cef5328a0bc91">upperred_only_ascii_from</a> (const From &amp;f, Args &amp;&amp;... args)</td></tr>
@@ -560,7 +639,7 @@ constexpr allocator_t &amp;&#160;</td><td class="memItemRight" valign="bottom"><
 <tr class="separator:a1090a808b0e761a7ecff753d80faebba"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><div class="compoundTemplParams">template&lt;typename K, Allocatorable Allocator = allocator_string&gt;<br />
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename K, Allocatable Allocator = allocator_string&gt;<br />
 class simstr::sstring&lt; K, Allocator &gt;</div><p>Immutable owning string class. </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -584,7 +663,7 @@ class simstr::sstring&lt; K, Allocator &gt;</div><p>Immutable owning string clas
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;typename... Args&gt; <br />
 requires (std::is_constructible_v&lt;allocator_t, Args...&gt; &amp;&amp; sizeof...(Args) &gt; 0)</div>
@@ -622,7 +701,7 @@ requires (std::is_constructible_v&lt;allocator_t, Args...&gt; &amp;&amp; sizeof.
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;typename... Args&gt; <br />
 requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
@@ -665,7 +744,7 @@ requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;typename... Args&gt; <br />
 requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
@@ -700,7 +779,7 @@ requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">repeat</td><td>- number of repetitions. </td></tr>
-    <tr><td class="paramname">pattern</td><td>- the line to be repeated. </td></tr>
+    <tr><td class="paramname">pattern</td><td>- the string to be repeated. </td></tr>
     <tr><td class="paramname">...args</td><td>- parameters for initializing the allocator. </td></tr>
   </table>
   </dd>
@@ -714,7 +793,7 @@ requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;typename... Args&gt; <br />
 requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
@@ -763,7 +842,7 @@ requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;typename... Args&gt; <br />
 requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
@@ -797,7 +876,7 @@ requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
   </table>
   </dd>
 </dl>
-<p>The constructor queries the string expression <code><a class="el" href="#a8c22e6630eb8ec76c43da7c13f2adf83" title="Line length.">length()</a></code>, allocates memory of the required size, and calls the <code><a class="el" href="classsimstr_1_1str__src__algs.html#af893677739e0d24418f6acc0a29090cc">place()</a></code> method to allocate result in buffer. </p>
+<p>The constructor queries the string expression <code><a class="el" href="#a8c22e6630eb8ec76c43da7c13f2adf83" title="string length.">length()</a></code>, allocates memory of the required size, and calls the <code><a class="el" href="classsimstr_1_1str__src__algs.html#af893677739e0d24418f6acc0a29090cc">place()</a></code> method to allocate result in buffer. </p>
 
 </div>
 </div>
@@ -807,7 +886,7 @@ requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;StrType&lt; K &gt; From, typename... Args&gt; <br />
 requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
@@ -874,7 +953,7 @@ requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -909,7 +988,7 @@ template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -944,7 +1023,7 @@ template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;size_t N&gt; </div>
 <table class="mlabels">
@@ -982,7 +1061,7 @@ template&lt;size_t N&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;typename T, size_t N = const_lit_for&lt;K, T&gt;::Count, typename... Args&gt; <br />
 requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
@@ -1026,7 +1105,7 @@ requires std::is_constructible_v&lt;allocator_t, Args...&gt;</div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;typename O&gt; <br />
 requires (!std::is_same_v&lt;O, K&gt;)</div>
@@ -1098,7 +1177,7 @@ requires (!std::is_same_v&lt;O, K&gt;)</div>
 <li>in other cases 10. </li>
 </ul>
 </td></tr>
-    <tr><td class="paramname">SkipWs</td><td>- skip whitespace characters at the beginning of the line. </td></tr>
+    <tr><td class="paramname">SkipWs</td><td>- skip whitespace characters at the beginning of the string. </td></tr>
     <tr><td class="paramname">AllowSign</td><td>- whether the '+' sign is allowed before a number. </td></tr>
   </table>
   </dd>
@@ -1205,12 +1284,54 @@ requires (!std::is_same_v&lt;O, K&gt;)</div>
 <p>Get the character at the given position. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">idx</td><td>- symbol index. For negative values, it is counted from the end of the line. </td></tr>
+    <tr><td class="paramname">idx</td><td>- symbol index. For negative values, it is counted from the end of the string. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>K - character.</dd></dl>
-<p>Does not check for line boundaries. </p>
+<p>Does not check for string boundaries. </p>
+
+</div>
+</div>
+<a id="ad14757c2c353c28d173f820a9171191d" name="ad14757c2c353c28d173f820a9171191d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad14757c2c353c28d173f820a9171191d">&#9670;&#160;</a></span>before_and_after()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::tuple&lt; R, R, size_t &gt; <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::before_and_after </td>
+          <td>(</td>
+          <td class="paramtype">E</td>          <td class="paramname"><span class="paramname"><em>delimeter</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Splits a string into two parts by the given delimiter. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- the type of the returned strings, defaults to str_piece. </td></tr>
+    <tr><td class="paramname">E</td><td>- the delimiter type, deduced from the parameter. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">delimeter</td><td>- the delimiter, a search bound, as in the slice method. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>a tuple where the first element is the part of the original text obtained as prefix(delimeter), the second element is the part of the string remaining after the delimiter, and the third element is the found starting position of the delimiter.</dd></dl>
+<p>If the delimiter is not found, the result depends on the search-bound type: if it is "or empty", the first element will be empty and the second will be the whole string; if it is "or all", the first element will be the whole string and the second will be empty. This can be distinguished from the situation where the delimiter lies exactly on a boundary, making one of the strings empty, by the third returned element: it is str::npos when the delimiter is not found, and not str::npos when the delimiter is found. </p>
 
 </div>
 </div>
@@ -1270,7 +1391,7 @@ template&lt;typename K, typename Impl&gt; </div>
 <p>Compare strings character by character. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">o</td><td>- another line. </td></tr>
+    <tr><td class="paramname">o</td><td>- another string. </td></tr>
   </table>
   </dd>
 </dl>
@@ -1304,7 +1425,7 @@ template&lt;typename K, typename Impl&gt; </div>
 <p>Compare strings character by character and not case sensitive ASCII characters. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">text</td><td>- another line. </td></tr>
+    <tr><td class="paramname">text</td><td>- another string. </td></tr>
   </table>
   </dd>
 </dl>
@@ -1338,7 +1459,7 @@ template&lt;typename K, typename Impl&gt; </div>
 <p>Compare strings character by character without taking into account the case of Unicode characters of the first plane (&lt;0xFFFF). </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">text</td><td>- another line. </td></tr>
+    <tr><td class="paramname">text</td><td>- another string. </td></tr>
   </table>
   </dd>
 </dl>
@@ -1548,7 +1669,7 @@ template&lt;typename K, typename Impl&gt; </div>
 <p>String comparison for equality. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>- another line. </td></tr>
+    <tr><td class="paramname">other</td><td>- another string. </td></tr>
   </table>
   </dd>
 </dl>
@@ -1582,7 +1703,7 @@ template&lt;typename K, typename Impl&gt; </div>
 <p>Whether a string is equal to another string, character-by-character-insensitive, of ASCII characters. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">text</td><td>- another line. </td></tr>
+    <tr><td class="paramname">text</td><td>- another string. </td></tr>
   </table>
   </dd>
 </dl>
@@ -1616,7 +1737,7 @@ template&lt;typename K, typename Impl&gt; </div>
 <p>Whether a string is equal to another string, character-by-character-insensitive, of the Unicode characters of the first plane (&lt;0xFFFF). </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">text</td><td>- another line. </td></tr>
+    <tr><td class="paramname">text</td><td>- another string. </td></tr>
   </table>
   </dd>
 </dl>
@@ -1786,6 +1907,45 @@ template&lt;typename K, typename Impl&gt; </div>
 
 </div>
 </div>
+<a id="afcc7d25e9507bd1dfddce3488d8d86f5" name="afcc7d25e9507bd1dfddce3488d8d86f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcc7d25e9507bd1dfddce3488d8d86f5">&#9670;&#160;</a></span>find_end_last_or_all()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::find_end_last_or_all </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>pattern</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the end of the last occurrence of a substring in this string, or the end of a string. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pattern</td><td>- the search string. </td></tr>
+    <tr><td class="paramname">offset</td><td>- from which position to search in the opposite direction, -1 - from the very end. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>size_t - the position immediately after the last occurrence of the substring, or the length of the string if not found. </dd></dl>
+
+</div>
+</div>
 <a id="aab67ba06c8637f93984e45cf349c3eb8" name="aab67ba06c8637f93984e45cf349c3eb8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aab67ba06c8637f93984e45cf349c3eb8">&#9670;&#160;</a></span>find_end_of_last()</h2>
 
@@ -1822,45 +1982,6 @@ template&lt;typename K, typename Impl&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>size_t - the position immediately after the last occurrence of the substring, or -1 if not found. </dd></dl>
-
-</div>
-</div>
-<a id="ae281c63da2d81ef8aac65a2dad77eb93" name="ae281c63da2d81ef8aac65a2dad77eb93"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae281c63da2d81ef8aac65a2dad77eb93">&#9670;&#160;</a></span>find_end_of_last_or_all()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">size_t <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::find_end_of_last_or_all </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>pattern</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>&#160;) const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Find the end of the last occurrence of a substring in this string, or the end of a string. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">pattern</td><td>- the search string. </td></tr>
-    <tr><td class="paramname">offset</td><td>- from which position to search in the opposite direction, -1 - from the very end. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>size_t - the position immediately after the last occurrence of the substring, or the length of the string if not found. </dd></dl>
 
 </div>
 </div>
@@ -2011,12 +2132,90 @@ template&lt;typename K, typename Impl&gt; </div>
 <p>Find the first occurrence of a character from a given character set. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pattern</td><td>- a string specifying the set of characters to search for. </td></tr>
+    <tr><td class="paramname">pattern</td><td>- a string specifying the set of characters to rrearcrh for. </td></tr>
     <tr><td class="paramname">offset</td><td>- search start position. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>std::pair&lt;size_t, size_t&gt; - a pair from the position of the found occurrence and the number of the found character in the set, or -1 if not found. </dd></dl>
+
+</div>
+</div>
+<a id="a624e4b950a90eb826d806c77a4ad0977" name="a624e4b950a90eb826d806c77a4ad0977"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a624e4b950a90eb826d806c77a4ad0977">&#9670;&#160;</a></span>find_ia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::find_ia </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>pattern</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the start of the first occurrence of a substring within this string, ignoring ASCII case. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pattern</td><td>- the search string. </td></tr>
+    <tr><td class="paramname">offset</td><td>- from which position to start the search. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>size_t - the position of the beginning of the occurrence of the substring, or -1 if not found. </dd></dl>
+
+</div>
+</div>
+<a id="a840a664022f4601c1d2a3f6120819ecd" name="a840a664022f4601c1d2a3f6120819ecd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a840a664022f4601c1d2a3f6120819ecd">&#9670;&#160;</a></span>find_ia_lower()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::find_ia_lower </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>pattern_lower</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>offset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find the start of the first occurrence of a substring within this string, ignoring ASCII case, given that the search pattern is already in ASCII lowercase. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pattern_lower</td><td>- the search string, must be in lowercase. </td></tr>
+    <tr><td class="paramname">offset</td><td>- from which position to start the search. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>size_t - the position of the beginning of the occurrence of the substring, or -1 if not found. </dd></dl>
 
 </div>
 </div>
@@ -2332,8 +2531,8 @@ template&lt;typename K, typename Impl&gt; </div>
 
 </div>
 </div>
-<a id="a40ab0482ea5f02bc0c3097bed6c9a5fa" name="a40ab0482ea5f02bc0c3097bed6c9a5fa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a40ab0482ea5f02bc0c3097bed6c9a5fa">&#9670;&#160;</a></span>find_or_throw()</h2>
+<a id="af102fc124ef5b7c403b90872ae19929d" name="af102fc124ef5b7c403b90872ae19929d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af102fc124ef5b7c403b90872ae19929d">&#9670;&#160;</a></span>find_or_throw()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2359,7 +2558,7 @@ template&lt;typename K, typename Impl&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -2384,8 +2583,8 @@ template&lt;typename K, typename Impl&gt; </div>
 
 </div>
 </div>
-<a id="a8185ccf8fc2297b628cce3c83b6a0b4c" name="a8185ccf8fc2297b628cce3c83b6a0b4c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8185ccf8fc2297b628cce3c83b6a0b4c">&#9670;&#160;</a></span>for_all_finded()</h2>
+<a id="ade882a1b490ee8f837adce8462871970" name="ade882a1b490ee8f837adce8462871970"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade882a1b490ee8f837adce8462871970">&#9670;&#160;</a></span>for_all_founded()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2394,7 +2593,7 @@ template&lt;typename K, typename Impl&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::for_all_finded </td>
+          <td class="memname">void <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::for_all_founded </td>
           <td>(</td>
           <td class="paramtype">const Op &amp;</td>          <td class="paramname"><span class="paramname"><em>op</em></span>, </td>
         </tr>
@@ -2440,7 +2639,7 @@ template&lt;typename K, typename Impl&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;typename... T&gt; </div>
 <table class="mlabels">
@@ -2505,7 +2704,7 @@ template&lt;typename... T&gt; </div>
 </div><div class="memdoc">
 
 <p>Get the substring <a class="el" href="structsimstr_1_1str__src.html" title="The simplest class of an immutable non-owning string.">str_src</a> from position from to position to (not including it). </p>
-<p>For performance reasons, the method does not check for line boundaries in any way, use in scenarios when you know for sure that these are positions inside the line and to &gt;= from. </p><dl class="params"><dt>Parameters</dt><dd>
+<p>For performance reasons, the method does not check for string boundaries in any way, use in scenarios when you know for sure that these are positions inside the string and to &gt;= from. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">from</td><td>- starting position. </td></tr>
     <tr><td class="paramname">to</td><td>- final position (not included in the result). </td></tr>
@@ -2635,7 +2834,7 @@ template&lt;typename... T&gt; </div>
   </table>
   </dd>
 </dl>
-<p>Queries the string expression <code><a class="el" href="#a8c22e6630eb8ec76c43da7c13f2adf83" title="Line length.">length()</a></code>, allocates memory of the required size, and calls the <code><a class="el" href="classsimstr_1_1str__src__algs.html#af893677739e0d24418f6acc0a29090cc">place()</a></code> method to allocate result in buffer. </p>
+<p>Queries the string expression <code><a class="el" href="#a8c22e6630eb8ec76c43da7c13f2adf83" title="string length.">length()</a></code>, allocates memory of the required size, and calls the <code><a class="el" href="classsimstr_1_1str__src__algs.html#af893677739e0d24418f6acc0a29090cc">place()</a></code> method to allocate result in buffer. </p>
 
 </div>
 </div>
@@ -2670,7 +2869,7 @@ template&lt;typename... T&gt; </div>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">repeat</td><td>- number of repetitions. </td></tr>
-    <tr><td class="paramname">pattern</td><td>- the line to be repeated. </td></tr>
+    <tr><td class="paramname">pattern</td><td>- the string to be repeated. </td></tr>
   </table>
   </dd>
 </dl>
@@ -2762,7 +2961,7 @@ template&lt;typename... T&gt; </div>
   <table class="params">
     <tr><td class="paramname">strings</td><td>- container with strings. </td></tr>
     <tr><td class="paramname">delimiter</td><td>- delimiter added between lines. </td></tr>
-    <tr><td class="paramname">tail</td><td>- add a separator after the last line. </td></tr>
+    <tr><td class="paramname">tail</td><td>- add a separator after the last string. </td></tr>
     <tr><td class="paramname">skip_empty</td><td>- skip empty lines without adding a separator. </td></tr>
     <tr><td class="paramname">...args</td><td>- parameters for initializing the allocator.</td></tr>
   </table>
@@ -2771,10 +2970,10 @@ template&lt;typename... T&gt; </div>
 <p>The function is used to merge a container of strings into one delimited string. </p><div class="fragment"><div class="line">std::vector&lt;ssa&gt; strings = get_strings();</div>
 <div class="line">ssa delim = get_current_delimiter();</div>
 <div class="line"><span class="keyword">auto</span> line = <a class="code hl_function" href="classsimstr_1_1str__storable.html#a9b002a3618bbfcebc945cef197a397a1">lstringa&lt;200&gt;::join</a>(strings, delimiter);</div>
-<div class="ttc" id="aclasssimstr_1_1str__storable_html_a9b002a3618bbfcebc945cef197a397a1"><div class="ttname"><a href="classsimstr_1_1str__storable.html#a9b002a3618bbfcebc945cef197a397a1">simstr::lstring&lt; u8s, N &gt;::join</a></div><div class="ttdeci">static my_type join(const T &amp;strings, s_str delimiter, bool tail=false, bool skip_empty=false, Args &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> sstring.h:1106</div></div>
+<div class="ttc" id="aclasssimstr_1_1str__storable_html_a9b002a3618bbfcebc945cef197a397a1"><div class="ttname"><a href="classsimstr_1_1str__storable.html#a9b002a3618bbfcebc945cef197a397a1">simstr::lstring&lt; u8s, N &gt;::join</a></div><div class="ttdeci">static my_type join(const T &amp;strings, s_str delimiter, bool tail=false, bool skip_empty=false, Args &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> sstring.h:1278</div></div>
 </div><!-- fragment --><p> It is worth noting that if the separator is known in advance, it is better to use the string expression <code>e_join</code>. </p><div class="fragment"><div class="line">std::vector&lt;ssa&gt; strings = get_strings();</div>
 <div class="line">lstringa&lt;200&gt; line{<a class="code hl_function" href="group___str_exprs.html#gafd2e6b8a52bfe20c0b86d25f9f78cb52">e_join</a>(strings, <span class="stringliteral">&quot;/&quot;</span>)};</div>
-<div class="ttc" id="agroup___str_exprs_html_gafd2e6b8a52bfe20c0b86d25f9f78cb52"><div class="ttname"><a href="group___str_exprs.html#gafd2e6b8a52bfe20c0b86d25f9f78cb52">simstr::e_join</a></div><div class="ttdeci">constexpr auto e_join(const T &amp;s, L &amp;&amp;d)</div><div class="ttdoc">Get a string expression concatenating the strings in the container into a single string with the give...</div><div class="ttdef"><b>Definition</b> strexpr.h:2801</div></div>
+<div class="ttc" id="agroup___str_exprs_html_gafd2e6b8a52bfe20c0b86d25f9f78cb52"><div class="ttname"><a href="group___str_exprs.html#gafd2e6b8a52bfe20c0b86d25f9f78cb52">simstr::e_join</a></div><div class="ttdeci">constexpr auto e_join(const T &amp;s, L &amp;&amp;d)</div><div class="ttdoc">Get a string expression concatenating the strings in the container into a single string with the give...</div><div class="ttdef"><b>Definition</b> strexpr.h:2829</div></div>
 </div><!-- fragment --><p> In this case, the compiler can better optimize the string merging code. </p>
 
 </div>
@@ -2805,7 +3004,7 @@ template&lt;typename... T&gt; </div>
 <p>Whether a string is smaller than another string, character-by-character-insensitive, ASCII characters. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">text</td><td>- another line. </td></tr>
+    <tr><td class="paramname">text</td><td>- another string. </td></tr>
   </table>
   </dd>
 </dl>
@@ -2839,7 +3038,7 @@ template&lt;typename... T&gt; </div>
 <p>Whether a string is smaller than another string, character-by-character-insensitive, of the Unicode characters of the first plane (&lt;0xFFFF). </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">text</td><td>- another line. </td></tr>
+    <tr><td class="paramname">text</td><td>- another string. </td></tr>
   </table>
   </dd>
 </dl>
@@ -2998,7 +3197,7 @@ template&lt;typename... T&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -3052,8 +3251,8 @@ template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
 <p>Get part of a string as "string chunk". </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">from</td><td>- number of characters from the beginning of the line. If the string size is exceeded, it will return an empty string. </td></tr>
-    <tr><td class="paramname">len</td><td>- the number of characters in the resulting "chunk". When going beyond the line, it will return everything up to the end of the line. </td></tr>
+    <tr><td class="paramname">from</td><td>- number of characters from the beginning of the string. If the string size is exceeded, it will return an empty string. </td></tr>
+    <tr><td class="paramname">len</td><td>- the number of characters in the resulting "chunk". When going beyond the line, it will return everything up to the end of the string. </td></tr>
   </table>
   </dd>
 </dl>
@@ -3061,17 +3260,19 @@ template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
 
 </div>
 </div>
-<a id="af93a700258bc7492e53ceb2acf414315" name="af93a700258bc7492e53ceb2acf414315"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af93a700258bc7492e53ceb2acf414315">&#9670;&#160;</a></span>operator const K *()</h2>
+<a id="a848d7be20a45185f00a31e27a786f5bd" name="a848d7be20a45185f00a31e27a786f5bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a848d7be20a45185f00a31e27a786f5bd">&#9670;&#160;</a></span>operator const K *()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<div class="memtemplate">
+template&lt;typename K, typename Impl&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsimstr_1_1str__storable.html">simstr::str_storable</a>&lt; K, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, allocator_string &gt;::operator const K * </td>
+          <td class="memname">simstr::null_terminated&lt; K, Impl &gt;::operator const K * </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -3085,7 +3286,7 @@ template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
 </div><div class="memdoc">
 
 <p>Conversion operator to a null-terminated C string. </p>
-<dl class="section return"><dt>Returns</dt><dd>const K* - pointer to the beginning of the line. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>const K* - pointer to the beginning of the string. </dd></dl>
 
 </div>
 </div>
@@ -3231,13 +3432,13 @@ template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
 <p>Get part of a string as "str_src". </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">from</td><td>- number of characters from the beginning of the line. </td></tr>
+    <tr><td class="paramname">from</td><td>- number of characters from the beginning of the string. </td></tr>
     <tr><td class="paramname">len</td><td>- the number of characters in the resulting "chunk". </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Substring, <a class="el" href="structsimstr_1_1str__src.html" title="The simplest class of an immutable non-owning string.">str_src</a>.</dd></dl>
-<p>If <code>from</code> is less than zero, then <code>-from</code> characters are counted from the end of the line towards the beginning. If <code>len</code> is less than or equal to zero, then count <code>-len</code> characters from the end of the line</p>
+<p>If <code>from</code> is less than zero, then <code>-from</code> characters are counted from the end of the string towards the beginning. If <code>len</code> is less than or equal to zero, then count <code>-len</code> characters from the end of the line</p>
 <div class="fragment"><div class="line"><span class="stringliteral">&quot;0123456789&quot;</span>_ss(5, 2) == <span class="stringliteral">&quot;56&quot;</span>;</div>
 <div class="line"><span class="stringliteral">&quot;0123456789&quot;</span>_ss(5) == <span class="stringliteral">&quot;56789&quot;</span>;</div>
 <div class="line"><span class="stringliteral">&quot;0123456789&quot;</span>_ss(5, -1) == <span class="stringliteral">&quot;5678&quot;</span>;</div>
@@ -3273,7 +3474,7 @@ template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
 <p>String comparison operator. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>- another line. </td></tr>
+    <tr><td class="paramname">other</td><td>- another string. </td></tr>
   </table>
   </dd>
 </dl>
@@ -3319,7 +3520,7 @@ template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;size_t N, bool forShared, typename A&gt; </div>
 <table class="mlabels">
@@ -3357,7 +3558,7 @@ template&lt;size_t N, bool forShared, typename A&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -3394,7 +3595,7 @@ template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;size_t N&gt; </div>
 <table class="mlabels">
@@ -3432,7 +3633,7 @@ template&lt;size_t N&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -3468,7 +3669,7 @@ template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -3504,7 +3705,7 @@ template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;typename T, size_t N = const_lit_for&lt;K, T&gt;::Count&gt; </div>
 <table class="mlabels">
@@ -3562,7 +3763,7 @@ template&lt;typename T, size_t N = const_lit_for&lt;K, T&gt;::Count&gt; </div>
 <p>Operator comparing strings for equality. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>- another line. </td></tr>
+    <tr><td class="paramname">other</td><td>- another string. </td></tr>
   </table>
   </dd>
 </dl>
@@ -3627,7 +3828,7 @@ template&lt;typename T, size_t N = const_lit_for&lt;K, T&gt;::Count&gt; </div>
 </div><div class="memdoc">
 
 <p>Copy the string to the specified buffer. </p>
-<p>The method assumes that the size of the allocated buffer is sufficient for the entire line, i.e. <code><a class="el" href="#a8c22e6630eb8ec76c43da7c13f2adf83" title="Line length.">length()</a></code> was previously requested. Does not add <code>\0</code>. </p><dl class="params"><dt>Parameters</dt><dd>
+<p>The method assumes that the size of the allocated buffer is sufficient for the entire line, i.e. <code><a class="el" href="#a8c22e6630eb8ec76c43da7c13f2adf83" title="string length.">length()</a></code> was previously requested. Does not add <code>\0</code>. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">ptr</td><td>- pointer to the buffer. </td></tr>
   </table>
@@ -3676,7 +3877,7 @@ template&lt;typename T, size_t N = const_lit_for&lt;K, T&gt;::Count&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;typename... T&gt; </div>
 <table class="mlabels">
@@ -3861,6 +4062,107 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
+<a id="a6ed0b54ba5a9b09ec7f4aa73292b4eb1" name="a6ed0b54ba5a9b09ec7f4aa73292b4eb1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ed0b54ba5a9b09ec7f4aa73292b4eb1">&#9670;&#160;</a></span>slice()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a> <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::slice </td>
+          <td>(</td>
+          <td class="paramtype">S</td>          <td class="paramname"><span class="paramname"><em>start</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">E</td>          <td class="paramname"><span class="paramname"><em>end</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get part of a string as "str_src". </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">start</td><td>- starting position in the string. </td></tr>
+    <tr><td class="paramname">end</td><td>- the end position in the string. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Substring, <a class="el" href="structsimstr_1_1str__src.html" title="The simplest class of an immutable non-owning string.">str_src</a>.</dd></dl>
+<p>Either a number can be specified as the starting position - it is counted from the beginning of the string, but not further than its end, or <code>from_end(number)</code> - counted from the end of the string, but not earlier than its beginning. The ending position can be either a number - counted from the starting position, but not further than the end of the string, or <code>from_end(number)</code> - counted from the end of the string, but not earlier than the starting position, or <code>from_begin(number)</code> - counted from the beginning of the string, but not earlier than the starting position and not further than the end of the string. You can also use <code>to_end</code> - equivalent to from_end(0). As well as the starting or ending position, you can use “search operators” that specify the sub-string that you need find, search starting position (default 0), how many found occurrences to skip (default 0)</p><ul>
+<li>begin_or_all{"needle", offset = 0, skip = 0} or "needle"_boa: position from the beginning of the found substring. If the substring is not found, then the entire string.</li>
+<li>end_or_all{"needle", offset = 0, skip = 0} or "needle"_eoa: position after the end of the found substring. If the substring is not found, then the entire string.</li>
+<li>begin_or_empty{"needle", offset = 0, skip = 0} or "needle"_boe: position from the beginning of the found substring. If the substring is not found, then the empty string.</li>
+<li>end_or_empty{"needle", offset = 0, skip = 0} or "needle"_eoe: : position after the end of the found substring. If the substring is not found, then the empty string.</li>
+<li>begin_last_or_all{"needle", offset = 0, skip = 0} or "needle"_bloa: position from the beginning of the last substring found. If the substring is not found, then the entire string.</li>
+<li>end_last_or_all{"needle", offset = 0, skip = 0} or "needle"_eloa: position after the end of the last substring found. If the substring is not found, then the entire string.</li>
+<li>begin_last_or_empty{"needle", offset = 0, skip = 0} or "needle"_bloe: position from the beginning of the last substring found. If the substring is not found, then the empty string.</li>
+<li><p class="startli">end_last_or_empty{"needle", offset = 0, skip = 0} or "needle"_eloe: : position after the end of the last substring found. If the substring is not found, then the empty string. In operators that search for starting occurrences, when specifying a offset for the search, it is counted from the beginning of the line, if the operator specifies a starting position, and from the found beginning of the string if the operator specifies the end position. In operators that search for the last occurrences, when specifying the offset for the search, it is counted from the end of the string to the beginning, the search is performed from the end of the string to the beginning, the skip parameter specifies how many occurrences to skip from the end of the string.</p>
+<div class="fragment"><div class="line"><span class="stringliteral">&quot;0123456789&quot;</span>_ss.slice(5, 2) == <span class="stringliteral">&quot;56&quot;</span>;</div>
+<div class="line"><span class="stringliteral">&quot;0123456789&quot;</span>_ss.slice(5, to_end) == <span class="stringliteral">&quot;56789&quot;</span>;</div>
+<div class="line"><span class="stringliteral">&quot;0123456789&quot;</span>_ss.slice(5, from_end(1)) == <span class="stringliteral">&quot;5678&quot;</span>;</div>
+<div class="line"><span class="stringliteral">&quot;0123456789&quot;</span>_ss.slice(from_end(3), to_end) == <span class="stringliteral">&quot;789&quot;</span>;</div>
+<div class="line"><span class="stringliteral">&quot;0123456789&quot;</span>_ss.slice(from_end(3), 2) == <span class="stringliteral">&quot;78&quot;</span>;</div>
+<div class="line"><span class="stringliteral">&quot;0123456789&quot;</span>_ss.slice(from_end(4), from_end(1)) == <span class="stringliteral">&quot;678&quot;</span>;</div>
+<div class="line"> ssa test{<span class="stringliteral">&quot;abc def&quot;</span>}, pattern{<span class="stringliteral">&quot;c &quot;</span>};</div>
+<div class="line"> test.slice(begin_or_all{pattern}, to_end) == <span class="stringliteral">&quot;c def&quot;</span>;</div>
+<div class="line"> test.slice(end_or_all{pattern}, to_end) == <span class="stringliteral">&quot;def&quot;</span>;</div>
+<div class="line"> test.slice(<span class="stringliteral">&quot;c &quot;</span>_boa, to_end) == <span class="stringliteral">&quot;c def&quot;</span>;</div>
+<div class="line"> test = <span class="stringliteral">&quot;qwe rty uio pas dfg&quot;</span>;</div>
+<div class="line"> test.slice(<span class="stringliteral">&quot; &quot;</span>_eoa, <span class="stringliteral">&quot; &quot;</span>_bloa) == <span class="stringliteral">&quot;rty uio pas&quot;</span>;</div>
+<div class="line"> <span class="stringliteral">&quot;-abc -abcFound&quot;</span>_ss.slice(begin_or_all{<span class="stringliteral">&quot;abc&quot;</span>, 0, 1}, to_end) == <span class="stringliteral">&quot;abcFound&quot;</span>;</div>
+</div><!-- fragment --> </li>
+</ul>
+
+</div>
+</div>
+<a id="a25e0fb508529624e08cd8ae694fcd801" name="a25e0fb508529624e08cd8ae694fcd801"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25e0fb508529624e08cd8ae694fcd801">&#9670;&#160;</a></span>slice_to()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::slice_to </td>
+          <td>(</td>
+          <td class="paramtype">S</td>          <td class="paramname"><span class="paramname"><em>start</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">E</td>          <td class="paramname"><span class="paramname"><em>end</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the slice result and place it into an object of the specified type. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>- object type </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>an object of type T initialized with the slice result. </dd></dl>
+
+</div>
+</div>
 <a id="a4ad7e9416ed3abc8689034463f497e6b" name="a4ad7e9416ed3abc8689034463f497e6b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4ad7e9416ed3abc8689034463f497e6b">&#9670;&#160;</a></span>split()</h2>
 
@@ -4025,6 +4327,77 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
+<a id="afd6ec873302c4aa125eecd9de50672b9" name="afd6ec873302c4aa125eecd9de50672b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd6ec873302c4aa125eecd9de50672b9">&#9670;&#160;</a></span>starts_with_and_oneof()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::starts_with_and_oneof </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>prefix</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>next_symbol</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Check if a string begins with the specified substring followed by one of the specified characters. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prefix</td><td>- substring to be checked. </td></tr>
+    <tr><td class="paramname">next_symbol</td><td>- symbols to be checked after the substring. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5547926085726b7790068222ba52c176" name="a5547926085726b7790068222ba52c176"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5547926085726b7790068222ba52c176">&#9670;&#160;</a></span>starts_with_and_ws()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::starts_with_and_ws </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>prefix</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Check if a string begins with the specified substring followed by a whitespace ASCII character. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prefix</td><td>- substring to be checked. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a6d9409e48b2f182546b7f7186af2477e" name="a6d9409e48b2f182546b7f7186af2477e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6d9409e48b2f182546b7f7186af2477e">&#9670;&#160;</a></span>starts_with_ia()</h2>
 
@@ -4052,6 +4425,77 @@ template&lt;typename... T&gt; </div>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">prefix</td><td>- substring. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ae94181a51944c299c42f5bf2e541466c" name="ae94181a51944c299c42f5bf2e541466c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae94181a51944c299c42f5bf2e541466c">&#9670;&#160;</a></span>starts_with_ia_and_oneof()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::starts_with_ia_and_oneof </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>prefix</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>next_symbol</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Check if a string begins with the specified case-insensitive ASCII substring followed by one of the specified characters. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prefix</td><td>- substring to be checked. </td></tr>
+    <tr><td class="paramname">next_symbol</td><td>- symbols to be checked after the substring. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a270dc187c30797920c0259611036ac12" name="a270dc187c30797920c0259611036ac12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a270dc187c30797920c0259611036ac12">&#9670;&#160;</a></span>starts_with_ia_and_ws()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::starts_with_ia_and_ws </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>prefix</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Check if a string begins with the specified case-insensitive ASCII substring followed by a whitespace ASCII character. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prefix</td><td>- substring to be checked. </td></tr>
   </table>
   </dd>
 </dl>
@@ -4121,8 +4565,8 @@ template&lt;typename... T&gt; </div>
 <p>Get part of a string with an object of the same type to which the method is applied, similar to mid. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">from</td><td>- number of characters from the beginning of the line. If the string size is exceeded, it will return an empty string. </td></tr>
-    <tr><td class="paramname">len</td><td>- the number of characters in the resulting "chunk". When going beyond the line, it will return everything up to the end of the line. </td></tr>
+    <tr><td class="paramname">from</td><td>- number of characters from the beginning of the string. If the string size is exceeded, it will return an empty string. </td></tr>
+    <tr><td class="paramname">len</td><td>- the number of characters in the resulting "chunk". When going beyond the line, it will return everything up to the end of the string. </td></tr>
   </table>
   </dd>
 </dl>
@@ -4156,11 +4600,251 @@ template&lt;typename... T&gt; </div>
 <p>Compare with C-string character by character. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">text</td><td>- another line. </td></tr>
+    <tr><td class="paramname">text</td><td>- another string. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>&lt;0 this string is less, ==0 - strings are equal, &gt;0 - this string is greater. </dd></dl>
+
+</div>
+</div>
+<a id="a949b32f563c88e19ba892bf4807496c3" name="a949b32f563c88e19ba892bf4807496c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a949b32f563c88e19ba892bf4807496c3">&#9670;&#160;</a></span>strip_prefix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; R &gt; <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::strip_prefix </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>prefix</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get a string without a prefix if it starts with one. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- the desired type of string object, defaults to str_piece. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prefix</td><td>- the prefix to search for. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>constexpr std::optional&lt;R&gt; - if the string begins with the specified prefix, returns the part of the string without this prefix, otherwise empty value. </dd></dl>
+
+</div>
+</div>
+<a id="ae7fbce005bcb1b36d52c9f48d944a596" name="ae7fbce005bcb1b36d52c9f48d944a596"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7fbce005bcb1b36d52c9f48d944a596">&#9670;&#160;</a></span>strip_prefix_ia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; R &gt; <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::strip_prefix_ia </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>prefix</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get a string without a prefix if it starts with it, insensitive to ASCII characters. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- the desired type of string object, defaults to str_piece. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prefix</td><td>- the prefix to search for. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>constexpr std::optional&lt;R&gt; - if the string begins with the specified prefix, insensitive to ASCII characters, returns the part of the string without this prefix, otherwise empty. </dd></dl>
+
+</div>
+</div>
+<a id="a796a8cc46cebc9d711da90d00d04aedf" name="a796a8cc46cebc9d711da90d00d04aedf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a796a8cc46cebc9d711da90d00d04aedf">&#9670;&#160;</a></span>strip_prefix_iu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; R &gt; <a class="el" href="classsimstr_1_1str__algs.html">simstr::str_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::strip_prefix_iu </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>prefix</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get a string without a prefix if it starts with it, insensitive to Unicode characters up to 0xFFFF. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- the desired type of string object, defaults to str_piece. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prefix</td><td>- the prefix to search for. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>constexpr std::optional&lt;R&gt; - if the string begins with the specified prefix, insensitive to characters up to 0xFFFF, returns the part of the string without this prefix, otherwise empty. </dd></dl>
+
+</div>
+</div>
+<a id="a149f566252aa85b548e243440e8ffe30" name="a149f566252aa85b548e243440e8ffe30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a149f566252aa85b548e243440e8ffe30">&#9670;&#160;</a></span>strip_suffix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; R &gt; <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::strip_suffix </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>suffix</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get a string without a suffix if it ends with one. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- the desired type of string object, defaults to str_piece. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">suffix</td><td>- the suffix you are looking for. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>constexpr std::optional&lt;R&gt; - if the string ends with the specified suffix, returns the part of the string without it, otherwise empty value. </dd></dl>
+
+</div>
+</div>
+<a id="af34f5f81e22a77aa2171e6d85616dd7f" name="af34f5f81e22a77aa2171e6d85616dd7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af34f5f81e22a77aa2171e6d85616dd7f">&#9670;&#160;</a></span>strip_suffix_ia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; R &gt; <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::strip_suffix_ia </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>suffix</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get a string without a suffix if it ends with one in case-insensitive ASCII characters. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- the desired type of string object, defaults to str_piece. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">suffix</td><td>- the suffix you are looking for. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>constexpr std::optional&lt;R&gt; - if the string ends with the specified suffix, insensitive to ASCII characters, returns part of the string without it, otherwise empty. </dd></dl>
+
+</div>
+</div>
+<a id="ab3e04a9dd8bc4fff05486ab99617d52d" name="ab3e04a9dd8bc4fff05486ab99617d52d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3e04a9dd8bc4fff05486ab99617d52d">&#9670;&#160;</a></span>strip_suffix_iu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; R &gt; <a class="el" href="classsimstr_1_1str__algs.html">simstr::str_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::strip_suffix_iu </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>suffix</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get a string without a suffix if it ends with one in case-insensitive Unicode characters up to 0xFFFF. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- the desired type of string object, defaults to str_piece. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">suffix</td><td>- the suffix you are looking for. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>constexpr std::optional&lt;R&gt; - if the string ends with the specified suffix, insensitive to characters up to 0xFFFF, returns part of the string without it, otherwise empty. </dd></dl>
 
 </div>
 </div>
@@ -4194,8 +4878,8 @@ template&lt;typename... T&gt; </div>
 <p>Get a substring. Works similarly to operator(), only the result is the same type as the method applied to. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">from</td><td>- number of characters from the beginning of the line. If less than zero, it is counted from the end of the line towards the beginning. </td></tr>
-    <tr><td class="paramname">len</td><td>- the number of characters in the resulting "chunk". If less than or equal to zero, then count len ​​characters from the end of the line. </td></tr>
+    <tr><td class="paramname">from</td><td>- number of characters from the beginning of the string. If less than zero, it is counted from the end of the string towards the beginning. </td></tr>
+    <tr><td class="paramname">len</td><td>- the number of characters in the resulting "chunk". If less than or equal to zero, then count len ​​characters from the end of the string. </td></tr>
   </table>
   </dd>
 </dl>
@@ -4231,8 +4915,8 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="a037d07ad0ee024d983927cec3ee81908" name="a037d07ad0ee024d983927cec3ee81908"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a037d07ad0ee024d983927cec3ee81908">&#9670;&#160;</a></span>to_double_hex()</h2>
+<a id="a91a1f104aea0e3cd1400dca2a4b005d6" name="a91a1f104aea0e3cd1400dca2a4b005d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91a1f104aea0e3cd1400dca2a4b005d6">&#9670;&#160;</a></span>to_double_hex()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4298,7 +4982,7 @@ template&lt;typename... T&gt; </div>
 <li>in other cases 10. </li>
 </ul>
 </td></tr>
-    <tr><td class="paramname">SkipWs</td><td>- skip whitespace characters at the beginning of the line. All characters with ASCII codes &lt;= 32 are skipped. </td></tr>
+    <tr><td class="paramname">SkipWs</td><td>- skip whitespace characters at the beginning of the string. All characters with ASCII codes &lt;= 32 are skipped. </td></tr>
     <tr><td class="paramname">AllowSign</td><td>- whether the '+' sign is allowed before a number. </td></tr>
   </table>
   </dd>
@@ -4459,8 +5143,8 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="a16e8b3bad27529f5033fee8985dbec7d" name="a16e8b3bad27529f5033fee8985dbec7d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a16e8b3bad27529f5033fee8985dbec7d">&#9670;&#160;</a></span>trimmed() <span class="overload">[2/3]</span></h2>
+<a id="a41c0fcefff8a612dc03f10a89f0c4881" name="a41c0fcefff8a612dc03f10a89f0c4881"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41c0fcefff8a612dc03f10a89f0c4881">&#9670;&#160;</a></span>trimmed() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4477,7 +5161,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -4499,8 +5183,8 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="a9b9958a7ba764ec2ee03fd5f205e3bcd" name="a9b9958a7ba764ec2ee03fd5f205e3bcd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9b9958a7ba764ec2ee03fd5f205e3bcd">&#9670;&#160;</a></span>trimmed() <span class="overload">[3/3]</span></h2>
+<a id="ae275d8ac86d7f96612728c0849e65c25" name="ae275d8ac86d7f96612728c0849e65c25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae275d8ac86d7f96612728c0849e65c25">&#9670;&#160;</a></span>trimmed() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4517,7 +5201,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -4539,8 +5223,8 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="a25d2652007aef40826102fb153134c4d" name="a25d2652007aef40826102fb153134c4d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a25d2652007aef40826102fb153134c4d">&#9670;&#160;</a></span>trimmed_left() <span class="overload">[1/3]</span></h2>
+<a id="a63444705ca9b40ffdc09348dadfcebf4" name="a63444705ca9b40ffdc09348dadfcebf4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63444705ca9b40ffdc09348dadfcebf4">&#9670;&#160;</a></span>trimmed_left() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4557,7 +5241,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -4573,8 +5257,8 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="a17a1d3727d030ed34c789a1fd45a8038" name="a17a1d3727d030ed34c789a1fd45a8038"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a17a1d3727d030ed34c789a1fd45a8038">&#9670;&#160;</a></span>trimmed_left() <span class="overload">[2/3]</span></h2>
+<a id="ac02e5bc849e5ce4ddb2f4c65edf3877d" name="ac02e5bc849e5ce4ddb2f4c65edf3877d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac02e5bc849e5ce4ddb2f4c65edf3877d">&#9670;&#160;</a></span>trimmed_left() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4591,7 +5275,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -4613,8 +5297,8 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="ab7910e7f7cb59cad7452f79ee8f1921a" name="ab7910e7f7cb59cad7452f79ee8f1921a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab7910e7f7cb59cad7452f79ee8f1921a">&#9670;&#160;</a></span>trimmed_left() <span class="overload">[3/3]</span></h2>
+<a id="aba1e40f82af4d790c464be5338396d63" name="aba1e40f82af4d790c464be5338396d63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba1e40f82af4d790c464be5338396d63">&#9670;&#160;</a></span>trimmed_left() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4631,7 +5315,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -4653,8 +5337,8 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="ae9b80529d46935202969c279de481cda" name="ae9b80529d46935202969c279de481cda"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae9b80529d46935202969c279de481cda">&#9670;&#160;</a></span>trimmed_left_with_spaces() <span class="overload">[1/2]</span></h2>
+<a id="a59fd4410c90e6dee1ff9b8e34d57bb45" name="a59fd4410c90e6dee1ff9b8e34d57bb45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59fd4410c90e6dee1ff9b8e34d57bb45">&#9670;&#160;</a></span>trimmed_left_with_spaces() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4671,7 +5355,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -4693,8 +5377,8 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="ae0e7c2822c67cc2ea9a0b8c8ed9e0280" name="ae0e7c2822c67cc2ea9a0b8c8ed9e0280"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae0e7c2822c67cc2ea9a0b8c8ed9e0280">&#9670;&#160;</a></span>trimmed_left_with_spaces() <span class="overload">[2/2]</span></h2>
+<a id="a6f2c87339751b614db9523fc91e6e795" name="a6f2c87339751b614db9523fc91e6e795"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f2c87339751b614db9523fc91e6e795">&#9670;&#160;</a></span>trimmed_left_with_spaces() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4711,7 +5395,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -4733,8 +5417,143 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="a0b3af5eab221e4645e6e91b7b1a6e7d2" name="a0b3af5eab221e4645e6e91b7b1a6e7d2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0b3af5eab221e4645e6e91b7b1a6e7d2">&#9670;&#160;</a></span>trimmed_right() <span class="overload">[1/3]</span></h2>
+<a id="a6c1c81003bdf3ac2b6eb1a51301b5613" name="a6c1c81003bdf3ac2b6eb1a51301b5613"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c1c81003bdf3ac2b6eb1a51301b5613">&#9670;&#160;</a></span>trimmed_prefix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">R <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::trimmed_prefix </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>prefix</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>max_count</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a string with the beginning of the string removed if it begins with the specified prefix. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- desired string type, default <a class="el" href="structsimstr_1_1str__src.html" title="The simplest class of an immutable non-owning string.">str_src</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prefix</td><td>- the prefix to search for. </td></tr>
+    <tr><td class="paramname">max_count</td><td>- up to how many times a prefix can be removed, 0 - no restrictions. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>R - A copy of the string with the beginning removed, if it starts with this prefix. </dd></dl>
+
+</div>
+</div>
+<a id="a2c3965cc964a2ec2dd021295320af926" name="a2c3965cc964a2ec2dd021295320af926"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c3965cc964a2ec2dd021295320af926">&#9670;&#160;</a></span>trimmed_prefix_ia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">R <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::trimmed_prefix_ia </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>prefix</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>max_count</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a string with the beginning of the string removed if it begins with the specified prefix, insensitive to ASCII characters. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- desired string type, default <a class="el" href="structsimstr_1_1str__src.html" title="The simplest class of an immutable non-owning string.">str_src</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prefix</td><td>- the prefix to search for. </td></tr>
+    <tr><td class="paramname">max_count</td><td>- up to how many times a prefix can be removed, 0 - no restrictions. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>R - A copy of the string with the beginning removed if it starts with this prefix, insensitive to ASCII characters. </dd></dl>
+
+</div>
+</div>
+<a id="a856a280cf097a7619ec05203811f2928" name="a856a280cf097a7619ec05203811f2928"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a856a280cf097a7619ec05203811f2928">&#9670;&#160;</a></span>trimmed_prefix_iu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">R <a class="el" href="classsimstr_1_1str__algs.html">simstr::str_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::trimmed_prefix_iu </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>prefix</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>max_count</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a string with the beginning of the string removed if it begins with the specified prefix, case-insensitive Unicode characters up to 0xFFFF. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- desired string type, default <a class="el" href="structsimstr_1_1str__src.html" title="The simplest class of an immutable non-owning string.">str_src</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prefix</td><td>- the prefix to search for. </td></tr>
+    <tr><td class="paramname">max_count</td><td>- up to how many times a prefix can be removed, 0 - no restrictions. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>R - A copy of the string with the beginning removed if it starts with this prefix, insensitive to 0xFFFF. </dd></dl>
+
+</div>
+</div>
+<a id="a286143e9415b495b27e1cf9d909182e4" name="a286143e9415b495b27e1cf9d909182e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a286143e9415b495b27e1cf9d909182e4">&#9670;&#160;</a></span>trimmed_right() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4751,7 +5570,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -4767,8 +5586,8 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="aa5a49ba436dd8d11037216dc97efcd4c" name="aa5a49ba436dd8d11037216dc97efcd4c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa5a49ba436dd8d11037216dc97efcd4c">&#9670;&#160;</a></span>trimmed_right() <span class="overload">[2/3]</span></h2>
+<a id="a65140dfc3c6b13b9db0cab139f67b6e9" name="a65140dfc3c6b13b9db0cab139f67b6e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65140dfc3c6b13b9db0cab139f67b6e9">&#9670;&#160;</a></span>trimmed_right() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4785,7 +5604,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -4807,8 +5626,8 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="ac82f1096d596015340377b58704030cf" name="ac82f1096d596015340377b58704030cf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac82f1096d596015340377b58704030cf">&#9670;&#160;</a></span>trimmed_right() <span class="overload">[3/3]</span></h2>
+<a id="adccc495139538d51d833f2679009c956" name="adccc495139538d51d833f2679009c956"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adccc495139538d51d833f2679009c956">&#9670;&#160;</a></span>trimmed_right() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4825,7 +5644,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -4847,8 +5666,8 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="ac21bff9dca83968de291faa2b6d59fa8" name="ac21bff9dca83968de291faa2b6d59fa8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac21bff9dca83968de291faa2b6d59fa8">&#9670;&#160;</a></span>trimmed_right_with_spaces() <span class="overload">[1/2]</span></h2>
+<a id="a04f84dcbffe55415e07ee3c091a6f485" name="a04f84dcbffe55415e07ee3c091a6f485"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a04f84dcbffe55415e07ee3c091a6f485">&#9670;&#160;</a></span>trimmed_right_with_spaces() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4865,7 +5684,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -4887,8 +5706,8 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="ad41853e3d4d2579fe7557873592e7302" name="ad41853e3d4d2579fe7557873592e7302"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad41853e3d4d2579fe7557873592e7302">&#9670;&#160;</a></span>trimmed_right_with_spaces() <span class="overload">[2/2]</span></h2>
+<a id="a4b10b1045e187638501edb2bcedc475a" name="a4b10b1045e187638501edb2bcedc475a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b10b1045e187638501edb2bcedc475a">&#9670;&#160;</a></span>trimmed_right_with_spaces() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4905,7 +5724,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -4927,8 +5746,131 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="a6c2541095cb5e5a262b8e20c4dc8428b" name="a6c2541095cb5e5a262b8e20c4dc8428b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6c2541095cb5e5a262b8e20c4dc8428b">&#9670;&#160;</a></span>trimmed_with_spaces() <span class="overload">[1/2]</span></h2>
+<a id="af49d13cc7818832596f5c7cbf10a2f9b" name="af49d13cc7818832596f5c7cbf10a2f9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af49d13cc7818832596f5c7cbf10a2f9b">&#9670;&#160;</a></span>trimmed_suffix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">R <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::trimmed_suffix </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>suffix</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a string with the beginning of the string removed if it begins with the specified prefix. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- desired string type, default <a class="el" href="structsimstr_1_1str__src.html" title="The simplest class of an immutable non-owning string.">str_src</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">suffix</td><td>- the prefix to search for. </td></tr>
+    <tr><td class="paramname">max_count</td><td>- up to how many times a suffix can be removed, 0 - no restrictions. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>R - A copy of the string with the beginning removed, if it starts with this prefix. </dd></dl>
+
+</div>
+</div>
+<a id="ac6c1d3dcf5699e66d7c366120810733a" name="ac6c1d3dcf5699e66d7c366120810733a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6c1d3dcf5699e66d7c366120810733a">&#9670;&#160;</a></span>trimmed_suffix_ia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">R <a class="el" href="classsimstr_1_1str__src__algs.html">simstr::str_src_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::trimmed_suffix_ia </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>suffix</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a string with the end of the string removed if it ends with the specified suffix, insensitive to ASCII characters. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- desired string type, default <a class="el" href="structsimstr_1_1str__src.html" title="The simplest class of an immutable non-owning string.">str_src</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">suffix</td><td>- the suffix you are looking for. </td></tr>
+    <tr><td class="paramname">max_count</td><td>- up to how many times a suffix can be removed, 0 - no restrictions. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>R - A copy of the string with the end removed if it ends with this suffix, insensitive to ASCII characters. </dd></dl>
+
+</div>
+</div>
+<a id="adcd6f5cbeb2cd99a9ba71ab89070b214" name="adcd6f5cbeb2cd99a9ba71ab89070b214"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adcd6f5cbeb2cd99a9ba71ab89070b214">&#9670;&#160;</a></span>trimmed_suffix_iu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">R <a class="el" href="classsimstr_1_1str__algs.html">simstr::str_algs</a>&lt; K, <a class="el" href="structsimstr_1_1simple__str.html">simple_str</a>&lt; K &gt;, <a class="el" href="classsimstr_1_1sstring.html">sstring</a>&lt; K, allocator_string &gt;, Mutable &gt;::trimmed_suffix_iu </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsimstr_1_1simple__str.html">str_piece</a></td>          <td class="paramname"><span class="paramname"><em>suffix</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a string with the end of the string removed if it ends with the specified suffix of case-insensitive Unicode characters up to 0xFFFF. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">R</td><td>- desired string type, default <a class="el" href="structsimstr_1_1str__src.html" title="The simplest class of an immutable non-owning string.">str_src</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">suffix</td><td>- the suffix you are looking for. </td></tr>
+    <tr><td class="paramname">max_count</td><td>- up to how many times a suffix can be removed, 0 - no restrictions. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>R - A copy of the string with the end removed if it ends with this suffix, insensitive to 0xFFFF. </dd></dl>
+
+</div>
+</div>
+<a id="ad42ca0198420b116b3aedcd2cac4bfce" name="ad42ca0198420b116b3aedcd2cac4bfce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad42ca0198420b116b3aedcd2cac4bfce">&#9670;&#160;</a></span>trimmed_with_spaces() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4945,7 +5887,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -4967,8 +5909,8 @@ template&lt;typename... T&gt; </div>
 
 </div>
 </div>
-<a id="ab950f20c494e2c60b22dfe95e410ec25" name="ab950f20c494e2c60b22dfe95e410ec25"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab950f20c494e2c60b22dfe95e410ec25">&#9670;&#160;</a></span>trimmed_with_spaces() <span class="overload">[2/2]</span></h2>
+<a id="a6546e13020b4051678028f5f9fcb2413" name="a6546e13020b4051678028f5f9fcb2413"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6546e13020b4051678028f5f9fcb2413">&#9670;&#160;</a></span>trimmed_with_spaces() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4985,7 +5927,7 @@ template&lt;typename... T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel inherited">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span><span class="mlabel inherited">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -5196,7 +6138,7 @@ template&lt;typename... T&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename K, Allocatorable Allocator = allocator_string&gt; </div>
+template&lt;typename K, Allocatable Allocator = allocator_string&gt; </div>
 <div class="memtemplate">
 template&lt;typename... T&gt; </div>
 <table class="mlabels">

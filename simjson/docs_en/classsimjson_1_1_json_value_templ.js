@@ -1,5 +1,6 @@
 var classsimjson_1_1_json_value_templ =
 [
+    [ "parse_result", "structsimjson_1_1_json_value_templ_1_1parse__result.html", null ],
     [ "JsonValueTempl", "classsimjson_1_1_json_value_templ.html#a3c641bdd8fc530ccdb78bd811c08319d", null ],
     [ "JsonValueTempl", "classsimjson_1_1_json_value_templ.html#a6e1c78c9fbcfcc2cfbc12868400c6c0a", null ],
     [ "JsonValueTempl", "classsimjson_1_1_json_value_templ.html#abd52ac0f880b5be797ed0bfd484a022e", null ],
@@ -54,6 +55,7 @@ var classsimjson_1_1_json_value_templ =
     [ "number_real", "classsimjson_1_1_json_value_templ.html#a0b67012745902956d218f7cd9a79b7b8", null ],
     [ "number_real_or_throw", "classsimjson_1_1_json_value_templ.html#a17cfd102dc39b4ee7cba01d305aa0219", null ],
     [ "operator()", "classsimjson_1_1_json_value_templ.html#a1e267c5df191e65e69a1e3aa421a3d4f", null ],
+    [ "operator=", "classsimjson_1_1_json_value_templ.html#a82783ae952b27c8c939a9f8b1082b1bc", null ],
     [ "operator=", "classsimjson_1_1_json_value_templ.html#a2ca4ce01bb04a75d5cb8bd01bad9f784", null ],
     [ "operator[]", "classsimjson_1_1_json_value_templ.html#a0b076c40f55c779c316977967abe389f", null ],
     [ "operator[]", "classsimjson_1_1_json_value_templ.html#a1041f64ce23427a133d06ba7a7b81d08", null ],

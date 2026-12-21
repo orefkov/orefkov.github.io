@@ -1,5 +1,30 @@
 var searchData=
 [
-  ['data_0',['data',['../classsimstr_1_1chunked__string__builder.html#af0b7cc558b6f119079ecf436f7d4c3ab',1,'simstr::chunked_string_builder']]],
-  ['define_5fsize_1',['define_size',['../classsimstr_1_1lstring.html#a1567876cf258412f403b78241c242fd8',1,'simstr::lstring']]]
+  ['immutable_5fstr_0',['immutable_str',['../conceptsimstr_1_1immutable__str.html',1,'simstr']]],
+  ['init_5ffrom_5fstr_5fother_1',['init_from_str_other',['../classsimstr_1_1str__storable.html#a4116dbd55a53014cef88f4f571cb0c64',1,'simstr::str_storable']]],
+  ['init_5freplaced_2',['init_replaced',['../classsimstr_1_1str__storable.html#a1090a808b0e761a7ecff753d80faebba',1,'simstr::str_storable']]],
+  ['init_5fstr_5fexpr_3',['init_str_expr',['../classsimstr_1_1str__storable.html#a5d6ca99606646e8a2fb07f5808dae999',1,'simstr::str_storable']]],
+  ['init_5fstr_5frepeat_4',['init_str_repeat',['../classsimstr_1_1str__storable.html#a92e0afaaca95e435c77ecc4ab3f26b8d',1,'simstr::str_storable']]],
+  ['init_5fsymb_5frepeat_5',['init_symb_repeat',['../classsimstr_1_1str__storable.html#a47d5032575e4c90cdb9a8bcd0aa8c735',1,'simstr::str_storable']]],
+  ['insert_6',['insert',['../classsimstr_1_1str__mutable.html#a81a87ca9286d27c944b0453df89e7f92',1,'simstr::str_mutable::insert(size_t to, str_piece other)'],['../classsimstr_1_1str__mutable.html#a01abc4c1daa39bb99451be642dc86f48',1,'simstr::str_mutable::insert(size_t to, const A &amp;expr)'],['../namespacesimstr_1_1str.html#afb9af1b76a9815d827e9b46affccb49f',1,'simstr::str::insert()']]],
+  ['intconvertresult_7',['IntConvertResult',['../namespacesimstr.html#a1b4b1f04b733739606d97f79caa02dd9',1,'simstr']]],
+  ['integer_8',['integer',['../classsimjson_1_1_json_value_templ.html#a9d40d8f2ea528b6ce60304c12df68c8c',1,'simjson::JsonValueTempl']]],
+  ['integer_5for_5fthrow_9',['integer_or_throw',['../classsimjson_1_1_json_value_templ.html#a1567de682c2ed029d3450c7885e98b2d',1,'simjson::JsonValueTempl']]],
+  ['is_5farray_10',['is_array',['../classsimjson_1_1_json_value_templ.html#a08c16d1ae047ac747a08b40472883165',1,'simjson::JsonValueTempl']]],
+  ['is_5fascii_11',['is_ascii',['../classsimstr_1_1str__src__algs.html#aaeefcf45750a8260d5a57b3056a1521f',1,'simstr::str_src_algs']]],
+  ['is_5fboolean_12',['is_boolean',['../classsimjson_1_1_json_value_templ.html#a17e6bcb391f61adc041b765250ad17fc',1,'simjson::JsonValueTempl']]],
+  ['is_5fcontinuous_13',['is_continuous',['../classsimstr_1_1chunked__string__builder.html#ab3d8e89a6d9cd07b5ef35e2ff31b1166',1,'simstr::chunked_string_builder']]],
+  ['is_5fdone_14',['is_done',['../classsimstr_1_1_splitter_base.html#a4ba6176b0e6ec2230fe51d2022252801',1,'simstr::SplitterBase']]],
+  ['is_5fempty_15',['is_empty',['../structsimstr_1_1simple__str.html#ab4c3531ce29d4b40a306c458279c7a63',1,'simstr::simple_str::is_empty()'],['../classsimstr_1_1lstring.html#ab3c7ea2f2356a1a299814a418949fdcc',1,'simstr::lstring::is_empty()'],['../classsimstr_1_1sstring.html#a35191ce33c60798706f8403507ea04f7',1,'simstr::sstring::is_empty()'],['../structsimstr_1_1str__src.html#a410949035b02ddbbe8022b0510341034',1,'simstr::str_src::is_empty()']]],
+  ['is_5fend_16',['is_end',['../structsimstr_1_1chunked__string__builder_1_1portion__store.html#aaaf570300b0a381cbf1ebd3215b34e35',1,'simstr::chunked_string_builder::portion_store']]],
+  ['is_5fequal_5fstr_5ftype_5fv_17',['is_equal_str_type_v',['../conceptsimstr_1_1is__equal__str__type__v.html',1,'simstr']]],
+  ['is_5finteger_18',['is_integer',['../classsimjson_1_1_json_value_templ.html#a36ca92537b6b91ad165dbb3d857f4df6',1,'simjson::JsonValueTempl']]],
+  ['is_5flocal_19',['is_local',['../classsimstr_1_1lstring.html#a4289d6b43caed9e13a78c13bf12c4794',1,'simstr::lstring']]],
+  ['is_5fnull_20',['is_null',['../classsimjson_1_1_json_value_templ.html#adbe41d3e2f79f48cb4d18151e164692b',1,'simjson::JsonValueTempl']]],
+  ['is_5fobject_21',['is_object',['../classsimjson_1_1_json_value_templ.html#a41031c38d2e6e4ebe79506fd18692b29',1,'simjson::JsonValueTempl']]],
+  ['is_5fpart_5fof_22',['is_part_of',['../structsimstr_1_1simple__str.html#afdaedb195f21ec725e42544784bc2663',1,'simstr::simple_str::is_part_of()'],['../structsimstr_1_1str__src.html#aeded41f429cf838fd6e1728c93b7ee35',1,'simstr::str_src::is_part_of()']]],
+  ['is_5freal_23',['is_real',['../classsimjson_1_1_json_value_templ.html#adfe49e4db1c9f8c5849bb1c9d1a06474',1,'simjson::JsonValueTempl']]],
+  ['is_5fsame_24',['is_same',['../structsimstr_1_1simple__str.html#ab6a66a7877b07e9f95d91c71077fdf48',1,'simstr::simple_str::is_same()'],['../structsimstr_1_1str__src.html#acef14081d16a68eb11984d3200d31a42',1,'simstr::str_src::is_same()']]],
+  ['is_5ftext_25',['is_text',['../classsimjson_1_1_json_value_templ.html#a9776da822fdc8e0553db511c18295057',1,'simjson::JsonValueTempl']]],
+  ['is_5fundefined_26',['is_undefined',['../classsimjson_1_1_json_value_templ.html#a9d78557a3e56a483bc2c101cc7e7bcdf',1,'simjson::JsonValueTempl']]]
 ];

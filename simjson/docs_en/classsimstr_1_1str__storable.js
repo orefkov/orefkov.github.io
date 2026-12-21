@@ -7,7 +7,6 @@ var classsimstr_1_1str__storable =
     [ "init_str_expr", "classsimstr_1_1str__storable.html#a5d6ca99606646e8a2fb07f5808dae999", null ],
     [ "init_str_repeat", "classsimstr_1_1str__storable.html#a92e0afaaca95e435c77ecc4ab3f26b8d", null ],
     [ "init_symb_repeat", "classsimstr_1_1str__storable.html#a47d5032575e4c90cdb9a8bcd0aa8c735", null ],
-    [ "operator const K *", "classsimstr_1_1str__storable.html#af93a700258bc7492e53ceb2acf414315", null ],
     [ "operator s_str_nt", "classsimstr_1_1str__storable.html#abcae77eab91707d4b3fa578dde83d34a", null ],
     [ "to_nts", "classsimstr_1_1str__storable.html#aed242dbe057042c9f72f9514aaf861ee", null ]
 ];

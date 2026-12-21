@@ -1,15 +1,9 @@
 var searchData=
 [
-  ['lstring_0',['lstring',['../classsimstr_1_1lstring.html',1,'simstr']]],
-  ['lstring_3c_20k_2c_20n_2c_20forshared_2c_20allocator_20_3e_1',['lstring&lt; K, N, forShared, Allocator &gt;',['../classsimstr_1_1lstring.html',1,'simstr']]],
-  ['lstring_3c_20u16s_2c_20n_20_3e_2',['lstring&lt; u16s, N &gt;',['../classsimstr_1_1lstring.html',1,'simstr']]],
-  ['lstring_3c_20u16s_2c_20n_2c_20true_20_3e_3',['lstring&lt; u16s, N, true &gt;',['../classsimstr_1_1lstring.html',1,'simstr']]],
-  ['lstring_3c_20u32s_2c_20n_20_3e_4',['lstring&lt; u32s, N &gt;',['../classsimstr_1_1lstring.html',1,'simstr']]],
-  ['lstring_3c_20u32s_2c_20n_2c_20true_20_3e_5',['lstring&lt; u32s, N, true &gt;',['../classsimstr_1_1lstring.html',1,'simstr']]],
-  ['lstring_3c_20u8s_2c_20n_20_3e_6',['lstring&lt; u8s, N &gt;',['../classsimstr_1_1lstring.html',1,'simstr']]],
-  ['lstring_3c_20u8s_2c_20n_2c_20true_20_3e_7',['lstring&lt; u8s, N, true &gt;',['../classsimstr_1_1lstring.html',1,'simstr']]],
-  ['lstring_3c_20ubs_2c_20n_20_3e_8',['lstring&lt; ubs, N &gt;',['../classsimstr_1_1lstring.html',1,'simstr']]],
-  ['lstring_3c_20ubs_2c_20n_2c_20true_20_3e_9',['lstring&lt; ubs, N, true &gt;',['../classsimstr_1_1lstring.html',1,'simstr']]],
-  ['lstring_3c_20wchar_5ft_2c_20n_20_3e_10',['lstring&lt; wchar_t, N &gt;',['../classsimstr_1_1lstring.html',1,'simstr']]],
-  ['lstring_3c_20wchar_5ft_2c_20n_2c_20true_20_3e_11',['lstring&lt; wchar_t, N, true &gt;',['../classsimstr_1_1lstring.html',1,'simstr']]]
+  ['jsonvaluetempl_0',['JsonValueTempl',['../classsimjson_1_1_json_value_templ.html',1,'simjson']]],
+  ['jsonvaluetempl_3c_20u16s_20_3e_1',['JsonValueTempl&lt; u16s &gt;',['../classsimjson_1_1_json_value_templ.html',1,'simjson']]],
+  ['jsonvaluetempl_3c_20u32s_20_3e_2',['JsonValueTempl&lt; u32s &gt;',['../classsimjson_1_1_json_value_templ.html',1,'simjson']]],
+  ['jsonvaluetempl_3c_20u8s_20_3e_3',['JsonValueTempl&lt; u8s &gt;',['../classsimjson_1_1_json_value_templ.html',1,'simjson']]],
+  ['jsonvaluetempl_3c_20ubs_20_3e_4',['JsonValueTempl&lt; ubs &gt;',['../classsimjson_1_1_json_value_templ.html',1,'simjson']]],
+  ['jsonvaluetempl_3c_20uws_20_3e_5',['JsonValueTempl&lt; uws &gt;',['../classsimjson_1_1_json_value_templ.html',1,'simjson']]]
 ];

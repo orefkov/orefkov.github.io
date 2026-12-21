@@ -14,6 +14,7 @@ var searchData=
   ['formatter_3c_20simstr_3a_3asstring_3c_20simstr_3a_3awchar_5ftype_20_3e_2c_20wchar_5ft_20_3e_11',['formatter&lt; simstr::sstring&lt; simstr::wchar_type &gt;, wchar_t &gt;',['../structstd_1_1formatter_3_01simstr_1_1sstring_3_01simstr_1_1wchar__type_01_4_00_01wchar__t_01_4.html',1,'std']]],
   ['from_5futf_5fconvertible_12',['from_utf_convertible',['../classsimstr_1_1from__utf__convertible.html',1,'simstr']]],
   ['from_5futf_5fconvertible_3c_20k_2c_20lstring_3c_20k_2c_20n_2c_20false_2c_20allocator_5fstring_20_3e_20_3e_13',['from_utf_convertible&lt; K, lstring&lt; K, N, false, allocator_string &gt; &gt;',['../classsimstr_1_1from__utf__convertible.html',1,'simstr']]],
-  ['from_5futf_5fconvertible_3c_20k_2c_20my_5ftype_20_3e_14',['from_utf_convertible&lt; K, my_type &gt;',['../classsimstr_1_1from__utf__convertible.html',1,'simstr']]],
-  ['from_5futf_5fconvertible_3c_20k_2c_20sstring_3c_20k_2c_20allocator_5fstring_20_3e_20_3e_15',['from_utf_convertible&lt; K, sstring&lt; K, allocator_string &gt; &gt;',['../classsimstr_1_1from__utf__convertible.html',1,'simstr']]]
+  ['from_5futf_5fconvertible_3c_20k_2c_20lstring_3c_20k_2c_20n_2c_20forshared_2c_20allocator_5fstring_20_3e_20_3e_14',['from_utf_convertible&lt; K, lstring&lt; K, N, forShared, allocator_string &gt; &gt;',['../classsimstr_1_1from__utf__convertible.html',1,'simstr']]],
+  ['from_5futf_5fconvertible_3c_20k_2c_20my_5ftype_20_3e_15',['from_utf_convertible&lt; K, my_type &gt;',['../classsimstr_1_1from__utf__convertible.html',1,'simstr']]],
+  ['from_5futf_5fconvertible_3c_20k_2c_20sstring_3c_20k_2c_20allocator_5fstring_20_3e_20_3e_16',['from_utf_convertible&lt; K, sstring&lt; K, allocator_string &gt; &gt;',['../classsimstr_1_1from__utf__convertible.html',1,'simstr']]]
 ];
